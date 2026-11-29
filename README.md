@@ -4,7 +4,7 @@ Clone nativo do JCI Drawing 1.0.0.0. Desktop Windows e macOS, sem login, sem con
 
 ## Executar
 
-- Execute `MCI Drawing.exe` na raiz — arquivo único, com boards e dados embutidos. No macOS, rode `bash tools/build_macos.sh` em um Mac para gerar `dist_macos/MCI Drawing.app`.
+- Baixe `MCI Drawing.exe` em `https://github.com/gottmath/mci-drawing/releases` e execute em qualquer pasta: arquivo único, sem depender do repositório. Restrições em `docs\RELEASE.md`. No macOS, rode `bash tools/build_macos.sh` em um Mac para gerar `dist_macos/MCI Drawing.app`.
 
 - Se preferir rodar do código: `python src\mci_drawing\main.py` (requer PySide6 6.12).
 
