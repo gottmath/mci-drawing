@@ -14,7 +14,7 @@ BUILD = ROOT / "build"
 # Embedded inside the executable bundle: the boards are part of the app,
 # not an optional folder beside it.
 EMBEDDED_DIRS = [
-    "boardfiles", "cache", "icons", "voice", "reference",
+    "boardfiles", "cache", "icons", "voice", "reference", "schematics",
     "downdata", "jcf", "lan", "temporary",
 ]
 

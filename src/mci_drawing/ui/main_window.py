@@ -257,10 +257,21 @@ class MainWindow(QMainWindow):
         self.tools_widget = self._build_tools_widget()
         self.tabs.addTab(self.tools_widget, "Ferramentas e voz")
         if QPdfView is not None:
+            pdf_widget = QWidget()
+            pdf_layout = QHBoxLayout(pdf_widget)
+            pdf_layout.setContentsMargins(0, 0, 0, 0)
+            self.pdf_list = QListWidget()
+            self.pdf_list.itemClicked.connect(self._on_pdf_selected)
             self.pdf_view = QPdfView()
             self.pdf_document = QPdfDocument(self)
             self.pdf_view.setDocument(self.pdf_document)
-            self.tabs.addTab(self.pdf_view, "Esquemático / PDF")
+            pdf_splitter = QSplitter(Qt.Horizontal)
+            pdf_splitter.addWidget(self.pdf_list)
+            pdf_splitter.addWidget(self.pdf_view)
+            pdf_splitter.setSizes([260, 780])
+            pdf_layout.addWidget(pdf_splitter)
+            self.tabs.addTab(pdf_widget, "Esquemático / PDF")
+            self._populate_pdf_list()
 
         changelog_widget = QWidget()
         changelog_layout = QVBoxLayout(changelog_widget)
@@ -723,16 +734,38 @@ class MainWindow(QMainWindow):
                           "Visualizador de board views e ferramentas de reparação.<br>"
                           "Sem login, sem conta, sem acesso VIP e sem atualizações automáticas.")
 
+    def _populate_pdf_list(self) -> None:
+        self.pdf_list.clear()
+        root = self.asset_root / "schematics"
+        if not root.exists():
+            placeholder = QListWidgetItem("Nenhum PDF embutido")
+            placeholder.setFlags(placeholder.flags() & ~Qt.ItemIsEnabled)
+            self.pdf_list.addItem(placeholder)
+            return
+        for path in sorted(root.rglob("*.pdf"), key=lambda item: item.name.lower()):
+            item = QListWidgetItem(path.stem)
+            item.setData(Qt.UserRole, str(path))
+            item.setToolTip(str(path))
+            self.pdf_list.addItem(item)
+
+    def _on_pdf_selected(self, item: QListWidgetItem) -> None:
+        path = item.data(Qt.UserRole)
+        if path and QPdfDocument is not None:
+            self.pdf_document.load(path)
+
     @Slot()
     def open_pdf(self) -> None:
         if QPdfDocument is None:
             QMessageBox.information(self, "PDF", "O visualizador de PDF não está disponível.")
             return
-        path, _ = QFileDialog.getOpenFileName(self, "Abrir esquemático", str(self.asset_root),
-                                              "PDF (*.pdf);;Todos (*.*)")
-        if path:
-            self.pdf_document.load(path)
-            self.tabs.setCurrentWidget(self.pdf_view)
+        for index in range(self.tabs.count()):
+            if self.tabs.tabText(index).startswith("Esquemático"):
+                self.tabs.setCurrentIndex(index)
+                break
+        first = self.pdf_list.item(0) if self.pdf_list.count() else None
+        if first is not None and first.data(Qt.UserRole):
+            self.pdf_list.setCurrentItem(first)
+            self._on_pdf_selected(first)
 
     # ---------- drag and drop ----------
 

@@ -16,7 +16,7 @@ PyInstaller gera binários nativos: não existe cross-compilação de Mach-O ou 
 
 - Separador de `--add-data`: `;` no Windows, `:` em macOS/Linux.
 - Módulos explícitos: `PySide6.QtPdf`, `QtPdfWidgets`, `QtSerialPort`, `QtTextToSpeech`.
-- Pastas embutidas: `boardfiles`, `cache` (gzip), `icons`, `voice`, `reference`, `downdata`, `jcf`, `lan`, `temporary`.
+- Pastas embutidas: `boardfiles`, `cache` (gzip), `icons`, `voice`, `reference`, `schematics` (43 PDFs), `downdata`, `jcf`, `lan`, `temporary`.
 - Caminhos em runtime resolvem `_MEIPASS` (onefile), `_internal` (onedir) ou a árvore-fonte, sem depender de pasta externa.
 
 ## Verificação

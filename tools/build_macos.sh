@@ -27,7 +27,7 @@ ARGS=(
   --hidden-import=PySide6.QtTextToSpeech
 )
 
-for folder in boardfiles cache icons voice reference downdata jcf lan temporary; do
+for folder in boardfiles cache icons voice reference schematics downdata jcf lan temporary; do
   if [ "$folder" = "cache" ]; then
     ARGS+=(--add-data "$ROOT/_bundle/cache:cache")
   elif [ -d "$APP/$folder" ]; then

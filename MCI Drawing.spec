@@ -5,7 +5,7 @@ a = Analysis(
     ['C:/Users/mateos/Desktop/mic drawing/src/mci_drawing/main.py'],
     pathex=[],
     binaries=[],
-    datas=[('C:/Users/mateos/Desktop/mic drawing/MCI Drawing/boardfiles', 'boardfiles'), ('C:/Users/mateos/Desktop/mic drawing/_bundle/cache', 'cache'), ('C:/Users/mateos/Desktop/mic drawing/MCI Drawing/icons', 'icons'), ('C:/Users/mateos/Desktop/mic drawing/MCI Drawing/voice', 'voice'), ('C:/Users/mateos/Desktop/mic drawing/MCI Drawing/reference', 'reference'), ('C:/Users/mateos/Desktop/mic drawing/MCI Drawing/downdata', 'downdata'), ('C:/Users/mateos/Desktop/mic drawing/MCI Drawing/jcf', 'jcf'), ('C:/Users/mateos/Desktop/mic drawing/MCI Drawing/lan', 'lan'), ('C:/Users/mateos/Desktop/mic drawing/MCI Drawing/temporary', 'temporary')],
+    datas=[('C:/Users/mateos/Desktop/mic drawing/MCI Drawing/boardfiles', 'boardfiles'), ('C:/Users/mateos/Desktop/mic drawing/_bundle/cache', 'cache'), ('C:/Users/mateos/Desktop/mic drawing/MCI Drawing/icons', 'icons'), ('C:/Users/mateos/Desktop/mic drawing/MCI Drawing/voice', 'voice'), ('C:/Users/mateos/Desktop/mic drawing/MCI Drawing/reference', 'reference'), ('C:/Users/mateos/Desktop/mic drawing/MCI Drawing/schematics', 'schematics'), ('C:/Users/mateos/Desktop/mic drawing/MCI Drawing/downdata', 'downdata'), ('C:/Users/mateos/Desktop/mic drawing/MCI Drawing/jcf', 'jcf'), ('C:/Users/mateos/Desktop/mic drawing/MCI Drawing/lan', 'lan'), ('C:/Users/mateos/Desktop/mic drawing/MCI Drawing/temporary', 'temporary')],
     hiddenimports=['PySide6.QtPdf', 'PySide6.QtPdfWidgets', 'PySide6.QtSerialPort', 'PySide6.QtTextToSpeech'],
     hookspath=[],
     hooksconfig={},

@@ -16,7 +16,7 @@ A coluna original vem dos recursos extraídos da instalação e da observação 
 | Exportação de dados | formatos `.jmps`/`.jmsg` | exportação JSON do board carregado |
 | Catálogo hierárquico de dispositivos | `JCID_D11_offical_standard.json` | árvore "Dispositivos e arquivos" com agrupamento por modelo |
 | Boards iPhone 17/18 | 17 anexos `.pcb` confirmados em fontes públicas, todos atrás de conta/assinatura; varredura em `_re\new_boards\ORIGINS.md` | não incluídos: nenhum binário `XZZPCB` público; nenhum board fabricado |
-| Esquemáticos / PDF | QtWebEngine + SumatraPDF no pacote | aba "Esquemático / PDF" com `QPdfDocument` |
+| Esquemáticos / PDF | QtWebEngine + SumatraPDF no pacote; 43 PDFs públicos baixados e validados | aba "Esquemático / PDF" com lista embutida e `QPdfDocument`; origens em `MCI Drawing\schematics\ORIGINS.md` |
 | Comandos de voz | 16 planilhas `.xlsx` em `downdata\voiceEntries`, extraídas para 16 TSV com CN/EN/RU | paleta com 331 comandos únicos em inglês e síntese de fala via Qt TextToSpeech |
 | Programadores e hardware | `jcf\*.jar`, `CH341SER.exe`, libusb/libimobiledevice | aba Ferramentas: enumeração de portas, console serial TX/RX em hex |
 | Changelogs EN / CN simplificado / TR chinês tradicional | `lan\*.log` e `jcf\jcPcb*.log` descomprimidos em `_re\extracted\logs\` | textos carregados e disponíveis para busca no app; 442 identificadores QResource em `reference\resource_names.txt` |

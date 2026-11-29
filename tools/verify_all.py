@@ -35,9 +35,12 @@ except Exception as error:
 
 boards = sorted((ROOT / "MCI Drawing" / "boardfiles").glob("*.pcb"))
 caches = list((ROOT / "MCI Drawing" / "cache").glob("*.json.gz"))
-print(f"BOARDS {len(boards)} CACHES_GZ {len(caches)}")
+pdfs = list((ROOT / "MCI Drawing" / "schematics").glob("*.pdf"))
+print(f"BOARDS {len(boards)} CACHES_GZ {len(caches)} SCHEMATICS {len(pdfs)}")
 if len(boards) != 99:
     failures.append(f"boards={len(boards)}")
+if len(pdfs) < 43:
+    failures.append(f"schematics={len(pdfs)}")
 
 parsed = 0
 for path in boards:

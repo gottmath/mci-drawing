@@ -14,6 +14,7 @@ Não instala, não pede login, não consulta servidor do fabricante e não exige
 
 - Runtime PySide6/Qt e módulos Pdf, SerialPort e TextToSpeech.
 - 99 boards `.pcb` do acervo iPhone 8–16/SE2/SE3.
+- 43 esquemáticos PDF (105,8 MB), com URL, tamanho e SHA-256 em `schematics\ORIGINS.md`.
 - Cache de parsing gzip dos 99 boards.
 - Ícones QResource, tabelas de voz e dados clonados do JCI.
 
