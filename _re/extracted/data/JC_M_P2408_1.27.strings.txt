@@ -1,0 +1,786 @@
+JC_M_P2408
+(FAFGF"F
+HF1F*FCF
+QA2F+F
+JF9F F
+FPFYFBF
+*F3F8FAF
+8. EFO
+ha`|(v
+ha`|(v
+ha`|(v
+ha`|(v
+ha`|(v
+JC_ADC_CHECK
+ JC_HIGH_SWITCH
+JC_SMAL_SWITCH
+JC_TEST_V1
+JC_TEST_V2
+JC_LIMIT_I1
+JC_LIMIT_I2
+JC_CHECK_COM
+JC_BATT_V1
+JC_BATT_V2
+JC_ADC_LINE_V
+ JC_LINE_LIMIT
+JC_ADC_HIGH_AD
+JC_ADC_HIGH_W
+JC_ADC_SMAL_AD
+JC_ADC_SMAL_W
+JC_ADC_BATT_V
+JC_OK_ADC
+JC_ADC_DC_V_W
+ JC_ADC_DC_V_R
+%s %f %s
+4 F#xAx
+ AX_PAV_SOFT_V1.00
+AX_PAV_HARD_V1.00
+EXTEND_SOFT_V1.00
+EXTEND_HARD_V1.00
+%02d:%02d:%02d
+"O@F9F
+00:00:00
+L@! F#
+L@! F#
+N@!0F#
+N@!0F#
+N@!0F#
+L@! F"
+!#%')+-/13579;=?ACEG
+XS Max
+12/12Pro
+12mini
+13mini
+iPxd Air3
+iPxd mini5
+iPxd 5
+iPxdPro9.7
+iPadPro3 12.9
+iPxd Air4
+1L Fax
+3L Fax
+33S:T9
+"@! F"
+"@! F"
+'qbI4"
+ qUI4"
+?H@8@0
+v+F2F)F
+Q"H#.!
++F2F)F
+`HO9x!
+ HppGH
+9Hq)yjF0F
+iyjF0F
+)xjF0F
+ixjF0F
+ixjF0F
+ Auto-Cycle
+Perf-Test
+Discharge
+Charge
+Long press to function
+Charge-T
+DISCH-I
+DISCH-T
+Rest-T
+C-Rest-T
+D-Rest-T
+Test capa
+(Charge)
+(Discharge)
+(Rest)
+Model:
+Current
+Origin
+MAX-CAP:
+SET-CAP:
+CycleCnt:
+Atate-T:
+Whether state is saved(Y/N)
+Does state is continue(Y/N)
+Whether run in backstage(Y/N)
+      
+ %1.2fA
+%1.2fV
+0%% - %d%%
+%1.2fA
+%1.2fV
+0%% - %d%%
+ %02d:%02d:%02d
+ %1.2fA
+%1.2fV
+0%% - %d%%
+ %02d:%02d:%02d
+ HrpGH
+&I&H "
+q < "IF@F
+HC1iQC
+zD33S@H
+?33c@8
+%02u:%02u:%02u
+ %02u:%02u
+ xr<t8|
+hpeIX"
+hdB DPL
+ENPkEO0D
+vCFJFQFXF
+CFJFQFXF
+CFJFQFXF
+CFJFQFXF
+0h D0`
+ZFIFPF
+@nBhPF
+HnZFQF
+InJhQF
+0h8D0`
+2F9F@F
+"F1F(F
+ a*F9F
+ 8p(hD
+vCFJF!F(F
+#F*F1F8F
+NCMCLC0
+"F)F0F
+!0h@|W
++FBFIF
+#F*FAFHF
+L"hQnKh
+H!h,0Ha8F
+bhJ`ah
+#F*F1F8F
+.hCFJF!F(F
+jFQF0F
+G;FBFiFHF
+;FBF)F0F
+"F)F0F
++F"F9F0F
+#F*F1F8F
+e#FBFIFPF
+8h"F1F@n
+#F*F1F8F
+(h!F@nBh0F
+2F)F8F
+2F!F8F
+v#F*FIF@F
+#F*F1F8F
+"F)F0F
+#F*F1F8F
+JF)FPF[
+*F!F@F
+TCFJFQFXF
+SF1F@F
+*F!F0F
+VMWO(h@|W
+#ZF9F8F
+*F1F8F
+2F9F(F
+2F9F(F
+h!!BjhF
+h"!BjhF
+ `1F(F
+F0hAh(F
+G(D `8F
+8hAh0F
+,D x0C pp
+$2F9F(F
+jF)F0F
+aI8h@|Q
+IJiB`HapG
+A&IK%2&
+pG33S:T9
+h3F:F(F
+R|4H;FP
+0h"F@|W
+hGiBjz
+!??YYYY
+I h@|Q
+G hjF)F
+YR|2H;FP
+# -I.L
+'HN yHM
+A%0.3fV
+B%0.2fV
+yD%0.1fV
+`hAh0F
+A00%0.1f
+B0%0.1f
+yD%0.1f
+A%0.3f
+B%0.2f
+yD%0.1f
+26CP]a
+&C#*F"!
+e#*FD!
+u*")FfH
+L")FcH
+n")FaH
+J"(! j
+l"(!`j
+H"(! j
+j"(!`j
+4Hbx7M@i
+RISJSK 
+yD%0.3fV
+ %0.2fV
+%0.1fV
+%0.3fA
+%0.2fA
+%0.1fA
+%0.3fW
+%0.2fW
+%0.1fW
+G:H;L@
+A%.3fA
+6H7L7M
+*F9F0H
+A%.3fA
+i#G"*!
+,"Z!FH
+%02d:%02d:%02d
+^#y";!
+!!p!xkMO
+ %0.1fV
+<H=L=M
+^K=Dle8H
+q4`(h 
+q4`(h 
+@4`(h 
+q4`(h 
+q4`(h 
+"FiF(F
+lF!F(F
+FxiHa~a
+h!`@h``
+'+H/aoc
+2F!F(F
+G2F)F F
+ #*F!F0F
+*F!F8F
+LoF x@
+CF"FIF(F
+:FIF(F
+:FAF F
+ ``<`(h0D(`
+#EP"F9F(F
+ulB.F#FO
+@mIFpC
+2FAFHF
+F*F!FPF
+1F@F+F"F
+#)F(F"i
+zpDC F
+ZF!FhF
+CF2FIF F
+CF1FXF
+2hB@2`m
+ 0)FXF
+BF1F8F#h
+h(F!FBF
+ 0)FXF
+ xJF1FW
+#xJF1F@F
+!0JF1F@F
+JF1F@F
+3FYFGhPF
+hSFYFGh
+:FAF F
+!Gh[FPF
+:FAF F
+a`bh!i
+%@FLFY
+*F1F F
+*F1F F
+7N7O0h
+8a0hzi
+%F DNF
+P i`bah(
+&FDihF
+"F)FhF
+"F)FhF
+ pG  pG
+p@ c`c
+ahA`e`
+JFQF(F
+;F"F)F0F
+EFYF@F
+```jak
+!FYa\`
+kCjCiChC
+#F"FAF(F
+;F:FAFPF
+bC`CSF
+kCjCiChC
+#F"FAF(F
+kCjCiChC
+#F"FAF(F
+KFRF)F
+F:F1F F
+:F1F F
+F hH@ `
+IUUUUU
+RM0F)F
+ 00:00:00
+*M0F)F
+*M0F)F
+;L a)F
+`a0F!i
+PD-3.0
+USB3.0
+;M0F)F
+USB3.0
+gN8F1F
+.M0F)F
+\M8Fij
+QO@F9F
+-M0F)F
+!N8F1F
+P2408S
+ 00:00:00
+JC_M_P2408S_version1.27
+FMM hKNo
+K#d"-!( 
+K#d"-!( 
+0"<!hi
+2F;F@FIF
+"%K F1F
+SF!F8F
+0123456789abcdef
+0123456789ABCDEF
+***********
+D;4.200
+H#*F%!
+H#2F%!8F
+H#*F%!
+H#2F%!8F
+H#*F%!
+H#2F%!8F
+H#2F%!8F
+H#*F%!
+H#*F%!
+H#2F%!8F
+#<ffffff
+u<33S@
+#<333?o
+pJqIP-'
+8J9HP-'
+H#*F%!
+H#2F%!8F
+H#*F%!
+H#2F%!8F
+H#*F%!
+H#2F%!8F
+H#2F%!8F
+H#*F%!
+H#*F%!
+H#2F%!8F
+h``(IH`)I
+FMy iNJOKw
+ khaix
+LH<!k@
+ a$M`=
+"F9F@F
+#F*F1F8F
+pc"Bpi!
+qz#Cqx#
+rt"Br3"
+s2#Cs0!
+&H#J"I
+F&L$H*F
+b j(D bO
+F&M85hx
+h`hx(plp H80
+h`hx(plp
+ `q F!y<M
+`ihA`)
+ JC_image_end
+image_ack
+ JCXX_open
+JC_identity
+JC_hardware
+JC_version
+JC_M_P2408_version1.27
+JC_M_P2408S_version1.27
+JC_image
+JC_User
+hardware%s
+ JC_reset
+JC_Read_Set
+JC_Set:
+image_start
+image_restart
+JC_Out_Open:
+JC_Out_Close:
+JC_cv_upload_open
+JC_cv_upload_close
+AIXUN_SET_DATE:
+AIXUN_READ_DATE
+ JC_LANGUAGE:CH
+ JC_LANGUAGE:EN
+ JC_OK
+ JC_OK
+ JC_Set:DC%0.3f,BATT%0.3f,DCCV,BATTCV
+-J-MP;
+@JC_FAIL
+ JC_OK
+%s %d %s
+pG33S@
+ jcid_update_mode
+"%(*,/25
+ JC_LANGUAGE:EN
+ JC_LANGUAGE:CH
+8mh`@F
+`ihA`)
+%d-%d-%d
+00:00:00
+g pG4 pGe pGx pG` pG
+ pGc pG
+ pG^ pG
+ pG3 pG
+i*CEiB
+ " 12 
+ " 12 
+F(H)MO
+(ala(i@
+(ala(i@
+BdAdpG
+F H NO
+0a%`8F
+0e%`8F
+0a%`8F
+ pGAapG
+apGAapG-
+@ 4IAd4I
+c(IAc@
+@P%IAd%I
+A~@r@b@M@
+",$*%+&O
+",$*%+&O
+F%`&`;F
+%;F"FYFPF
+ JCID_P2408S
+ JCID_P2408S_
+ Over Alarm
+ Over Alarm
+Language
+Sounds
+Current reset
+Restore
+Cleared
+Restored
+DC-V Adjust
+Quick-V Set
+English
+ Over Alarm
+Alert-I set
+I-Range Show
+Dial-display
+Curve-display
+Quick-V Set
+Voltage-Set
+ Over Alarm
+Alert-I set
+I-Range Show
+Dial-display
+Curve-display
+One-Key Boot
+Voltage-Set
+ Over Alarm
+SC-REP
+Interval
+ Over Alarm
+Model:
+MAX-CAP:
+SET-CAP:
+CycleCnt:
+Connected
+Charge complete
+Please check battery
+Batt-QC
+      
+ Over Alarm
+Preview
+ Over Alarm
+DC-out
+SC-REP
+Batt-QC
+Preview
+BA-CAL
+\"!F*H
+(H6"!F
+H:F DIF
+@"J!E 
+A"<!E 
+@"p!E 
+`BhB`BhB`BhB
+CA`Ah!
+qA`AhR
+aA`AhR
+QA`AhR
+dpGBcpG
+AAdpGAlA
+`@ !iHb
+%&O)F@F7
+a`iFaaiO
+a:F1F F
+ek*h+i
+GsC;C+a
+ pG@iAh!
+` i(D a
+sK`AiKhC
+F`iAh!
+` i0D a
+UUUUUP
+UUUUUP
+UUUUP?
+`` 00000000 ``
+00  ``@
+``````
+8`0pp?
+p``````p
+```````````
+``>``s@
+F5g5-f
+-e-E-E-E-E-
+___i777L;;;EXXXG[[[KaaaNfffOjjjOnnnQkkkPhhhOfffOaaaM\\\KWWWHVVVH^^^KmmmNZZZS[[[mfff
+444p)))t111x777z;;;|@@@
+UUUR)))
+JJJ1WWW
+{-cmkMkMk-k-c
+ p    
+L @(|E
+ >~"D"
+HBHBOB?B
+LuLu0.
+5u5u$.
+UUUUU@
+iiiHiii
+iii7iii
+iiihiiiwiiiwiii1iii
+iii8iiiwiiiwiiiwiiiwiiiwiiiwiiiwiiiwiiiwiiiwiiiwiiiwiiiwiii[iii
+iiiwiiiwiiiliii.iii
+iiiyiii
+iii2iii
+iiiiiii
+iiixiii
+iii-iii
+iiieiii
+iiiyiii
+iiixiii
+iii'iii3iii
+iiiWiii3iii
+iiixiii
+iii-iii
+iiixiii
+iiiKiii
+iiiZiii
+iii-iii
+iiixiii
+iii-iii
+iiixiii
+iiixiii
+iii<iii
+iiiHiii
+iii$iii
+iii`iii
+iii-iii
+iiixiii
+iiiXiii
+iii-iii
+iiixiii
+iii<iii
+iiixiii
+iii<iii
+iiixiii
+iiiKiii
+iiixiii
+iiiTiii
+iiiAiii
+iii iii
+ `    p
+p     p
+      
+p@@@@@p
+`     p
+       
+@pHHp@
+` 0(0 p
+``00000``
+0p00000x
+``````
+0000000
+xx0000
+000000000
+``````
+xx00``
+00000000000
+```````
+8TPpx<
+0 ``````` 0
+@```````@
+   @@@
+000```
+~```~````~
+~````~````
+``````````
+`````````~
+p```````````p
+@@@   
+```````````
+```lvfffvl
+<f```f<
+6nfffn6
+<ff~`f<
+``````
+6nfffn6
+```lvfffff
+```````
+`````````
+```flxxllf
+``````````
+w`f`f`f`f`f`
+lvfffff
+<fffff<
+lvfffvl```
+6nfffn6
+x``````
+`````0
+fffffn6
+lll8880
+8`````
+`````8
+@@@@@@@@@@@@
+ppppppp  
+880ppppppppp008
+`pp08888888880pp`
+0000p````
+ppppppppppp
+pppppppppp
+pppppppppp
+ppppppppppppp
+x<x<||||||v
+ppxp|p|p~pvpwpsps
+8pp8p8p8p8p88p?
+8pp8p8p8q8s
+ppppppppppppppppppx
+8pppppp8
+|||ppppppppppp|||
+````p0000
+88888888888
+pppppppp
+pppppppppp
+pppppppppppp
+ppppppppppppp
+v~xppppppp
+pppppp|<
+`````````````````
+000008
+888888888
+88pppppppp088
+8000````
+`g<`g<`g8
+888888?
+p8p8p8p8p8p8
+p8p8p8p8p8p8
+ppppppppppppppp
+8p88888
+p8x8x8|8~8v8w8s8s
+8x888x?
+888888?
+8p88888
+xp8xx?
+p8p8p8p8p8p8p8p8p8p8p8xx?
+xpppppp8
+p8p88p
+8pp8p8
+>>>8888888888888>>>
+````0008
+8888888888888
+ppppppppppx
+pppppppppp8
+888888888
+pppppppppp8
+pppppppppppppppp
+ppppppppppp
+ppppppppppppp
+ppppppppppppppp
+pppppppppppppppp
+pppppppppp8
+ppppppppppx
+pppppppppp8
+xpppppppp
+ppppppp|<
+ppppppppppppppppx
+00000000000000000000
+88888<
+<<<<<<<<<
+xxxxxx0
+8888pppp
+<x<xx<x<x<x<x<x<x<x<x<x<<x<x
+<|x<x<
+<x<x<<x?
+<x<|x?
+|xx<x<x<x<8<<x
+||x<x<x<<x
+<xx<x<x<x<||?
+<xx8x<x<x<x<<|?
+8xx|x?
+<<<<<<<<<<<<<<<<<<<<
+pppp8888
+>xxxxxx
+<xx8x<
+<<<<<<<<<<<<<<<
+<<<<<<<<<<<<<<<<<
+<<<x<p<
+<x<x<<<<
+<<<<<<<<<<<<<<<<<<<<
+x<x<x<88<x<x
+pxppppppx
+x<x<<x
+<xx<x<
+x<x<x8<x<x
+8888888888888888888888888
+!)1:BJR[cks{
+ $(-159=AEIMQUY]aeimquy}
+    !!!!""""####$$$$%%%%&&&&''''(((())))*****++++,,,,----....////0000111122223333444455556666777788889999::::;;;;<<<<====>>>>???
+@@@@@@
+h(((((
+0HH00HHH
+@@@@@@
+@@@@@@
+@@@@@@
+@@@@@@
+PP    
+@@@@@@
+@@@@@@
+@@@@@@
+@@@@@@
+PP  @@
+PP  @@
+@@@@@@
+@@     @@
+   @@@@@
+ `     p
+@@@@@@
+       
+PP    
+@@@@@   
+         
+@@@@@@
+PP  @@
+@@@@@@@@@@@
+@@@@0@@@@
+LUUUUU
+'f?FO-
+@@@@@@@@@AAAAA@@@@@@@@@@@@@@@@@@
+          
+{work:%d,channel:%d,out:%d,%d,%d,V:%0.3f,I:%0.3f,V:%0.3f,I:%0.3f,V:%0.3f,I:%0.4f}
+{host:{T:%u},out:{{S:%d,V:%0.3f,I:%0.3f},{S:%d,V:%0.3f,I:%0.3f},{S:%d,V:%0.3f,I:%0.3f}}
+@@33S@,&:@
+E)Pid!
+AiXUN ID H 
+DK39391BDVSM6YJ7G
+F8Y941405Y6
+GJJ9366SK3ML7CFAR
+,246j8nrl
+@@@22)

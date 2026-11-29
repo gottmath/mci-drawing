@@ -1,0 +1,14 @@
+imgs	000703e3
+contents_widget	0d86b364
+AiXun	0047efbe
+dialog	06af8357
+message_box	073ccc48
+login_dialog	0bc4c3d7
+microscopy_widget	0bdc8864
+fun_area_page	00fed775
+body_widget	060d1a24
+top_form	0665d9ed
+WIFI_dialog	0518f6b7
+register_dialog	09bbf937
+projection_screen_widget	04f44944
+res	000078c3

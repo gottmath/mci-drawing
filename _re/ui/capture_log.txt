@@ -1,0 +1,15 @@
+window rect: 93,68 1600x900; hwnd=2163666
+PrintWindow result: False
+
+Name                   Length
+----                   ------
+desktop_full.png       210761
+region_bottom_bar.png    7726
+region_canvas.png       69797
+region_left_tools.png    4444
+region_right_panel.png   2437
+region_top_menu.png      6575
+window_full_screen.png  93117
+
+
+

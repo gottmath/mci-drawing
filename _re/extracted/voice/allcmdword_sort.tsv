@@ -1,0 +1,336 @@
+语义标签	命令词	命令词类型	命令词	命令词类型		筛选1	筛选2	筛选3	筛选4
+1	小艾小艾	唤醒词	HELLO-AISHA	唤醒词	hello-aisha					BS08
+2	连接电源	命令词	CONNECT-POWER	命令词	connect-power		电源
+3	断开电源	命令词	DISCONNECT-POWER	命令词	disconnect-power		电源
+4	连接风枪	命令词	CONNECT-HOT-AIR-GUN	命令词	connect-hot-air-gun	风枪
+5	断开风枪	命令词	DISCONNECT-HOT-AIR-GUN	命令词	disconnect-hot-air-gun	风枪
+6	连接焊台	命令词	CONNECT-SOLDERING-STATION	命令词	connect-soldering-station			焊台
+7	断开焊台	命令词	DISCONNECT-SOLDERING-STATION	命令词	disconnect-soldering-station			焊台
+8	芝麻开门	命令词	OPEN-SESAME	命令词	open-sesame	风枪	电源	焊台
+9	芝麻风枪	命令词	SESAME-AIR	命令词	sesame-air
+10	芝麻焊台	命令词	SESAME-SOLDER	命令词	sesame-solder
+11	芝麻电源	命令词	SESAME-POWER	命令词	sesame-power
+51	系统设置	命令词	SYSTEM-SETTINGS	命令词	system-settings	风枪	电源	焊台
+52	深色模式	命令词	DARK-MODE	命令词	dark-mode	风枪		焊台
+53	浅色模式	命令词	LIGHT-MODE	命令词	light-mode	风枪	电源	焊台
+54	打开声音	命令词	SOUND-ON	命令词	sound-on	风枪	电源	焊台
+55	关闭声音	命令词	SOUND-OFF	命令词	sound-off	风枪	电源	焊台
+56	切换中文	命令词	SWITCH-TO-CHINESE	命令词	switch-to-chinese	风枪	电源	焊台
+57	切换英文	命令词	SWITCH-TO-ENGLISH	命令词	switch-to-english	风枪		焊台
+58	切换俄文	命令词	SWITCH-TO-RUSSIAN	命令词	switch-to-russian	风枪	电源	焊台
+59	检查更新	命令词	CHECK-UPDATE	命令词	check-update	风枪	电源	焊台
+60	下载更新	命令词	DOWNLOAD-UPDATE	命令词	download-update	风枪	电源	焊台
+61	确定	命令词	YES	命令词	yes	风枪	电源	焊台
+62	取消	命令词	NO	命令词	no	风枪	电源	焊台
+63	还原出厂	命令词	RESET	命令词	reset	风枪	电源	焊台
+64	M一通道	命令词	M-ONE-CHANNEL	命令词	m-one-channel	风枪	电源	焊台
+65	M二通道	命令词	M-TWO-CHANNEL	命令词	m-two-channel	风枪	电源	焊台
+66	M三通道	命令词	M-THREE-CHANNEL	命令词	m-three-channel	风枪	电源	焊台
+67	保存	命令词	SAVE	命令词	save	风枪	电源	焊台
+68	曲线界面	命令词	CURVE-INTERFACE	命令词	curve-interface	风枪	电源	焊台
+69	数字界面	命令词	DIGITAL-INTERFACE	命令词	digital-interface	风枪	电源	焊台
+70	解除锁定	命令词	UNLOCK	命令词	unlock	风枪	电源	焊台
+71	打开网络	命令词	NETWORK-ON	命令词	network-on	风枪	电源	焊台
+72	关闭网络	命令词	NETWORK-OFF	命令词	network-off	风枪	电源	焊台
+73	主界面	命令词	HOME	命令词	home	风枪	电源	焊台
+74	下一项	命令词	NEXT	命令词	next	风枪	电源	焊台
+80	极速模式	命令词	RAPID-MODE	命令词	rapid-mode	风枪
+81	标准模式	命令词	STANDARD-MODE	命令词	standard-mode	风枪
+82	柔和模式	命令词	SOFT-MODE	命令词	soft-mode	风枪
+83	强制加热	命令词	FORCE-HEATING	命令词	force-heating	风枪
+84	连续加热	命令词	CONTINUOUS-HEATING	命令词	continuous-heating	风枪
+85	冷风模式	命令词	COLD-AIR-MODE	命令词	cold-air-mode	风枪
+86	连续冷风	命令词	CONTINUOUS-COLD-AIR	命令词	continuous-cold-air	风枪		焊台
+87	停止加热	命令词	STOP-HEATING	命令词	stop-heating	风枪
+88	分段拆焊	命令词	SEGMENT-DISMANTLE	命令词	segment-dismantle	风枪
+89	曲线拆焊	命令词	CURVE-DISMANTLE	命令词	curve-dismantle	风枪
+90	休眠风速	命令词	STANDBY-WIND-SPEED	命令词	standby-wind-speed	风枪
+91	切换用户一	命令词	SWITCH-TO-USER-ONE	命令词	switch-to-user-one	风枪
+92	切换用户二	命令词	SWITCH-TO-USER-TWO	命令词	switch-to-user-two	风枪
+93	切换用户三	命令词	SWITCH-TO-USER-THREE	命令词	switch-to-user-three	风枪
+94	拆卸C批优	命令词	REMOVE-CENTRAL-PROCESSING-UNIT	命令词	remove-central-processing-unit	风枪
+95	安装C批优	命令词	INSTALL-CENTRAL-PROCESSING-UNIT	命令词	install-central-processing-unit	风枪
+96	拆安卓字库	命令词	REMOVE-ANDROID-HARD-DISK	命令词	remove-android-hard-disk	风枪
+97	爱凤除胶	命令词	IPHONE-GLUE-CLEANING	命令词	iphone-glue-cleaning	风枪
+98	拆主板座子	命令词	REMOVE-MAIN-BOARD-SOCKET	命令词	remove-main-board-socket	风枪
+100	左边通道	命令词	LEFT-CHANNEL	命令词	left-channel			焊台
+101	右边通道	命令词	RIGHT-CHANNEL	命令词	right-channel			焊台
+102	温度补偿	命令词	TEMPERATURE-COMPENSATION	命令词	temperature-compensation			焊台
+103	打开补偿	命令词	COMPENSATION-ON	命令词	compensation-on			焊台
+104	关闭补偿	命令词	COMPENSATION-OFF	命令词	compensation-off			焊台
+105	休眠温度	命令词	STANDBY-TEMPERATURE	命令词	standby-temperature			焊台
+106	打开休眠	命令词	STANDBY-ON	命令词	standby-on			焊台
+107	关闭休眠	命令词	STANDBY-OFF	命令词	standby-off			焊台
+108	休眠十秒	命令词	STANDBY-TEN-SECONDS	命令词	standby-ten-seconds			焊台
+109	休眠三十秒	命令词	STANDBY-THIRTY-SECONDS	命令词	standby-thirty-seconds			焊台
+110	休眠一分钟	命令词	STANDBY-ONE-MINUTE	命令词	standby-one-minute			焊台
+111	五分钟	命令词	FIVE-MINUTES	命令词	five-minutes			焊台
+112	十分钟	命令词	TEN-MINUTES	命令词	ten-minutes			焊台
+113	三十分钟	命令词	THIRTY-MINUTES	命令词	thirty-minutes			焊台
+114	六十分钟	命令词	SIXTY-MINUTES	命令词	sixty-minutes			焊台
+115	打开休眠延迟	命令词	STANDBY-DELAY-ON	命令词	standby-delay-on			焊台
+116	关闭休眠延迟	命令词	STANDBY-DELAY-OFF	命令词	standby-delay-off			焊台
+117	华氏度	命令词	FAHRENHEIT	命令词	fahrenheit			焊台
+118	摄氏度	命令词	CELSIUS	命令词	celsius			焊台
+119	打开屏保	命令词	SCREEN-SAVER-ON	命令词	screen-saver-on			焊台
+120	关闭屏保	命令词	SCREEN-SAVER-OFF	命令词	screen-saver-off			焊台
+121	打开检测	命令词	DETECTION-ON	命令词	detection-on			焊台
+122	关闭检测	命令词	DETECTION-OFF	命令词	detection-off			焊台
+123	打开安全保护	命令词	SECURITY-ON	命令词	security-on		电源	焊台
+124	关闭安全保护	命令词	SECURITY-OFF	命令词	security-off		电源	焊台
+125	还原温度	命令词	RESET-TEMPERATURE	命令词	reset-temperature			焊台
+126	还原语言	命令词	RESET-LANGUAGE	命令词	reset-language			焊台
+130	打开DC输出	命令词	DC-OUTPUT-ON	命令词	dc-output-on		电源
+131	启动DC输出	命令词	START-DC-OUTPUT	命令词	start-dc-output		电源
+132	打开一键开机	命令词	ONE-KEY-BOOT-ON	命令词	one-key-boot-on		电源
+133	启动一键开机	命令词	START-ONE-KEY-BOOT	命令词	start-one-key-boot		电源
+134	预览界面	命令词	PREVIEW-INTERFACE	命令词	preview-interface		电源
+135	快充界面	命令词	FAST-CHARGE-INTERFACE	命令词	fast-charge-interface		电源
+136	打开短路修复	命令词	SHORT-CIRCUIT-ON	命令词	short-circuit-on		电源
+137	启动短路修复	命令词	START-SHORT-CIRCUIT	命令词	start-short-circuit		电源
+138	恒流模式	命令词	CONSTANT-CURRENT-MODE	命令词	constant-current-mode		电源
+139	恒压模式	命令词	CONSTANT-VOLTAGE-MODE	命令词	constant-voltage-mode		电源
+140	C口曲线	命令词	C-PORT-CURVE	命令词	c-port-curve		电源
+141	A口曲线	命令词	A-PORT-CURVE	命令词	a-port-curve		电源
+142	量程三百毫安	命令词	RANGE-THREE-HUNDRED-MILLI-AMPERE	命令词	range-three-hundred-milli-ampere		电源
+143	量程二安	命令词	RANGE-TWO-AMPERE	命令词	range-two-ampere		电源
+144	量程三安	命令词	RANGE-THREE-AMPERE	命令词	range-three-ampere		电源
+145	量程五安	命令词	RANGE-FIVE-AMPERE	命令词	range-five-ampere		电源
+146	量程八安	命令词	RANGE-EIGHT-AMPERE	命令词	range-eight-ampere		电源
+147	电流清零	命令词	CURRENT-CLEAR	命令词	current-clear		电源
+148	指针界面	命令词	POINTER-INTERFACE	命令词	pointer-interface		电源
+149	关闭输出	命令词	OUTPUT-OFF	命令词	output-off		电源
+151	八十度	命令词	EIGHTY-DEGREE	命令词	eighty-degree	风枪		焊台
+152	八十五度	命令词	EIGHTY-FIVE-DEGREE	命令词	eighty-five-degree	风枪		焊台
+153	九十度	命令词	NINETY-DEGREE	命令词	ninety-degree	风枪		焊台
+154	九十五度	命令词	NINETY-FIVE-DEGREE	命令词	ninety-five-degree	风枪		焊台
+155	一百度	命令词	ONE-HUNDRED-DEGREE	命令词	one-hundred-degree	风枪		焊台
+156	一百零五度	命令词				风枪		焊台
+157	一百一十度	命令词	ONE-HUNDRED-AND-TEN-DEGREE	命令词	one-hundred-and-ten-degree	风枪		焊台
+158	一百一十五度	命令词	ONE-HUNDRED-AND-FIFTEEN-DEGREE	命令词	one-hundred-and-fifteen-degree	风枪		焊台
+159	一百二十度	命令词	ONE-HUNDRED-AND-TWENTY-DEGREE	命令词	one-hundred-and-twenty-degree	风枪		焊台
+160	一百二十五度	命令词				风枪		焊台
+161	一百三十度	命令词	ONE-HUNDRED-AND-THIRTY-DEGREE	命令词	one-hundred-and-thirty-degree	风枪		焊台
+162	一百三十五度	命令词				风枪		焊台
+163	一百四十度	命令词	ONE-HUNDRED-AND-FOURTY-DEGREE	命令词	one-hundred-and-fourty-degree	风枪		焊台
+164	一百四十五度	命令词				风枪		焊台
+165	一百五十度	命令词	ONE-HUNDRED-AND-FIFTY-DEGREE	命令词	one-hundred-and-fifty-degree	风枪		焊台
+166	一百五十五度	命令词				风枪		焊台
+167	一百六十度	命令词	ONE-HUNDRED-AND-SIXTY-DEGREE	命令词	one-hundred-and-sixty-degree	风枪		焊台
+168	一百六十五度	命令词				风枪		焊台
+169	一百七十度	命令词	ONE-HUNDRED-AND-SEVENTY-DEGREE	命令词	one-hundred-and-seventy-degree	风枪		焊台
+170	一百七十五度	命令词				风枪		焊台
+171	一百八十度	命令词	ONE-HUNDRED-AND-EIGHTY-DEGREE	命令词	one-hundred-and-eighty-degree	风枪		焊台
+172	一百八十五度	命令词				风枪		焊台
+173	一百九十度	命令词	ONE-HUNDRED-AND-NINETY-DEGREE	命令词	one-hundred-and-ninety-degree	风枪		焊台
+174	一百九十五度	命令词				风枪		焊台
+175	两百度	命令词	TWO-HUNDRED-DEGREE	命令词	two-hundred-degree	风枪		焊台
+176	二百零五度	命令词				风枪		焊台
+177	二百一十度	命令词	TWO-HUNDRED-AND-TEN-DEGREE	命令词	two-hundred-and-ten-degree	风枪		焊台
+178	二百一十五度	命令词	TWO-HUNDRED-AND-FIFTEEN-DEGREE	命令词	two-hundred-and-fifteen-degree	风枪		焊台
+179	二百二十度	命令词	TWO-HUNDRED-AND-TWENTY-DEGREE	命令词	two-hundred-and-twenty-degree	风枪		焊台
+180	二百二十五度	命令词				风枪		焊台
+181	二百三十度	命令词	TWO-HUNDRED-AND-THIRTY-DEGREE	命令词	two-hundred-and-thirty-degree	风枪		焊台
+182	二百三十五度	命令词				风枪		焊台
+183	二百四十度	命令词	TWO-HUNDRED-AND-FOURTY-DEGREE	命令词	two-hundred-and-fourty-degree	风枪		焊台
+184	二百四十五度	命令词				风枪		焊台
+185	二百五十度	命令词	TWO-HUNDRED-AND-FIFTY-DEGREE	命令词	two-hundred-and-fifty-degree	风枪		焊台
+186	二百五十五度	命令词				风枪		焊台
+187	二百六十度	命令词	TWO-HUNDRED-AND-SIXTY-DEGREE	命令词	two-hundred-and-sixty-degree	风枪		焊台
+188	二百六十五度	命令词				风枪		焊台
+189	二百七十度	命令词	TWO-HUNDRED-AND-SEVENTY-DEGREE	命令词	two-hundred-and-seventy-degree	风枪		焊台
+190	二百七十五度	命令词				风枪		焊台
+191	二百八十度	命令词	TWO-HUNDRED-AND-EIGHTY-DEGREE	命令词	two-hundred-and-eighty-degree	风枪		焊台
+192	二百八十五度	命令词				风枪		焊台
+193	二百九十度	命令词	TWO-HUNDRED-AND-NINETY-DEGREE	命令词	two-hundred-and-ninety-degree	风枪		焊台
+194	二百九十五度	命令词				风枪		焊台
+195	三百度	命令词	THREE-HUNDRED-DEGREE	命令词	three-hundred-degree	风枪		焊台
+196	三百零五度	命令词				风枪		焊台
+197	三百一十度	命令词	THREE-HUNDRED-AND-TEN-DEGREE	命令词	three-hundred-and-ten-degree	风枪		焊台
+198	三百一十五度	命令词	THREE-HUNDRED-AND-FIFTEEN-DEGREE	命令词	three-hundred-and-fifteen-degree	风枪		焊台
+199	三百二十度	命令词	THREE-HUNDRED-AND-TWENTY-DEGREE	命令词	three-hundred-and-twenty-degree	风枪		焊台
+200	三百二十五度	命令词				风枪		焊台
+201	三百三十度	命令词	THREE-HUNDRED-AND-THIRTY-DEGREE	命令词	three-hundred-and-thirty-degree	风枪		焊台
+202	三百三十五度	命令词				风枪		焊台
+203	三百四十度	命令词	THREE-HUNDRED-AND-FOURTY-DEGREE	命令词	three-hundred-and-fourty-degree	风枪		焊台
+204	三百四十五度	命令词				风枪		焊台
+205	三百五十度	命令词	THREE-HUNDRED-AND-FIFTY-DEGREE	命令词	three-hundred-and-fifty-degree	风枪		焊台
+206	三百五十五度	命令词				风枪		焊台
+207	三百六十度	命令词	THREE-HUNDRED-AND-SIXTY-DEGREE	命令词	three-hundred-and-sixty-degree	风枪		焊台
+208	三百六十五度	命令词				风枪		焊台
+209	三百七十度	命令词	THREE-HUNDRED-AND-SEVENTY-DEGREE	命令词	three-hundred-and-seventy-degree	风枪		焊台
+210	三百七十五度	命令词				风枪		焊台
+211	三百八十度	命令词	THREE-HUNDRED-AND-EIGHTY-DEGREE	命令词	three-hundred-and-eighty-degree	风枪		焊台
+212	三百八十五度	命令词				风枪		焊台
+213	三百九十度	命令词	THREE-HUNDRED-AND-NINETY-DEGREE	命令词	three-hundred-and-ninety-degree	风枪		焊台
+214	三百九十五度	命令词				风枪		焊台
+215	四百度	命令词	FOUR-HUNDRED-DEGREE	命令词	four-hundred-degree	风枪		焊台
+216	四百零五度	命令词				风枪		焊台
+217	四百一十度	命令词	FOUR-HUNDRED-AND-TEN-DEGREE	命令词	four-hundred-and-ten-degree	风枪		焊台
+218	四百一十五度	命令词	FOUR-HUNDRED-AND-FIFTEEN-DEGREE	命令词	four-hundred-and-fifteen-degree	风枪		焊台
+219	四百二十度	命令词	FOUR-HUNDRED-AND-TWENTY-DEGREE	命令词	four-hundred-and-twenty-degree	风枪		焊台
+220	四百二十五度	命令词				风枪		焊台
+221	四百三十度	命令词	FOUR-HUNDRED-AND-THIRTY-DEGREE	命令词	four-hundred-and-thirty-degree	风枪		焊台
+222	四百三十五度	命令词				风枪		焊台
+223	四百四十度	命令词	FOUR-HUNDRED-AND-FOURTY-DEGREE	命令词	four-hundred-and-fourty-degree	风枪		焊台
+224	四百四十五度	命令词				风枪		焊台
+225	四百五十度	命令词	FOUR-HUNDRED-AND-FIFTY-DEGREE	命令词	four-hundred-and-fifty-degree	风枪		焊台
+351	提高一度	命令词	INCREASE-ONE-DEGREE	命令词	increase-one-degree	风枪		焊台
+352	提高两度	命令词	INCREASE-TWO-DEGREE	命令词	increase-two-degree	风枪		焊台
+353	提高五度	命令词	INCREASE-FIVE-DEGREE	命令词	increase-five-degree	风枪		焊台
+354	提高十度	命令词	INCREASE-TEN-DEGREE	命令词	increase-ten-degree	风枪		焊台
+355	提高二十度	命令词	INCREASE-TWENTY-DEGREE	命令词	increase-twenty-degree	风枪		焊台
+356	提高五十度	命令词	INCREASE-FIFTY-DEGREE	命令词	increase-fifty-degree	风枪		焊台
+357	降低一度	命令词	REDUCE-ONE-DEGREE	命令词	reduce-one-degree	风枪		焊台
+358	降低两度	命令词	REDUCE-TWO-DEGREE	命令词	reduce-two-degree	风枪		焊台
+359	降低五度	命令词	REDUCE-FIVE-DEGREE	命令词	reduce-five-degree	风枪		焊台
+360	降低十度	命令词	REDUCE-TEN-DEGREE	命令词	reduce-ten-degree	风枪		焊台
+361	降低二十度	命令词	REDUCE-TWENTY-DEGREE	命令词	reduce-twenty-degree	风枪		焊台
+362	降低五十度	命令词	REDUCE-FIFTY-DEGREE	命令词	reduce-fifty-degree	风枪
+	风速十								吸烟仪
+401	风速十五	命令词	WIND-SPEED-FIFTEEN	命令词	wind-speed-fifteen	风枪
+402	风速二十	命令词	WIND-SPEED-TWENTY	命令词	wind-speed-twenty	风枪			吸烟仪
+403	风速二十五	命令词	WIND-SPEED-TWENTY-FIVE	命令词	wind-speed-twenty-five	风枪
+404	风速三十	命令词	WIND-SPEED-THIRTY	命令词	wind-speed-thirty	风枪			吸烟仪
+405	风速三十五	命令词	WIND-SPEED-THIRTY-FIVE	命令词	wind-speed-thirty-five	风枪
+406	风速四十	命令词	WIND-SPEED-FOURTY	命令词	wind-speed-fourty	风枪			吸烟仪
+407	风速四十五	命令词	WIND-SPEED-FOURTY-FIVE	命令词	wind-speed-fourty-five	风枪
+408	风速五十	命令词	WIND-SPEED-FIFTY	命令词	wind-speed-fifty	风枪			吸烟仪
+409	风速五十五	命令词	WIND-SPEED-FIFTY-FIVE	命令词	wind-speed-fifty-five	风枪
+410	风速六十	命令词	WIND-SPEED-SIXTY	命令词	wind-speed-sixty	风枪			吸烟仪
+411	风速六十五	命令词	WIND-SPEED-SIXTY-FIVE	命令词	wind-speed-sixty-five	风枪
+412	风速七十	命令词	WIND-SPEED-SEVENTY	命令词	wind-speed-seventy	风枪			吸烟仪
+413	风速七十五	命令词	WIND-SPEED-SEVENTY-FIVE	命令词	wind-speed-seventy-five	风枪
+414	风速八十	命令词	WIND-SPEED-EIGHTY	命令词	wind-speed-eighty	风枪			吸烟仪
+415	风速八十五	命令词	WIND-SPEED-EIGHTY-FIVE	命令词	wind-speed-eighty-five	风枪
+416	风速九十	命令词	WIND-SPEED-NINETY	命令词	wind-speed-ninety	风枪			吸烟仪
+417	风速九十五	命令词	WIND-SPEED-NINETY-FIVE	命令词	wind-speed-ninety-five	风枪
+418	风速一百	命令词	WIND-SPEED-ONE-HUNDRED	命令词	wind-speed-one-hundred	风枪			吸烟仪
+419	风速一百零五	命令词	WIND-SPEED-ONE-HUNDRED-AND-FIVE	命令词	wind-speed-one-hundred-and-five	风枪
+420	风速一百一十	命令词	WIND-SPEED-ONE-HUNDRED-AND-TEN	命令词	wind-speed-one-hundred-and-ten	风枪
+421	风速一百一十五	命令词	WIND-SPEED-ONE-HUNDRED-AND-FIFTEEN	命令词	wind-speed-one-hundred-and-fifteen	风枪
+422	风速一百二十	命令词	WIND-SPEED-ONE-HUNDRED-AND-TWENTY	命令词	wind-speed-one-hundred-and-twenty	风枪
+423	风速一百二十五	命令词	WIND-SPEED-ONE-HUNDRED-AND-TWENTY-FIVE	命令词	wind-speed-one-hundred-and-twenty-five	风枪
+424	风速一百三十	命令词	WIND-SPEED-ONE-HUNDRED-AND-THIRTY	命令词	wind-speed-one-hundred-and-thirty	风枪
+425	风速一百三十五	命令词	WIND-SPEED-ONE-HUNDRED-AND-THIRTY-FIVE	命令词	wind-speed-one-hundred-and-thirty-five	风枪
+426	风速一百四十	命令词	WIND-SPEED-ONE-HUNDRED-AND-FOURTY	命令词	wind-speed-one-hundred-and-fourty	风枪
+427	风速一百四十五	命令词	WIND-SPEED-ONE-HUNDRED-AND-FOURTY-FIVE	命令词	wind-speed-one-hundred-and-fourty-five	风枪
+428	风速一百五十	命令词	WIND-SPEED-ONE-HUNDRED-AND-FIFTY	命令词	wind-speed-one-hundred-and-fifty	风枪
+501	风速加一	命令词	WIND-SPEED-INCREASE-ONE	命令词	wind-speed-increase-one	风枪
+502	风速加二	命令词	WIND-SPEED-INCREASE-TWO	命令词	wind-speed-increase-two	风枪
+503	风速加五	命令词	WIND-SPEED-INCREASE-FIVE	命令词	wind-speed-increase-five	风枪
+504	风速加十	命令词	WIND-SPEED-INCREASE-TEN	命令词	wind-speed-increase-ten	风枪
+505	风速减一	命令词	WIND-SPEED-REDUCE-ONE	命令词	wind-speed-reduce-one	风枪
+506	风速减二	命令词	WIND-SPEED-REDUCE-TWO	命令词	wind-speed-reduce-two	风枪
+507	风速减五	命令词	WIND-SPEED-REDUCE-FIVE	命令词	wind-speed-reduce-five	风枪
+508	风速减十	命令词	WIND-SPEED-REDUCE-TEN	命令词	wind-speed-reduce-ten	风枪
+700	四点二伏	命令词	FOUR-POINT-TWO-VOLT	命令词	four-point-two-volt		电源
+701	四点五伏	命令词	FOUR-POINT-FIVE-VOLT	命令词	four-point-five-volt		电源
+702	一伏	命令词	ONE-VOLT	命令词	one-volt		电源
+703	二伏	命令词	TWO-VOLT	命令词	two-volt		电源
+704	三伏	命令词	THREE-VOLT	命令词	three-volt		电源
+705	四伏	命令词	FOUR-VOLT	命令词	four-volt		电源
+706	五伏	命令词	FIVE-VOLT	命令词	five-volt		电源
+707	六伏	命令词	SIX-VOLT	命令词	six-volt		电源
+708	七伏	命令词	SEVEN-VOLT	命令词	seven-volt		电源
+709	八伏	命令词	EIGHT-VOLT	命令词	eight-volt		电源
+710	九伏	命令词	NINE-VOLT	命令词	nine-volt		电源
+711	十伏	命令词	TEN-VOLT	命令词	ten-volt		电源
+712	十一伏	命令词	ELEVEN-VOLT	命令词	eleven-volt		电源
+713	十二伏	命令词	TWELVE-VOLT	命令词	twelve-volt		电源
+714	十三伏	命令词	THIRTEEN-VOLT	命令词	thirteen-volt		电源
+715	十四伏	命令词	FOURTEEN-VOLT	命令词	fourteen-volt		电源
+716	十五伏	命令词	FIFTEEN-VOLT	命令词	fifteen-volt		电源
+717	十六伏	命令词	SIXTEEN-VOLT	命令词	sixteen-volt		电源
+718	十七伏	命令词	SEVENTEEN-VOLT	命令词	seventeen-volt		电源
+719	十八伏	命令词	EIGHTEEN-VOLT	命令词	eighteen-volt		电源
+720	十九伏	命令词	NINETEEN-VOLT	命令词	nineteen-volt		电源
+721	二十伏	命令词	TWENTY-VOLT	命令词	twenty-volt		电源
+722	二十一伏	命令词	TWENTY-ONE-VOLT	命令词	twenty-one-volt		电源
+723	二十二伏	命令词	TWENTY-TWO-VOLT	命令词	twenty-two-volt		电源
+724	二十三伏	命令词	TWENTY-THREE-VOLT	命令词	twenty-three-volt		电源
+725	二十四伏	命令词	TWENTY-FOUR-VOLT	命令词	twenty-four-volt		电源
+726	二十五伏	命令词	TWENTY-FIVE-VOLT	命令词	twenty-five-volt		电源
+727	二十六伏	命令词	TWENTY-SIX-VOLT	命令词	twenty-six-volt		电源
+728	二十七伏	命令词	TWENTY-SEVEN-VOLT	命令词	twenty-seven-volt		电源
+729	二十八伏	命令词	TWENTY-EIGHT-VOLT	命令词	twenty-eight-volt		电源
+730	二十九伏	命令词	TWENTY-NINE-VOLT	命令词	twenty-nine-volt		电源
+731	三十伏	命令词	THIRTY-VOLT	命令词	thirty-volt		电源
+732	三十一伏	命令词	THIRTY-ONE-VOLT	命令词	thirty-one-volt		电源
+733	三十二伏	命令词	THIRTY-TWO-VOLT	命令词	thirty-two-volt		电源
+850	四点一安	命令词	FOUR-POINT-ONE-AMPERE	命令词	four-point-one-ampere		电源
+851	两安	命令词					电源
+852	一安	命令词	ONE-AMPERE	命令词	one-ampere		电源
+853	二安	命令词	TWO-AMPERE	命令词	two-ampere		电源
+854	三安	命令词	THREE-AMPERE	命令词	three-ampere		电源
+855	四安	命令词	FOUR-AMPERE	命令词	four-ampere		电源
+856	五安	命令词	FIVE-AMPERE	命令词	five-ampere		电源
+857	六安	命令词	SIX-AMPERE	命令词	six-ampere		电源
+858	七安	命令词	SEVEN-AMPERE	命令词	seven-ampere		电源
+859	八安	命令词	EIGHT-AMPERE	命令词	eight-ampere		电源
+900	加零点一伏	命令词	ADD-ZERO-POINT-ONE-VOLT	命令词	add-zero-point-one-volt		电源
+901	加零点二伏	命令词	ADD-ZERO-POINT-TWO-VOLT	命令词	add-zero-point-two-volt		电源
+902	加零点五伏	命令词	ADD-ZERO-POINT-FIVE-VOLT	命令词	add-zero-point-five-volt		电源
+903	减零点一伏	命令词	MINUS-ZERO-POINT-ONE-VOLT	命令词	minus-zero-point-one-volt		电源
+904	减零点二伏	命令词	MINUS-ZERO-POINT-TWO-VOLT	命令词	minus-zero-point-two-volt		电源
+905	减零点五伏	命令词	MINUS-ZERO-POINT-FIVE-VOLT	命令词	minus-zero-point-five-volt		电源
+906	加零点一安	命令词	ADD-ZERO-POINT-ONE-AMPERE	命令词	add-zero-point-one-ampere		电源
+907	加零点二安	命令词	ADD-ZERO-POINT-TWO-AMPERE	命令词	add-zero-point-two-ampere		电源
+908	加零点五安	命令词	ADD-ZERO-POINT-FIVE-AMPERE	命令词	add-zero-point-five-ampere		电源
+909	减零点一安	命令词	MINUS-ZERO-POINT-ONE-AMPERE	命令词	minus-zero-point-one-ampere		电源
+910	减零点二安	命令词	MINUS-ZERO-POINT-TWO-AMPERE	命令词	minus-zero-point-two-ampere		电源
+911	减零点五安	命令词	MINUS-ZERO-POINT-FIVE-AMPERE	命令词	minus-zero-point-five-ampere		电源
+950	工作十秒	命令词	WORKING-TEN-SECONDS	命令词	working-ten-seconds		电源
+951	工作三十秒	命令词	WORKING-THIRTY-SECONDS	命令词	working-thirty-seconds		电源
+952	工作一分钟	命令词	WORKING-ONE-MINUTE	命令词	working-one-minute		电源
+									吸烟仪
+	工作模式								吸烟仪
+	休眠模式								吸烟仪
+	打开白灯								吸烟仪
+	打开绿灯								吸烟仪
+	关闭灯光								吸烟仪
+	亮度十								吸烟仪
+	亮度二十								吸烟仪
+	亮度三十								吸烟仪
+	亮度四十								吸烟仪
+	亮度五十								吸烟仪
+	亮度六十								吸烟仪
+	亮度七十								吸烟仪
+	亮度八十								吸烟仪
+	亮度九十								吸烟仪
+	亮度一百								吸烟仪
+	打开联动								吸烟仪
+	关闭联动								吸烟仪
+	音量一									BS08
+	音量二									BS08
+	音量三									BS08
+	音量四									BS08
+	音量五									BS08
+	音量六									BS08
+	音量七									BS08
+	休眠两分钟									BS08
+	休眠五分钟									BS08
+	间隔一分钟									BS08
+	间隔两分钟									BS08
+	间隔三分钟									BS08
+	间隔四分钟									BS08
+	间隔五分钟									BS08
+	打开按键音									BS08
+	关闭按键音									BS08
+	打开语音播报									BS08
+	关闭语音播报									BS08
+	清除所有设备									BS08
+	断开本设备									BS08
+	中文命令词
+	1、一般为4-6个字，4个字最佳，过短容误识高，过长不便用户呼叫和记忆；
+	2、命令词中相邻汉字的声韵母区分度越大越好；
+	3、符合用户的语言习惯，是常用的说法，内容具体直接；
+	4、应避免使用日常用语，如：“吃饭啦”;
+	5、生僻字和零声母字应尽量避免，如“语音识别”中“语音”两个字均为零声母字;
+	6、命令词中的字最好不要有语气词，如“啊”、“呢”等;
+	7、应避免使用叠词，如：“你好你好”;
+	8、中文命令词中只能由纯汉字组成,不允许有空格,逗号等其他字符;
+	9、命令词中的数字需要以汉字表示，如“调高一度”、“二十六度”
+	10、若您还未确定命令词，建议您从平台的“命令词推荐”中选择。
+命令词推荐【https://document.chipintelli.com/%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/%E5%91%BD%E4%BB%A4%E8%AF%8D%E6%8E%A8%E8%8D%90/】
+唤醒词推荐【https://document.chipintelli.com/%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/%E5%94%A4%E9%86%92%E8%AF%8D%E6%8E%A8%E8%8D%90/】

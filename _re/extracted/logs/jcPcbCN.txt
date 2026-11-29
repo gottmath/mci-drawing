@@ -1,0 +1,8107 @@
+[2025-01-10    Ver2.0.250110]
+	新增3款机型走线图：
+	1、SX S20+ G9860
+	2、SX S20+ G986W
+	3、SX S20+ G986N
+	新增8款机型实物图：
+	1、OPP FindX7 Ultra
+	2、OPP Realme 12Pro
+	3、OPP Realme Neo6SE
+	4、SX S20+ G986N
+	5、SX S20+ G9860
+	6、VIV iqoo Neo9Pro
+	7、VIV iqoo Neo9SPro
+	8、VIV X Fold3
+	修正1款机型实物图：
+	1、SX S20+ G986W
+	修正4款机型阻值：
+	1、iphxne11
+	2、iphxne15Pro
+	3、荣YAO X10
+	4、HW 畅享20Plus
+	修正售后机型错误：
+	1、iphxne14Plus主板走线，网络错误
+[2025-01-03    Ver2.0.250103]
+	新增13款机型点位图：
+	1、VIV S7版本2
+	2、SX S20Ultra G988BR
+	3、SX S20Ultra G988B
+	4、SX M20 M205FN
+	5、SX M20 M205F
+	6、SX M20 M205G
+	7、SX Z Flip F7000
+	8、SX Z Flip F700F
+	9、SX Z Flip F700M
+	10、SX Z Flip F700J
+	11、SX Z Flip F700U
+	12、SX Z Flip F700U1
+	13、SX Z Flip F700W
+	新增2款机型走线图：
+	1、iphxne16Pro红外点阵排线
+	2、iPxdPro4(2020 12.9in)_WIFI_A2229
+	新增11款机型实物图：
+	1、OPP Realme 12Pro
+	2、OPP Realme Neo6SE
+	3、SX M20 M205F
+	4、SX S20Ultra G988BR
+	5、SX Z Flip F700J
+	6、SX Z Flip F700M
+	7、SX Z Flip F700U
+	8、SX Z Flip F700W
+	9、SX Z Flip F7000
+	10、VIV iqoo Neo9SPro
+	11、VIV X Fold3
+	新增8款机型阻值：
+	1、荣YAO Play6C
+	2、VIV X70TVer2
+	3、SX A51 A515FM
+	4、SX A51 A515FN
+	5、SX A51 A515FT
+	6、SX Note20 N980F
+	7、SX Note20 N981B
+	8、SX Note20 N981BR
+	新增1款机型案例：
+	1、iphxne13Pro Max
+	修正5款机型实物图：
+	1、HW Mate20Pro
+	2、SX Note20 N980F
+	3、SX S20Ultra G988B
+	4、SX Z Flip F700F
+	5、SX Z Flip F700U1
+	修正售后机型错误：
+	1、荣YAO X50主板，网络错误
+	2、OPP A1_5G主板，一脚错误
+[2024-12-26    Ver2.0.241226]
+	新增10款机型点位图：
+	1、iphxne16Pro
+	2、iphxneXR
+	3、VIV X70T版本2
+	4、荣YAO Play6C
+	5、SX A51 A515FM
+	6、SX A51 A515FN
+	7、SX A51 A515FT
+	8、SX Note20 N981BR
+	9、SX Note20 N981B
+	10、SX Note20 N980F
+	新增5款机型走线图：
+	1、iphxne16Pro前置摄像头
+	2、iphxne16Pro尾插
+	3、iphxne16Pro射频板走线
+	4、iphxne16Pro核心板走线
+	5、DJ Mini2主板走线
+	新增8款机型实物图：
+	1、A1932_820-01521-A
+	2、OPP K12
+	3、OPP Realme12X
+	4、SX A51 A515FN
+	5、SX A51 A515FT
+	6、SX Note20 N981BR
+	7、VIV Y37
+	8、VIV Y300Pro
+	新增7款机型阻值：
+	1、荣YAO X50i+
+	2、HW 畅享70Z
+	3、红MI K70Pro
+	4、OPP A2M
+	5、SX S20+ G985F
+	6、SX S20+ G986B
+	7、SX S20+ G986BR
+	新增6款机型RFFE总线数据
+	1、iPhxne16Pro
+	2、荣YAO 50Pro HN3
+	3、OPP FindX6Pro
+	4、红MI K70Pro
+	5、红MI Turbo3
+	6、SX S21Ultra G998U
+	修正5款机型实物图：
+	1、iPxd3 A1416
+	2、OPP A1_5G
+	3、SX A51 A515FM
+	4、SX Note20 N980F
+	5、iphxneXR
+	修正售后机型错误：
+	1、iphxne8plus_intel主板走线，网络错误
+	2、红MI K30S至尊主板，网络错误
+	3、VIV S9主板，分装错误
+	4、荣YAO 畅玩50Plus主板走线，走线错误
+[2024-12-19    Ver2.0.241219]
+	新增7款机型点位图：
+	1、OPP A2M
+	2、HW 畅享70Z
+	3、荣YAO X50i+
+	4、红MI K70Pro
+	5、SX S20+ G986BR
+	6、SX S20+ G985F
+	7、SX S20+ G986B
+	新增3款机型走线图：
+	1、iphxne16Pro Max红外点阵排线
+	2、iphxne16Pro Max后置摄像头
+	3、iphxne16Pro后置摄像头
+	新增3款机型实物图：
+	1、HW 畅享70Z
+	2、OPP A2M
+	3、SX S20+ G986B
+	新增6款机型阻值：
+	1、荣YAO 50Pro HN3
+	2、红MI Turbo3
+	3、SX S21 G991D
+	4、SX S21 G991U
+	5、SX S21 G991W
+	6、SX S21 G9910
+	新增1款机型案例
+	1、iphxne14Pro Max
+	修正7款机型实物图：
+	1、iphxne16Pro Max
+	2、iphxne16Pro
+	3、iphxne16Plus
+	4、iphxne16
+	5、VIV X50Pro
+	6、SX S20+ G985F
+	7、SX S20+ G986BR
+	修正售后机型错误：
+	1、荣YAO Magic5Pro主板，脚位错误
+	2、SX Z Flip5 F731BE主板，网络错误
+	3、SX Z Flip5 F731BE主板，分装错误
+	4、HW P60Pro主板，分装错误
+	5、HW PocketS主板，网络错误
+	6、HW P50主板走线，网络错误
+[2024-12-12    Ver2.0.241212]
+	新增6款机型点位图：
+	1、SX S21 G9910
+	2、SX S21 G991D
+	3、SX S21 G991U
+	4、SX S21 G991W
+	5、红MI Turbo3
+	6、荣YAO 50Pro HN3
+	新增1款机型走线图：
+	1、A1932_820-01521-A
+	新增5款机型实物图：
+	1、SX S20+ G986W
+	2、SX S21 G9910
+	3、SX S21 G991D
+	4、SX S21 G991W
+	5、SX S21Ultra G998U1
+	新增2款机型阻值：
+	1、SX S21FE G990E
+	2、SX F41 F415
+	新增6款机型RFFE总线数据
+	1、iPhxne16Plus
+	2、HW 麦芒5
+	3、荣YAO 90Pro
+	4、荣YAO Magic V
+	5、荣YAO Magic5
+	6、荣YAO Magic5Pro
+	修正1款机型实物图：
+	1、荣YAO Magic5Pro
+	修正售后机型错误：
+	1、A2179_820-01958-04主板走线，脚位错误
+	2、iPxdA2337_820-02016-07主板走线，脚位错误
+	3、荣YAO Magic6主板走线，网络错误
+[2024-12-05    Ver2.0.241205]
+	新增2款机型点位图：
+	1、SX F41 F415
+	2、SX S21FE G990E
+	新增3款机型走线图：
+	1、A2179_820-01958-04
+	2、A2337_820-02016-07
+	3、OPP FindX3 Neo
+	新增6款机型实物图：
+	1、SX A21S A217M
+	2、SX M02 M022G
+	3、SX M02 M025F
+	4、SX M20 M205G
+	5、SX M20 M205M
+	6、SX S21 G991U1
+	新增8款机型阻值：
+	1、荣YAO 畅玩50Plus
+	2、红MI K70E
+	3、SX S21Plus G996B
+	4、SX S21Plus G996N
+	5、SX S21Ultra G998D
+	6、SX S21Ultra G998U
+	7、SX S21Ultra G998W
+	8、SX S21Ultra G9980
+	修正售后机型错误：
+	1、iPxdAir5_WIFI_A2588主板走线，摆放错误
+	2、iphxne15Pro Max美版主板走线，一脚错误
+[2024-11-28    Ver2.0.241128]
+	新增7款机型点位图：
+	1、红MI K70E
+	2、SX S21Plus G996B
+	3、SX S21Plus G996N
+	4、SX S21Ultra G9980
+	5、SX S21Ultra G998D
+	6、SX S21Ultra G998U
+	7、SX S21Ultra G998W
+	新增1款机型走线图：
+	1、荣YAO 畅玩50Plus
+	新增8款机型实物图：
+	1、荣YAO 畅玩50Plus
+	2、SX A02 A022G
+	3、SX A02 A022M
+	4、SX A02S A025M
+	5、SX S21+ G996U1
+	6、SX S21Plus G996N
+	7、SX S21Ultra G998D
+	8、SX S21Ultra G9980
+	新增29款机型阻值：
+	1、iphxne15
+	2、iphxne15Plus
+	3、iphxne16
+	4、iphxne16Plus
+	5、iphxne16Pro
+	6、iphxne16Pro Max
+	7、荣YAO Play8T
+	8、VIV S18
+	9、VIV S18Pro
+	10、VIV S19
+	11、VIV X100Pro
+	12、SX A70 A705W
+	13、SX A70 A705YN
+	14、SX A70 A7050
+	15、SX S21 G990F
+	16、SX S21 G991B
+	17、SX S21 G991N
+	18、SX S21 G996D
+	19、SX S21 G996W
+	20、SX S21 G9960
+	21、SX S21+ G996U
+	22、SX S21+ G996W
+	23、SX W22 W2022
+	24、SX Z Fold3 F926B
+	25、SX Z Fold3 F926D
+	26、SX Z Fold3 F926N
+	27、SX Z Fold3 F926U
+	28、SX Z Fold3 F926W
+	29、SX Z Fold3 F9260
+	新增7款机型RFFE总线数据
+	1、iPhxne16
+	2、荣YAO 200
+	3、荣YAO Magic6
+	4、VIV S18
+	5、VIV S19
+	6、VIV Y200
+	7、VIV Y200i
+	修正4款机型实物图：
+	1、红MI Note10Pro
+	2、SX S21Plus G996B
+	3、SX S21Ultra G998U
+	4、SX S21Ultra G998W
+	修正售后机型错误：
+	1、iphxne14后置摄像头，摆放错误
+	2、iphxne16Plus主板走线，网络错误
+[2024-11-21    Ver2.0.241121]
+	新增13款机型点位图：
+	1、VIV S18Pro
+	2、SX S21 G990F
+	3、SX S21 G991B
+	4、SX S21 G991N
+	5、SX W22 W2022
+	6、SX Z Fold3 F9260
+	7、SX Z Fold3 F926B
+	8、SX Z Fold3 F926D
+	9、SX Z Fold3 F926N
+	10、SX Z Fold3 F926U
+	11、SX Z Fold3 F926W
+	12、SX A70 A705YN
+	13、SX A70 A7050
+	14、SX A70 A705W
+	新增8款机型走线图：
+	1、VIV S18
+	2、VIV S19
+	3、VIV X100Pro
+	4、荣YAO Play8T
+	5、SX S21 G9960
+	6、SX S21 G996D
+	7、SX S21 G996W
+	8、SX S21+ G996U
+	9、SX S21+ G996W
+	新增15款机型实物图：
+	1、SX A50S A5070
+	2、SX A52 A526B
+	3、SX A70 A705YN
+	4、SX A70 A7050
+	5、SX S21 G990F
+	6、SX S21 G991N
+	7、SX S21 G996D
+	8、SX S21 G996W
+	9、SX S21 G9960
+	10、SX W22 W2022
+	11、SX Z Fold3 F926D
+	12、SX Z Fold3 F926N
+	13、SX Z Fold3 F926U
+	14、SX Z Fold3 F926W 
+	15、SX Z Fold3 F9260
+	新增22款机型阻值：
+	1、iphxne13Pro
+	2、荣YAO 200
+	3、荣YAO Magic6
+	4、VIV Y200
+	5、VIV Y200i
+	6、SX A33 A336B
+	7、SX A33 A336E_SEA_MEA
+	8、SX A33 A336N
+	9、SX A33 A336M
+	10、SX A33 A336S
+	11、SX A33 A3360
+	12、SX S20 G981N
+	13、SX S20 G981U
+	14、SX S20 G981W
+	15、SX S20 G9810
+	16、SX Z Flip4 F721B
+	17、SX Z Flip4 F721BE
+	18、SX Z Flip4 F721D
+	19、SX Z Flip4 F721N
+	20、SX Z Flip4 F721U
+	21、SX Z Flip4 F721W
+	22、SX Z Flip4 F7210
+	修正6款机型实物图：
+	1、VIV X100Pro
+	2、VIV S18
+	3、SX Z Fold3 F926B
+	4、SX S21+ G996W
+	5、SX S21+ G996U
+	6、SX S21 G991B
+	修正1款机型阻值：
+	1、HW Mate40 RS
+	修正售后机型错误：
+	1、HW Mate20主板，分装错误
+	2、VIV iqoo Neo9主板走线，网络错误
+	3、SX S10 G973F主板，网络错误
+[2024-11-14    Ver2.0.241114]
+	新增13款机型点位图：
+	1、SX Z Flip4 F721BE
+	2、SX Z Flip4 F7210
+	3、SX Z Flip4 F721B
+	4、SX Z Flip4 F721D
+	5、SX Z Flip4 F721N
+	6、SX Z Flip4 F721U
+	7、SX Z Flip4 F721W
+	8、SX A33 A336E_SEA_MEA
+	9、SX A33 A3360
+	10、SX A33 A336B
+	11、SX A33 A336N
+	12、SX A33 A336S
+	13、SX A33 A336M
+	新增8款机型走线图：
+	1、VIV Y200i
+	2、VIV Y200
+	3、荣YAO 200
+	4、荣YAO Magic6
+	5、SX S20 G9810
+	6、SX S20 G981N
+	7、SX S20 G981U
+	8、SX S20 G981W
+	新增20款机型实物图：
+	1、iphxne16
+	2、iphxne16Plus
+	3、红MI K70E
+	4、SX A33 A336B
+	5、SX A33 A336M
+	6、SX A33 A336N
+	7、SX A33 A336S
+	8、SX A33 A3360
+	9、SX A40 A405F
+	10、SX A42 A426U1
+	11、SX A70 A705W
+	12、SX S20 G981N
+	13、SX S20 G981U
+	14、SX S20 G9810
+	15、SX S20+ G986BR
+	16、SX S21Ultra G998W
+	17、SX Z Flip4 F721BE
+	18、SX Z Flip4 F722D
+	19、SX Z Flip4 F723N
+	20、SX Z Flip4 F7210
+	新增3款机型阻值：
+	1、iphxne13Pro Max
+	2、HW Pura70 Ultra
+	3、HW Pura70Pro+
+	新增9款机型RFFE总线数据
+	1、HW Mate50Pro
+	2、HW 优畅享50Plus
+	3、荣YAO 80GT
+	4、荣YAO 畅玩30M
+	5、OPP FindX5Pro
+	6、SX S10+ G975U 
+	7、SX S23 S911U
+	8、SX Z Fold4 F936C
+	9、SX Z Fold4 F936D
+	修正7款机型实物图：
+	1、荣YAO 200
+	2、荣YAO Magic6
+	3、OPP A3 Pro
+	4、SX A33 A336E_SEA_MEA
+	5、SX S20 G981W
+	6、SX Z Flip4 F721B
+	7、VIV Y200
+	修正售后机型错误：
+	1、iphxne7Plus_高通主板，网络错误
+	2、iPxdAir4_4G版_A2324 A2072 A2325主板走线，网络错误
+	3、HW Mate30Pro_5G版主板，焊盘错误
+	4、OPP Realme Gt主板错误，网络错误
+	5、SX Note10+ N976B主板错误，网络错误
+[2024-11-07    Ver2.0.241107]
+	新增4款机型走线图：
+	1、iphxne16Pro Max前置摄像头
+	2、iphxne16Pro Max尾插
+	3、HW Pura70 Ultra主板走线
+	4、HW Pura70Pro+主板走线
+	新增7款机型实物图：
+	1、荣YAO 50Pro HN3
+	2、SX A32 A325M
+	3、SX Note20 N981B
+	4、SX Z Flip4 F721W
+	5、SX Z Fold3 F926U1
+	6、HW Pura70 Ultra
+	7、HW Pura70Pro+
+	新增4款机型阻值：
+	1、iPxdmini6 _5G_A2568 A2569
+	2、HW Pura70
+	3、红MI Note9Pro
+	4、SX S23 S911U
+	新增4款机型RFFE总线数据
+	1、荣YAO 50HN3
+	2、SX S23 S911U
+	3、SX Z Fold4 F936N
+	4、SX Z Fold4 F936W
+	新增5款机型案例：
+	1、iphxne16
+	2、iphxne16Plus
+	3、HW Pura70
+	4、黑S 2
+	5、黑S 3
+	修正2款机型实物图：
+	1、一加 9Pro
+	2、VIV Y53S
+	修正4款机型阻值：
+	1、iphxne13Pro
+	2、荣YAO 70
+	3、SX S23 S911B
+	4、SX S23 S911BE
+	修正售后机型错误：
+	1、iphxne13Pro Max后置摄像头，排版错误
+	2、iphxne15Plus主板走线，线段错误
+	3、iPxdmini6_WIFI_A2567主板走线，一脚错误
+	4、小MI 11Pro主板，网络错误
+	5、红MI Note9Pro海外版主板，网络错误
+	6、Switch Oled主板走线，脚位错误
+[2024-10-31    Ver2.0.241031]
+	新增2款机型点位图：
+	1、SX S23 S911U主板
+	2、红MI Note9Pro海外版主板
+	新增4款机型走线图：
+	1、iPxdmini6_5G_A2568 A2569主板走线
+	2、HW Pura70主板走线
+	3、iphxne12Mini点阵排线
+	4、iphxne12Pro Max点阵排线
+	新增4款机型实物图：
+	1、SX A32 A326W
+	2、SX A42 A4260
+	3、SX M02 M022M
+	4、SX S21+ G996U
+	新增9款机型阻值：
+	1、SX S21Ultra G998B
+	2、SX S21Ultra G998N
+	3、OPP Realme Gt Neo
+	4、红MI Note12R
+	5、红MI 12_5G版
+	6、小MI Poco M6Pro
+	7、iphxne15Pro Max后置摄像头
+	8、iphxne15Plus后置摄像头
+	9、iphxne15Pro后置摄像头
+	新增4款机型RFFE总线数据
+	1、荣YAO  80HN1
+	2、SX A70 SM-A705GM
+	3、SX Z Fold4 F9360
+	4、SX Z Fold4 F936B
+	新增11款机型案例：
+	1、HW Mate40 RS保时捷
+	2、HW Mate50Pro
+	3、HW Mate60Pro
+	4、HW Pura70
+	5、iphxne13Pro
+	6、OPP Reno5Pro+_5G版
+	7、SX S23Ultra S918B
+	8、荣YAO Magic4Pro
+	9、荣YAO Magic5
+	10、小MI 14
+	11、安卓字库介绍
+	修正3款机型实物图：
+	1、HW Pura70
+	2、SX S23 S911U
+	3、小MI 10Ultra
+	修正售后机型错误：
+	1、iphxne16Plus主板走线，位号错误
+	2、iPxdmini6_WIFI_A2567主板走线，网络错误
+	3、HW Nova12Ultra主板，一脚错误
+	4、OPP Reno5版本2主板，网络错误
+	5、小MI 12主板，网络错误
+	6、荣YAO 畅玩30M主板，网络错误
+	7、荣YAO V30Pro主板，分装错误
+[2024-10-24    Ver2.0.241024]
+	新增7款机型点位图：
+	1、SX S21Ultra G998B
+	2、SX S21Ultra G998N
+	3、SX Z Fold4 F936B
+	4、OPP Realme Gt Neo
+	5、小MI Poco M6Pro
+	6、红MI Note12R
+	7、红MI 12_5G版
+	新增8款机型走线图：
+	1、iphxne16Pro Max
+	2、iphxne16Pro
+	3、iphxne16Plus
+	4、iphxne16
+	5、iphxne15Plus后置摄像头
+	6、iphxne15Pro Max后置摄像头
+	7、iphxne15Pro后置摄像头
+	8、iphxne15Pro尾插
+	新增7款机型实物图：
+	1、VIV X100Pro
+	2、小MI Poco M6Pro
+	3、SX A02S A025G
+	4、SX A31 A315F
+	5、SX A34 A346E
+	6、SX S20 G981V
+	7、SX S21Ultra G998N
+	新增12款机型阻值：
+	1、iphxne15后置摄像头
+	2、荣YAO 80HN1
+	3、荣YAO 畅玩30M
+	4、HW Hi 畅享70Pro
+	5、OPP A57_5G
+	6、SX Z Fold4 F936BE
+	7、SX Z Fold4 F936C
+	8、SX Z Fold4 F936D
+	9、SX Z Fold4 F936N
+	10、SX Z Fold4 F936U
+	11、SX Z Fold4 F936W
+	12、SX Z Fold4 F9360
+	新增16款机型案例：
+	1、iphxneX_Intel
+	2、iphxneX_高通
+	3、iphxneXR
+	4、iphxneXS
+	5、iphxneXS Max
+	6、iphxne11
+	7、iphxne11Pro
+	8、iphxne11Pro Max
+	9、iphxne12
+	10、iphxne12Mini
+	11、iphxne12Pro
+	12、iphxne12Pro Max
+	13、iphxne13
+	14、iphxne14
+	15、HW P30Pro
+	16、U15维修案例
+	修正5款机型实物图：
+	1、iphxne16
+	2、iphxne16Plus
+	3、iphxne16Pro Max
+	4、iphxne16Pro
+	5、SX S21Ultra G998B
+	修正1款机型阻值：
+	1、iphxne11Pro Max
+	修正售后机型错误：
+	1、iphxne13Mini前置摄像头，网络错误
+	2、iphxne13Pro Max前置摄像头，网络错误
+	3、iphxne13Pro前置摄像头，网络错误
+	4、iphxne13前置摄像头，网络错误
+	5、iphxneXR主板走线，网络名错误
+	6、OPP Reno3主板，分装错误
+	7、OPP Reno4主板，网络错误
+	8、一加 5T主板，分装错误
+	9、一加 5主板，网络错误
+	10、一加 6主板，网络错误
+	11、Switch Lite主板走线，网络错误
+	12、Switch Oled主板走线，网络错误
+[2024-10-17    Ver2.0.241017]
+	新增12款机型点位图：
+	1、HW Hi 畅享70Pro
+	2、OPP A57_5G
+	3、荣YAO 80HN1
+	4、荣YAO 畅玩30M
+	5、SX Z Fold4 F936BE主板
+	6、SX Z Fold4 F936B主板
+	7、SX Z Fold4 F936C主板
+	8、SX Z Fold4 F936D主板
+	9、SX Z Fold4 F936N主板
+	10、SX Z Fold4 F936U主板
+	11、SX Z Fold4 F936W主板
+	12、SX Z Fold4 F9360主板
+	新增1款机型走线图：
+	1、iphxne15后置摄像头
+	新增16款机型实物图：
+	1、iphxne16
+	2、iphxne16Plus
+	3、iphxne16Pro Max
+	4、iphxne16Pro
+	5、SX A25 A256U
+	6、SX S23Ultra S918U
+	7、SX S22Ultra S908B
+	8、SX Z Fold4 F936BE
+	9、SX Z Fold4 F936C
+	10、SX Z Fold4 F936D
+	11、SX Z Fold4 F936N
+	12、SX Z Fold4 F936U
+	13、SX Z Fold4 F936W
+	14、SX Z Fold4 F9360
+	15、SX A33 A336E_SWA
+	16、红MI K70Pro
+	新增18款机型阻值：
+	1、SX A80 A8050
+	2、SX A80 A805N
+	3、SX A80 A805FM
+	4、SX A80 A805F
+	5、SX A10 A105F
+	6、SX A10 A105N
+	7、SX A10 A105M
+	8、SX A10 A105G
+	9、SX W23 W9023
+	10、荣YAO 50HN3
+	11、荣YAO 畅玩30M
+	12、荣YAO 畅玩20Pro
+	13、VIV iqoo Z9
+	14、HW P20
+	15、iPxd2020(10.2)_WIFI_A2270
+	16、iPxd2019_WIFI_A2197
+	17、iPxd2018_WIFI_A1893
+	18、iPxd2017_WIFI_A1822
+	新增4款机型RFFE总线数据
+	1、SX A80 A8050
+	2、SX A80 A805FM
+	3、SX A80 A805N
+	4、SX W23 W9023
+	新增6款机型案例：
+	1、小MI 12X
+	2、小MI 12
+	3、小MI 12SPro
+	4、小MI 12SUltra
+	5、iphxne16
+	6、iphxne16Plus
+	修正3款机型实物图：
+	1、HW Mate50 RS
+	2、SX Z Fold3 F926B
+	3、SX Z Fold4 F936B
+	修正售后机型错误：
+	1、HW MateRS主板，网络错误
+	2、SX S21 G996U主板走线，位号错误
+	3、荣YAO 70主板，网络错误
+	4、HW Mate30_5G版主板，网络错误
+	5、iphxne15Plus主板走线，焊盘错误
+	6、一加 3T主板，增添分装
+	7、一加 3T主板，网络错误
+	8、一加 Ace2主板，位号错误
+[2024-10-10    Ver2.0.241010]
+	新增11款机型点位图：
+	1、荣YAO 50HN3
+	2、SX W23 W9023
+	3、荣YAO 畅玩20Pro
+	4、荣YAO 畅玩30M
+	5、SX A10 A105G
+	6、SX A10 A105M
+	7、SX A10 A105N
+	8、SX A80 A805FM
+	9、SX A80 A805F
+	10、SX A80 A805N
+	11、SX A80 A8050
+	新增1款机型走线图：
+	1、VIV iqoo Z9主板走线
+	新增27款机型实物图：
+	1、荣YAO 80HN1
+	2、荣YAO X50i+
+	3、SX A10 A105G
+	4、SX A10 A105N
+	5、SX A20 A205YN
+	6、SX A70 A705FN
+	7、SX A80 A805FM
+	8、SX A80 A805N
+	9、VIV S19
+	10、iphxne12 WIFI芯片走线
+	11、iphxne12Mini WIFI芯片走线
+	12、iphxne12Pro Max WIFI芯片走线
+	13、iphxne12Pro WIFI芯片走线
+	14、iphxne13 WIFI芯片走线
+	15、iphxne13Mini WIFI芯片走线
+	16、iphxne13Pro Max WIFI芯片走线
+	17、iphxne13Pro WIFI芯片走线
+	18、iphxne14 WIFI芯片走线
+	19、iphxne14Plus WIFI芯片走线
+	20、iphxne14Pro Max WIFI芯片走线
+	21、iphxne14Pro WIFI芯片走线
+	22、iphxne15 WIFI芯片走线
+	23、iphxne15Plus WIFI芯片走线
+	24、iphxne15Pro Max美版 WIFI芯片走线
+	25、iphxne15Pro Max WIFI芯片走线
+	26、iphxne15Pro美版 WIFI芯片走线
+	27、iphxne15Pro WIFI芯片走线
+	新增8款机型位置图：
+	1、SX A10 A105F
+	2、SX A10 A105G
+	3、SX A10 A105M
+	4、SX A10 A105N
+	5、SX A25 A256U
+	6、SX A80 A805F
+	7、SX A80 A8050
+	8、SX W23 W9023
+	新增18款机型阻值：
+	1、荣YAO 20S
+	2、荣YAO 20Youth
+	3、荣YAO 30Pro
+	4、荣YAO 30S
+	5、荣YAO Play
+	6、荣YAO V20
+	7、荣YAO X10
+	8、HW Mate30_5G
+	9、HW Mate30 RS
+	10、HW Mate30EPro
+	11、SX Note20Ultra N985F
+	12、SX Note20Ultra N986B
+	13、SX Note20Ultra N986BR
+	14、SX S10+ G975U
+	15、SX S10+ G9750
+	16、VIV iqoo 12Pro
+	17、VIV Y36
+	18、VIV Y36M
+	新增14款机型案例：
+	1、iphxne14
+	2、VIV X50Pro
+	3、iphxne12
+	4、iphxne14plus
+	5、U15维修案例
+	6、iphxne12器件标注图
+	7、iphxne12Pro Max器件标注图
+	8、iphxne12Pro器件标注图
+	9、iphxne13Pro Max器件标注图
+	10、iphxne13Pro器件标注图
+	11、iphxne14Pro Max器件标注图
+	12、iphxne14Pro器件标注图
+	13、iphxne16Pro Max器件标注图
+	14、iphxne16Pro器件标注图
+	修正19款机型实物图：
+	1、iphxne12
+	2、iphxne12Mini
+	3、iphxne12Pro Max
+	4、iphxne12Pro
+	5、iphxne13
+	6、iphxne13Mini
+	7、iphxne13Pro Max
+	8、iphxne13Pro
+	9、iphxne14
+	10、iphxne14Plus
+	11、iphxne14Pro Max
+	12、iphxne14Pro
+	13、iphxne15
+	14、iphxne15Plus
+	15、荣YAO 80Pro
+	16、荣YAO ChangWan20Pro
+	17、HW MateXS2
+	18、SX W23 W9023
+	19、VIV S9E
+	修正售后机型错误：
+	1、A1534_820-00045 J92主板，位号错误
+	2、iphxne12Mini主板走线，网络错误
+	3、iphxne13主板走线，网络错误
+	4、iphxne15Pro Max美版主板走线，网络错误
+	5、iphxne15Pro主板走线，网络错误
+	6、iphxne13主板走线，网络错误
+	7、荣YAO 50Pro主板，网络错误
+	8、HW 畅享20Pro主板，网络错误
+	9、iphxne13主板走线，缺失铜皮修改
+	10、iphxne15Pro Max WIFI芯片走线，摆放错误
+	11、iphxne15Pro Max美版 WIFI芯片走线，摆放错误
+	12、iphxne15Pro Max美版主板走线，摆放错误
+	13、iphxne15Pro Max主板走线，摆放错误
+[2024-09-26    Ver2.0.240926]
+	新增5款机型点位图：
+	1、SX S10+ G9750
+	2、SX S10+ G975U
+	3、SX Note20Ultra N986BR
+	4、SX Note20Ultra N986B
+	5、SX Note20Ultra N985F
+	新增23款机型走线图：
+	1、iphxne15Pro Max美版 WIFI芯片走线
+	2、iphxne15Pro Max WIFI芯片走线
+	3、iphxne15Pro WIFI芯片走线
+	4、iphxne15Pro美版 WIFI芯片走线
+	5、iphxnel4Pro Max WIFI芯片走线
+	6、iphxne15Plus WIFI芯片走线
+	7、iphxne15 WIFI芯片走线
+	8、iphxne14Pro WIFI芯片走线
+	9、iphxnel4Plus WIFI芯片走线
+	10、iphxne14 WIFI芯片走线
+	11、iphxne13Pro Max WIFI芯片走线
+	12、iphxnel3Pro WIFI芯片走线
+	13、iphxne13 WIFI芯片走线
+	14、iphxnel3Mini wIFI芯片走线
+	15、iphxne12Pro Max WIFI芯片走线
+	16、iphxne12Pro WIFI芯片走线
+	17、iphxne12Mini wIFI芯片走线
+	18、iphxne12 WIFI芯片走线
+	19、VIV Y36M
+	20、VIV Y36
+	21、VIV iqoo 12Pro
+	22、Switch Lite
+	23、Switch 长续航版
+	新增15款机型实物图：
+	1、荣YAO Play8T
+	2、HW Hi ChangXiang70Pro
+	3、HW Pura70Pro+ UItra
+	4、红MI Turbo3
+	5、OPP A57 5G
+	6、SX A10 A105F
+	7、SX A50 A505W
+	8、SX Note20Ultra N985F
+	9、SX Note20Ultra N986BR
+	10、SX S10+ G9750
+	11、SX S20FE G781V
+	12、SX S21FE G990U1
+	13、SX S21FE G990W
+	14、SX S21FE G9900
+	15、SX S23 S911U
+	新增7款机型位置图：
+	1、红MI K70Pro
+	2、红MI K70E
+	3、SX S23 S911U
+	4、SX Note20Ultra N986B
+	5、SX Note20Ultra N986BR
+	6、SX Note20Ultra N985F
+	7、SX A20 A205YN
+	新增8款机型阻值：
+	1、iphxne14Pro Max
+	2、iphxne14Pro
+	3、SX S21FE G9900
+	4、SX S21FE G990W
+	5、SX S21FE G990U1
+	6、SX S21FE G990U
+	7、SX S20FE G781V
+	8、HW MateXS2
+	新增7款机型RFFE总线数据
+	1、OPP K11X
+	2、VIV X9SPlus
+	3、SX S21FE G9900
+	4、SX S21FE G990B
+	5、SX S21FE G990U
+	6、SX S21FE G990U1
+	7、SX S21FE G990W
+	新增12款机型案例：
+	1、iphxne15Pro Max
+	2、HW Hi Nova9
+	3、HW MateX5
+	4、HW P40Pro
+	5、HW P50Pocket
+	6、荣YAO 9X
+	7、小MI 12S
+	8、小MI 10
+	9、红MI K40
+	10、OPP A93_5G
+	11、OPP Reno5Pro
+	12、SX S22Ultra S9080
+	修正5款机型实物图：
+	1、SX Note20Ultra N986B
+	2、SX S10+ G975U
+	3、SX S21FE G990U
+	4、VIV iqoo Neo5活力版
+	5、VIV Y36
+	修正售后机型错误：
+	1、VIV iqoo Neo5活力版主板走线，网络错误
+	2、iphxne14Pro尾插，摆放错误
+	3、荣YAO 80SE主板，网络错误
+	4、红MI Note12R主板，网络错误
+	5、iPxdmini6_WIFI_A2567主板走线，网络错误
+	6、HW MateXS2主板走线，中框错误
+[2024-09-19    Ver2.0.240919]
+	新增5款机型点位图：
+	1、SX S20FE G781V
+	2、SX S21FE G990U1
+	3、SX S21FE G9900
+	4、SX S21FE G990U
+	5、SX S21FE G990W
+	新增2款机型走线图：
+	1、HW MateXS2
+	2、Switch Oled
+	新增4款机型实物图：
+	1、荣YAO 50HN3
+	2、SX S22+ S906BE
+	3、VIV S18
+	4、VIV S18Pro
+	新增4款机型阻值：
+	1、SX S22+ S906B
+	2、SX S22+ S906BE
+	3、SX S21FE G990B
+	4、荣YAO 70Pro+
+	新增2款机型RFFE总线数据
+	1、VIV U3
+	2、VIV Z5i
+	修正4款机型实物图：
+	1、荣YAO 70Pro+
+	2、HW MateXS2
+	3、Switch NS
+	4、SX S22+ S906B
+	修正售后机型错误：
+	1、iPxdmini3_4G_A1600主板走线，网络错误
+	2、iphxne 12主板走线，网络错误
+	3、HW Nova 7SE主板，网络错误
+[2024-09-13    Ver2.0.240913]
+	新增4款机型点位图：
+	1、SX S22+ S906BE
+	2、SX S22+ S906B
+	3、SX S21FE G990B
+	4、荣YAO 70Pro+
+	新增1款机型走线图：
+	1、Switch NS主板走线
+	新增3款机型实物图：
+	1、荣YAO Magic6
+	2、VIV Y200
+	3、VIV Y200i
+	新增5款机型阻值：
+	1、iphxne14
+	2、iphxne14Plus
+	3、小MI Civi3
+	4、一加 Ace2Pro
+	5、OPP A2X
+	新增2款机型RFFE总线数据
+	1、SX S23 S911B
+	2、SX S23 S911BE
+	新增8款机型案例：
+	1、HW MateX2
+	2、iPhxneX_高通
+	3、OPP A52
+	4、OPP A93S
+	5、OPP Reno5Pro
+	6、OPP Reno5版本2
+	7、OPP Reno9
+	8、荣YAO 60
+	修正3款机型实物图：
+	1、HW 畅享50Z
+	2、一加 Ace2Pro
+	3、VIV iqoo 12
+	修正2款机型阻值：
+	1、iphxne12
+	2、iphxneX_Intel
+	修正售后机型错误：
+	1、iPxdmini3_4G_A1600主板走线，网络错误
+	2、iphxne 12主板走线，网络错误
+[2024-09-05    Ver2.0.240905]
+	新增3款机型点位图：
+	1、OPP A2X
+	2、小MI Civi3
+	3、一加 Ace2Pro
+	新增2款机型实物图：
+	1、荣YAO 200
+	2、SX Z Flip4 F721U
+	新增6款机型位置图：
+	1、iphxne15
+	2、iphxne15Plus
+	3、iphxne15Pro
+	4、iphxne15Pro Max
+	5、iphxne15Pro美版
+	6、iphxne15Pro Max美版
+	新增4款机型阻值：
+	1、HW 畅享70Pro
+	2、HW 畅享70Pro
+	3、OPP Reno11Pro
+	4、VIV iqoo 12
+	新增12款机型案例：
+	1、HW Mate40Pro
+	2、OPP K10
+	3、OPP Reno5Pro
+	4、OPP Reno9Pro+
+	5、VIV Y70S
+	6、红MI K40
+	7、荣YAO X40
+	8、荣YAO X20
+	9、荣YAO 90
+	10、iPhxneX_高通
+	11、OPP Reno5K_5G版
+	12、SX S22 S901U
+	修正6款机型实物图：
+	1、iphxne14Pro Max
+	2、荣YAO 70
+	3、荣YAO 畅玩30
+	4、HW 畅享70Pro
+	5、HW 优畅享30E
+	6、iPxdPro5(2021_11in)_WIFI_A2377
+	修正售后机型错误：
+	1、iPxdmini6_WIFI_A2567主板走线，网络错误
+	2、iphxne8Plus_高通主板，网络错误
+	3、HW Mate30_5G版主板，位置错误
+	4、荣YAO Play4主板，网络错误
+	5、荣YAO 畅玩30主板，位置错误
+[2024-08-29    Ver2.0.240829]
+	新增3款机型点位图：
+	1、HW Nova12Ultra
+	2、OPP Reno11Pro
+	3、VIV iqoo 12
+	新增1款机型走线图：
+	1、HW 畅享70Pro
+	新增3款机型实物图：
+	1、SX A02S A025F
+	2、SX A24 A245F
+	3、SX A33 A336E SEA MEA
+	新增5款机型阻值：
+	1、HW MateX5
+	2、iphxne15Pro Max美版
+	3、iphxne15Pro美版
+	4、红MI Note13Pro
+	5、OPP FindN2
+	新增6款机型案例：
+	1、iPxd2021_WIFI_A2602
+	2、VIV iqoo 12
+	3、VIV iqoo 12Pro
+	4、小MI 11至尊
+	5、一加 8T
+	6、一加 11
+	修正5款机型实物图：
+	1、荣YAO 100Pro
+	2、荣YAO V40
+	3、HW MateX5
+	4、红MI Note13Pro
+	5、VIV iqoo 12
+	修正售后机型错误：
+	1、荣YAO V30Pro主板，网络错误
+	2、OPP Realme X主板，位置错误
+	3、iPxdmini4_WIFI_A1538主板走线，网络错误
+	4、iphxne13主板走线，网络错误
+[2024-08-23    Ver2.0.240823]
+	新增2款机型点位图：
+	1、OPP FindN2
+	2、红MI Note13Pro
+	新增1款机型走线图：
+	1、HW MateX5
+	新增3款机型实物图：
+	1、SX A30 A305YN
+	2、SX A32 A326U
+	3、SX S20 G981W
+	新增14款机型阻值：
+	1、HW Nova11SE
+	2、iphxne15Pro Max美版前置摄像头
+	3、iphxne15Pro Max美版尾插
+	4、SX S23 S911B
+	5、SX S23 S911BE
+	6、SX S23+ S916U
+	7、SX S23+ S916W
+	8、SX Z Flip3 F711B
+	9、SX Z Flip3 F711D
+	10、SX Z Flip3 F711N
+	11、SX Z Flip3 F711U
+	12、SX Z Flip3 F711W
+	13、SX Z Flip3 F7110
+	14、小MI PocoX3Pro
+	新增11款机型案例：
+	1、HW Mate40 RS保时捷
+	2、HW Nova6_5G
+	3、HW Nova12Ultra
+	4、HW P50Pro麒麟版
+	5、HW Pura70
+	6、红MI 12_5G版
+	7、红MI K40
+	8、红MI K50
+	9、红MI K60
+	10、红MI K70
+	11、iphxne 13
+	修正1款机型实物图：
+	1、OPP FindN2
+	修正售后机型错误：
+	1、iphxne8Plus_高通主板，网络错误
+	2、iphxne14Plus尾插，网络错误
+	3、HW P50Pro高通版主板，网络错误
+	4、红MI 9主板，网络错误
+	5、iphxne13尾插，网络错误
+[2024-08-15    Ver2.0.240815]
+	新增14款机型点位图：
+	1、HW Nova11SE
+	2、小MI PocoX3Pro
+	3、SX S23+ S916U
+	4、SX S23+ S916W
+	5、SX S23 S911BE
+	6、SX S23 S911B
+	7、SX Z Flip3 F7110
+	8、SX Z Flip3 F711B
+	9、SX Z Flip3 F711D
+	10、SX Z Flip3 F71N
+	11、SX Z Flip3 F711U
+	12、SX Z Flip3 F711W
+	13、iphxne15Pro Max美版尾插
+	14、iphxne15Pro Max美版前置摄像头
+	新增13款机型实物图：
+	1、SX A14 A146M
+	2、SX A14 A146N
+	3、SX A50 A505FN
+	4、SX A50 A505G
+	5、SX S20Ultra G988B
+	6、SX S21FE G990E
+	7、SX S23 S911BE
+	8、SX S23+ S916W
+	9、SX Z Flip3 F711D
+	10、SX Z Flip3 F711N
+	11、SX Z Flip3 F711U
+	12、SX Z Flip3 F711W
+	13、SX Z Flip3 F7110
+	新增9款机型阻值：
+	1、HW Hi Nova10Pro
+	2、HW 优畅享30E
+	3、SX A50 A505F
+	4、SX A50 A505FM
+	5、SX A50 A505FN
+	6、SX A50 A505G
+	7、SX A50 A505GN
+	8、SX A50 A505GT
+	9、SX S20Ultra G988U
+	新增4款机型案例：
+	1、HW Mate30Pro_5G版
+	2、iphxne11
+	3、MOTO XT2241(X30Pro)
+	4、红MI K30S至尊
+	修正3款机型实物图：
+	1、SX S23 S911B
+	2、SX S23+ S916U
+	3、SX Z Flip3 F711B
+	修正售后机型错误：
+	1、iphxne8Plus_高通主板，网络错误
+	2、iphxne14Plus尾插，网络错误
+	3、HW P50Pro高通版主板，网络错误
+	4、红MI 9主板，网络错误
+[2024-08-09    Ver2.0.240809]
+	新增7款机型点位图：
+	1、HW Hi Nova10Pro
+	2、SX S20Ultra G988U
+	3、SX A50 A505FM
+	4、SX A50 A505FN
+	5、SX A50 A505G
+	6、SX A50 A505GN
+	7、SX A50 A505GT
+	新增1款机型走线图：
+	1、HW 优畅享30E
+	新增4款机型实物图：
+	1、SX F41  F415
+	2、SX S20+ G985F
+	3、SX Z Flip F700F
+	4、VIV iqoo Z9
+	新增7款机型阻值：
+	1、iphxne13Pro
+	2、iphxne6SPlus
+	3、红MI Note12R
+	4、OPP FindX7
+	5、SX A32 A325F
+	6、VIV iqoo 11S
+	7、小MI 13Ultra
+	新增2款机型RFFE总线数据
+	1、荣YAO X50
+	2、SX S20Ultra G988U
+	新增4款机型案例：
+	1、红MI 10X_5G版
+	2、红MI K20Pro
+	3、红MI K30_4G
+	4、红MI K30S
+	修正5款机型实物图：
+	1、SX S20Ultra G988U
+	2、HW Nova12Pro
+	3、HW Nova12Ultra
+	4、SX S23Ultra S918B
+	5、小MI 13Ultra
+	修正售后机型错误：
+	1、iphxne13主板走线，网络错误
+	2、iphxneX_高通主板走线，摆放错误
+	3、iphxneX_Intel主板走线，摆放错误
+	4、iphxne7_高通主板，网络错误
+[2024-08-01    Ver2.0.240801]
+	新增4款机型点位图：
+	1、SX A32 A325F
+	2、VIV iqoo 11S
+	3、红MI Note12R
+	4、小MI 13Ultra
+	新增1款机型走线图：
+	1、OPP FindX7
+	新增12款机型实物图：
+	1、OPP K10活力版
+	2、SX A42 A426B
+	3、SX A42 A426U
+	4、SX S20 G980F
+	5、SX S20+ G986U
+	6、SX S20FE G781U
+	7、SX S21 G991B
+	8、SX S21+ G996W
+	9、SX S21FE G990B
+	10、SX W23 W9023
+	11、iphxne15红外点阵排线
+	12、iphxne15Plus红外点阵排线
+	新增21款机型阻值：
+	1、iphxne硬盘 BGA110
+	2、iphxne15Pro Max红外点阵排线
+	3、iphxne15Pro红外点阵排线
+	4、iphxne15Plus红外点阵排线
+	5、iphxne15红外点阵排线
+	6、iphxne14Pro红外点阵排线
+	7、iphxne14Pro Max红外点阵排线
+	8、iphxne14Plus红外点阵排线
+	9、iphxne14红外点阵排线
+	10、iphxne13Pro Max红外点阵排线
+	11、iphxne13Pro红外点阵排线
+	12、iphxne13Mini红外点阵排线
+	13、iphxne13红外点阵排线
+	14、iphxne12Pro Max红外点阵排线
+	15、iphxne12Pro红外点阵排线
+	16、iphxne12Mini红外点阵排线
+	17、iphxne12红外点阵排线
+	18、OPP A3 Pro
+	19、红Ml Note13Pro+
+	20、HW 优畅享50Plus
+	21、HW Nova12Pro
+	新增2款机型RFFE总线数据
+	1、荣YAO 90Pro
+	2、SX S22Ultra S908U
+	新增6款机型案例：
+	1、小MI 8后指纹版
+	2、红MI 12_5G版
+	3、红MI K20
+	4、红MI K30_4G版
+	5、红MI K30_5G版
+	6、红MI K30S
+	7、iphxne 13
+	8、iPxdPro5(2021 11in)_WIFI_A2377
+	9、OPP Reno5Pro
+	10、VIV Y77
+	11、VIV Z5X
+	12、荣YAO 90
+	13、荣YAO 100Pro
+	新增1款维修知识:
+	1、IOS17.4修改电池效率
+	修正6款机型实物图：
+	1、HW Nova12Ultra
+	2、红MI K50Pro
+	3、OPP A56
+	4、OPP A97
+	5、OPP Reno4SE
+	6、OPP Reno6Pro
+	修正1款机型阻值：
+	1、iphxne13
+	修正售后机型错误：
+	1、iphxne7_高通主板，网络错误
+[2024-07-26    Ver2.0.240726]
+	新增3款机型点位图：
+	1、HW Nova12Pro
+	2、HW 优畅享50Plus
+	3、红MI Note13Pro+
+	新增1款机型走线图：
+	1、OPP A3 Pro
+	新增15款机型实物图：
+	1、iphxne13红外点阵排线
+	2、iphxne13Mini红外点阵排线
+	3、iphxne13Pro红外点阵排线
+	4、iphxne13Pro Max红外点阵排线
+	5、iphxne14红外点阵排线
+	6、iphxne14Plus红外点阵排线
+	7、iphxne14Pro红外点阵排线
+	8、iphxne14Pro Max红外点阵排线
+	9、iphxne15Pro红外点阵排线
+	10、iphxne15Pro Max红外点阵排线
+	11、HW Nova11SE
+	12、SX Note20Ultra N986B
+	13、SX S9+ G965U
+	14、SX S21FE G990U
+	15、SX S21Ultra G998B
+	新增16款机型阻值：
+	1、HW TDTech P50
+	2、iphxne15Pro Max
+	3、OPP FindN3
+	4、SX A10 A105F
+	5、SX A14 A146B
+	6、SX A14 A146M
+	7、SX A14 A146N
+	8、SX Note4 N910C
+	9、SX Note4 N910F
+	10、SX Note9 N960F
+	11、SX S8 G950F
+	12、SX S8 G950U
+	13、SX S8 G955U
+	14、SX S8+ G955D
+	15、SX S8+ G955F
+	16、SX S23Ultra S918B
+	新增2款机型RFFE总线数据：
+	1、SX S23Plus S916B
+	2、SX S23Ultra S918B
+	新增6款机型案例：
+	1、小MI 10
+	2、小MI 10S
+	3、小MI 9Pro
+	4、红MI K40
+	5、红MI K40游戏增强版
+	6,、红MI K40游戏增强版
+	修正5机型实物图：
+	1、HW Pura70
+	2、HW TDTech P50
+	3、iPxdPro5(2021 11in)_WIFI_A2377
+	4、OPP FindN3
+	5、SX S23Ultra S918B
+	修正售后机型错误：
+	1、iPxdPro2(2017 10.5in) WIFI A1701，摆放错误
+[2024-07-20    Ver2.0.240720]
+	新增6款机型点位图：
+	1、HW 鼎桥 P50
+	2、OPP FindN3
+	3、SX A14 A146B
+	4、SX S23Ultra S918B
+	5、SX A14 A146M
+	6、SX A14 A146N
+	新增1款机型走线图：
+	1、iPxdPro5(2021 11in)_WIFI_A2377
+	新增10款机型面容小板：
+	1、iphxne15Pro Max红外点阵排线
+	2、iphxne15Pro红外点阵排线
+	3、iphxne14Pro Max红外点阵排线
+	4、iphxne14Pro红外点阵排线
+	5、iphxne14红外点阵排线
+	6、iphxne14Plus红外点阵排线
+	7、iphxne13Pro Max红外点阵排线
+	8、iphxne13Pro红外点阵排线
+	9、iphxne13红外点阵排线
+	10、iphxne13Mini红外点阵排线
+	新增3款机型实物图：
+	1、HW Mate XS2
+	2、HW Nova12Ultra
+	3、SX M20 M205FN
+	新增25款机型阻值：
+	1、黑S 3Pro
+	2、黑S 3S
+	3、iPxdmini4 WIFI A1538
+	4、MZ Max6
+	5、OPP Reno十倍变焦版
+	6、OPP Reno Ace2
+	7、OPP Reno3Pro
+	8、SX A10 A105F
+	9、SX A70 A705F
+	10、SX S6 G925F
+	11、SX S6 G928F
+	12、SX S7 G930FD
+	13、SX S9+ G965F
+	14、VIV X9
+	15、VIV X50
+	16、VIV X50Pro
+	17、VIV X60 Edge
+	18、VIV Y30
+	19、VIV Y30G
+	20、VIV Y53S T2
+	21、VIV Y66BA
+	22、VIV Y78M
+	23、小MI 9TPro
+	24、小MI 10Youth
+	25、小MI 12Pro
+	新增3款机型RFFE总线数据
+	1、OPP Realme X50M
+	2、OPP Realme X50Pro_5G
+	3、SX Z Flip5 F731B
+	新增6款机型案例：
+	1、iphxne14Plus
+	2、HW Mate30Pro_5G
+	3、HW Mate60Pro
+	4、HW MateX2
+	5、HW P40Pro
+	6、HW P60
+	修正2款机型实物图：
+	1、MZ 16S
+	2、OPP K11
+	修正售后机型错误：
+	1、iphxne6Plus，摆放错误
+	2、红MI Note12Turbo，网络错误
+	3、HW Nova6_5G版，网络错误
+	4、iphxne14Pro Max，网络错误
+	5、iPxd2022_5G_A3162，网络错误
+[2024-07-11    Ver2.0.240711]
+	新增1款机型点位图：
+	1、OPP K11
+	新增2款机型走线图：
+	1、VIV iqoo Neo9
+	2、VIV iqoo Z8X
+	新增9款机型实物图：
+	1、HW Hi Nova10Pro
+	2、HW MateX5
+	3、HW Pura70
+	4、VIV X70T版本2
+	5、VIV iqoo 12Pro
+	6、小MI 13Ultra
+	7、小MI Civi3
+	8、SX Fold F900U
+	9、SX S21 G991U
+	新增75款机型位置图：
+	1、iPxdPro4(2020 12.9in)_WIFI_A2229
+	2、红MI 13_4G
+	3、红MI 13C_4G
+	4、红MI Note13_4G
+	5、SX A04E A042F
+	6、SX A04E A042FD
+	7、SX A04E A042FN
+	8、SX A04E A042M
+	9、SX A05 A055F
+	10、SX A05 A055FD
+	11、SX A05 A055FN
+	12、SX A12 A125F
+	13、SX A12 A125M
+	14、SX A13 A135F
+	15、SX A13 A135M
+	16、SX A13 A135U
+	17、SX A13 A135U1
+	18、SX A14 A145F
+	19、SX A14 A145M
+	20、SX A14 A145P
+	21、SX A14 A145R
+	22、SX A14 A146B
+	23、SX A14 A146P
+	24、SX A14 A146U
+	25、SX A14 A146U1
+	26、SX A14 A146W
+	27、SX A14 S146VL
+	28、SX A22 A226B
+	29、SX A22 A226BR
+	30、SX A23 A2360
+	31、SX A23 A2368
+	32、SX A23 A236B
+	33、SX A23 A236BR
+	34、SX A23 A236E
+	35、SX A23 A236M
+	36、SX A33 A3368
+	37、SX A33 A336BR
+	38、SX A52 A5268
+	39、SX A73 A736BR
+	40、SX M14 M146B
+	41、SX M32 M326BR
+	42、SX S22 S9010
+	43、SX S22 S901D
+	44、SX S22 S901W
+	45、SX S22+ S9060
+	46、SX S22+ S906D
+	47、SX S22+ S906W
+	48、SX S22Ultra S9080
+	49、SX S22Ultra S908D
+	50、SX S22Ultra S908W
+	51、SX S23 S911BR
+	52、SX S23+ S916BR
+	53、SX W2023
+	54、SX Z Flip3 F7110
+	55、SX Z Flip3 F711BR
+	56、SX Z Flip3 F711W
+	57、SX Z Flip4 F7210
+	58、SX Z Flip4 F721BR
+	59、SX Z Flip4 F721D
+	60、SX Z Flip4 F721N
+	61、SX Z Fold3 F9260
+	62、SX Z Fold3 F926BR
+	63、SX Z Fold3 F926N
+	64、SX Z Fold4 F9360
+	65、SX Z Fold4 F936BE
+	66、SX Z Fold4 F936BR
+	67、SX Z Fold4 F936D
+	68、SX Z Fold4 F936U
+	69、SX Z Fold4 F936W
+	70、MOTO X2401(Edge50 Ultra)
+	71、MOTO X2419(G Stylus_5G_2024)
+	72、MOTO X2429(Edge50 Fusion)
+	73、MOTO XT2031(G Stylus_2021_5G) 4+128G
+	74、MOTO XT2031(G Stylus_2021_5G) 6+256G
+	75、MOTO XT2305 (Edge_2023)
+	新增23款机型阻值：
+	1、OPP A2
+	2、OPP FindX5
+	3、OPP R15X(2BD193-0)
+	4、OPP Realme11
+	5、VIV NexS
+	6、VIV S1
+	7、VIV S5
+	8、VIV X21iA
+	9、VIV X27Pro
+	10、VIV X30
+	11、VIV iqoo 5Pro
+	12、VIV iqoo Neo8
+	13、小MI 14Pro
+	14、小MI 9T
+	15、红MI 10X_4G
+	16、红MI 8
+	17、红MI 9A
+	18、红MI K30Pro_5G
+	19、红MI K30S
+	20、黑S 3
+	21、SX S9 G960D
+	22、SX S9 G960F
+	23、SX S9+ G965F
+	新增5款机型RFFE总线数据：
+	1、HW Hi Nova9SE
+	2、HW Nova11
+	3、OPP A11S
+	4、OPP K3
+	5、SX S22Ultra S908E
+	新增8款机型案例：
+	1、iphxne14Pro Max
+	2、iphxneXS Max
+	3、HW Hi Nova9Pro
+	4、HW Mate50Pro
+	5、HW P60Pro
+	6、小MI 11
+	7、红MI Note11TPro
+	8、红MI Note12RPro
+	修正售后机型错误：
+	1、HW Nova5Pro，网络错误
+[2024-07-04    Ver2.0.240704]
+	新增2款机型点位图：
+	1、OPP A2
+	2、小MI 14Pro
+	新增2款机型走线图：
+	1、iphxneXS尾插
+	2、OPP Realme11
+	新增7款机型实物图：
+	1、iPxdmini6_5G_A2568 A2569
+	2、OPP A3 Pro
+	3、OPP Realme11
+	4、红MI 12_5G
+	5、SX A14 A146B
+	6、SX S22 S901B
+	7、SX S22+ S906B
+	新增20款机型阻值：
+	1、HW Nova10SE
+	2、HW Nova5Z
+	3、HW Nova6_4G
+	4、HW P40Pro+
+	5、HW P50
+	6、HW P50Pocket
+	7、HW 畅享70
+	8、HW 畅享9
+	9、HW 畅享9E
+	10、HW 畅享9S
+	11、HW 畅享Max
+	12、OPP FindN3 Flip
+	13、VIV S18E
+	14、VIV Y55S
+	15、VIV Y70T
+	16、VIV Y75
+	17、VIV Y7S
+	18、VIV Y97
+	19、VIV Y9S
+	20、小MI 11T
+	新增8款机型RFFE总线数据：
+	1、HW Hi Nova9
+	2、OPP FindN
+	3、OPP Realme GT2
+	4、OPP Realme Q5
+	5、OPP Realme X2
+	6、OPP Realme X2Pro
+	7、OPP Reno2
+	8、OPP Reno8Pro
+	新增8款机型案例：
+	1、iphxne14
+	2、HW Mate40
+	3、HW Mate40Pro
+	4、荣YAO Magic3
+	5、荣YAO X40
+	6、小MI Mix Fold
+	7、OPP Reno3Pro
+	8、MZ 18Pro
+	修正售后机型错误：
+	1、iphxne13，网络错误
+	2、VIV iqoo Neo3，网络错误
+	3、黑S 4，网络错误
+[2024-06-27    Ver2.0.240627]
+	新增4款机型点位图：
+	1、HW 畅享70
+	2、OPP FindN3 Flip
+	3、VIV S18E
+	4、小MI 11T
+	新增1款机型走线图：
+	1、iphxneXS Max尾插
+	新增1款机型原理图：
+	1、红MI K70
+	新增9款机型实物图：
+	1、iPxdPro4(2020 12.9in)_WIFI_A2229
+	2、HW Nova12Ultra
+	3、HW P30HL5
+	4、HW 鼎桥 P50
+	5、OPP FindX7
+	6、VIV S7版本2
+	7、VIV iqoo 12
+	8、小MI PocoX3Pro
+	9、红MI Note12R
+	新增40款机型位置图：
+	1、小MI A2Lite海外版
+	2、小MI Mi10TLite海外版
+	3、小MI Mi10TPro海外版
+	4、小MI Mi10T海外版
+	5、小MI Mi11LE海外版
+	6、小MI Mi11XPro海外版
+	7、小MI Mi11X海外版
+	8、小MI Mi11i海外版
+	9、小MI Mi12TPro海外版
+	10、小MI Mi13Lite海外版
+	11、小MI Mi13TPro海外版
+	12、小MI Mi9Lite海外版
+	13、小MI Mi9TPro海外版
+	14、小MI Mi9T海外版
+	15、小MI MiNote10海外版
+	16、小MI Poco C3海外版
+	17、小MI Poco C55海外版
+	18、小MI Poco F1海外版
+	19、小MI Poco F2Pro海外版
+	20、小MI Poco F3Gt海外版
+	21、小MI Poco F3Pro海外版
+	22、小MI Poco F3海外版
+	23、小MI Poco F4Gt海外版
+	24、小MI Poco F4海外版
+	25、小MI Poco F5Pro海外版
+	26、小MI Poco F5海外版
+	27、小MI Poco F6Pro海外版
+	28、小MI Poco M3Pro_5G海外版
+	29、小MI Poco M3海外版
+	30、小MI Poco M4海外版
+	31、小MI Poco M5S海外版
+	32、小MI Poco M6Pro_5G海外版
+	33、小MI Poco X2海外版
+	34、小MI Poco X3Gt海外版
+	35、小MI Poco X4Gt海外版
+	36、小MI Poco X4Pro_5G海外版
+	37、小MI Poco X5Pro_5G海外版
+	38、小MI Poco X6Neo海外版
+	39、小MI Poco X6Pro海外版
+	40、小MI Poco X6海外版
+	新增23款机型阻值：
+	1、iPxd2_new_A1396 A1397
+	2、iPxdPro4(2020 12.9in)_4G_A2069 A2232 A2233
+	3、HW Nova12活力版
+	4、HW P30HL5
+	5、HW 畅享10E
+	6、HW 畅享10S
+	7、HW 畅享8Plus
+	8、荣YAO V30
+	9、荣YAO V40
+	10、荣YAO 畅玩30Plus
+	11、OPP K10高通活力版
+	12、VIV iqoo Z5X
+	13、小MI 8探索
+	14、小MI CC9Pro
+	15、红MI K70
+	16、红MI Note10
+	17、红MI Note8Pro
+	18、红MI Note9Pro
+	19、红MI Note9_5G
+	20、黑S 2Pro
+	21、黑S 4Pro
+	22、黑S 5
+	23、黑S 5RS
+	新增1款机型索引：
+	1、iPxdPro2(2017 10.5in)_WIFI_A1701
+	新增10款机型RFFE总线数据：
+	1、荣YAO 80
+	2、VIV X50Pro+
+	3、VIV Y93
+	4、VIV Z3
+	5、VIV iqoo
+	6、VIV iqoo 8
+	7、VIV iqoo 9
+	8、VIV iqoo Neo845
+	9、VIV iqoo Pro
+	10、VIV iqoo Pro_5G
+	新增20款机型案例：
+	1、iphxne12
+	2、HW Mate40 RS保时捷
+	3、HW Nova7Pro
+	4、HW P30Pro
+	5、荣YAO 30S
+	6、荣YAO 80
+	7、荣YAO 9X
+	8、荣YAO Play5
+	9、OPP A55
+	10、OPP FindX5Pro
+	11、VIV iqoo 11Pro
+	12、小MI 11Pro
+	13、小MI 14
+	14、小MI 9
+	15、红MI K30Pro_5G
+	16、红MI K30至尊
+	17、红MI K50
+	18、红MI K60
+	19、红MI Note9_4G
+	20、SX W23 W9023
+[2024-06-20    Ver2.0.240620]
+	新增4款机型点位图：
+	1、HW Nova12活力版
+	2、HW P30HL5版
+	3、红MI K70
+	4、黑S 2Pro
+	新增1款机型走线图：
+	1、OPP K10高通活力版
+	新增9款机型实物图：
+	1、HW Nova12活力版
+	2、HW畅享70Pro
+	3、荣YAO Play6C
+	4、VIV Y36M
+	5、红MI Note13Pro
+	6、SX M02 M022F
+	7、SX Z Fold5 F946BE
+	8、SX Z Fold5 F946U
+	9、SX Z Fold5 F946W
+	新增30款机型位置图：
+	1、小MI A1海外版
+	2、小MI A2海外版
+	3、小MI A3海外版
+	4、小MI Mi10Lite_Zoom(Vangogh)海外版
+	5、小MI Mi10Ultra(Cas)海外版
+	6、小MI Mi10Youth_5G海外版
+	7、小MI Mi10i_5G海外版
+	8、红MI 12_5G
+	9、红MI 10(4G)_2022海外版
+	10、红MI 10_5G海外版
+	11、红MI 10(Selenes)海外版
+	12、红MI 11Prime海外版
+	13、红MI 9Activ海外版
+	14、红MI 9C海外版
+	15、红MI 9Power海外版
+	16、红MI 9Prime海外版
+	17、红MI 9T海外版
+	18、红MI Go海外版
+	19、红MI K50i海外版
+	20、红MI Note10Lite海外版
+	21、红MI Note10Pro Max海外版
+	22、红MI Note10S海外版
+	23、红MI Note10T_5G海外版
+	24、红MI Note6Pro海外版
+	25、红MI Note9Pro海外版
+	26、红MI Note9S海外版
+	27、红MI Note9(Merlin)海外版
+	28、红MI Y1海外版
+	29、红MI Y2海外版
+	30、红MI Y3海外版
+	新增5款机型阻值：
+	1、OPP R11S
+	2、VIV X20A
+	3、VIV X90Pro+
+	4、VIV iqoo Z7X
+	5、VIV iqoo Z8
+	新增6款机型RFFE总线数据：
+	1、VIV Nex3S
+	2、VIV S1Pro 
+	3、VIV X21UD屏幕指纹版
+	4、VIV X80Pro
+	5、VIV iqoo 5Pro
+	6、VIV iqoo 5Pro_5G版传奇版
+	修正售后机型错误：
+	1、iphxne13Pro Max，网络错误
+	2、红MI K50至尊，网络错误
+[2024-06-13    Ver2.0.240613]
+	新增4款机型点位图：
+	1、OPP R11S
+	2、VIV X90Pro+
+	3、VIV iqoo Z7X
+	4、VIV iqoo Z8
+	新增3款机型实物图：
+	1、OPP FindN3
+	2、小MI 14Pro
+	3、红MI Note13Pro+
+	新增19款机型阻值：
+	1、iphxne15Plus
+	2、iPxd2020(10.2)_4G_A2428 A2429 A2430
+	3、HW Hi 畅享60Pro
+	4、荣YAO 60HN2
+	5、荣YAO 9青春
+	6、荣YAO X40
+	7、荣YAO X40GT
+	8、OPP Reno10Pro+
+	9、OPP Reno5K_5G
+	10、小MI 9Pro
+	11、红MI 6Pro
+	12、红MI 8A
+	13、红MI K40
+	14、SX Z Fold5 F946B
+	15、SX Z Fold5 F946BE
+	16、SX Z Fold5 F946U
+	17、SX Z Fold5 F946W
+	18、MZ Mx4Pro
+	19、MZ Pro7
+	新增1款机型索引：
+	1、SX S7 G930V
+	新增5款机型RFFE总线数据：
+	1、OPP Realme Gt Neo2
+	2、OPP Realme Q
+	3、VIV X Note
+	4、VIV X9S
+	5、VIV iqoo Z5
+	修正售后机型错误：
+	1、iphxne12Pro，网络错误
+	2、HW Mate20Pro，网络错误
+	3、OPP FindX5Pro，网络错误
+[2024-06-06    Ver2.0.240606]
+	新增6款机型点位图：
+	1、HW Hi 畅享60Pro
+	2、荣YAO 60HN2
+	3、SX Z Fold5 F946B
+	4、SX Z Fold5 F946BE
+	5、SX Z Fold5 F946U
+	6、SX Z Fold5 F946W
+	新增2款机型走线图：
+	1、iphxne12后置摄像头
+	2、iPxd2020(10.2)_4G_A2428 A2429 A2430
+	新增4款机型原理图：
+	1、SX Z Fold5 F946B
+	2、SX Z Fold5 F946BE
+	3、SX Z Fold5 F946U
+	4、SX Z Fold5 F946W
+	新增4款机型实物图：
+	1、荣YAO 70Pro+
+	2、OPP A2X
+	3、VIV iqoo Neo9
+	4、SX S21Ultra G998U
+	新增29款机型阻值：
+	1、iphxne15
+	2、HW Mate9
+	3、HW Mate9Pro
+	4、HW Nova2Plus
+	5、HW P9
+	6、HW P9Plus
+	7、HW 畅享7Plus
+	8、HW 畅享7S
+	9、HW 畅享8E
+	10、HW 麦芒7
+	11、荣YAO 100Pro
+	12、荣YAO 20
+	13、荣YAO 8X
+	14、荣YAO 8X Max
+	15、荣YAO 8青春
+	16、荣YAO V9
+	17、荣YAO V9Play
+	18、荣YAO 畅玩7
+	19、OPP Reno11
+	20、VIV Y100i
+	21、小MI 14
+	22、小MI CC9E
+	23、红MI 9
+	24、红MI K30_4G
+	25、红MI K30_5G
+	26、红MI Note10Pro
+	27、红MI Note8
+	28、一加 6T
+	29、一加 7
+	新增1款机型索引：
+	1、iPxdmini2_WIFI_A1489
+	新增6款机型RFFE总线数据：
+	1、OPP A1_5G
+	2、VIV X23
+	3、VIV X9Plus
+	4、VIV X9i
+	5、VIV Xplay6
+	6、VIV Y32
+	修正售后机型错误：
+	1、iphxne11，网络错误
+	2、红MI 9，网络错误
+[2024-05-30    Ver2.0.240530]
+	新增6款机型点位图：
+	1、荣YAO 100Pro
+	2、OPP Reno11
+	3、VIV Y100i
+	4、小MI 14
+	5、一加 6T
+	6、一加 7
+	新增2款机型原理图：
+	1、iphxne13
+	2、小MI 14
+	新增4款机型实物图：
+	1、OPP Reno11Pro
+	2、VIV S18E
+	3、VIV iqoo 11S
+	4、SX S23+ S916U
+	新增22款机型座子阻值：
+	1、iPxd2017_4G_A1823
+	2、HW Nova2S
+	3、HW 麦芒6
+	4、荣YAO 9XPro
+	5、荣YAO Magic
+	6、荣YAO 畅玩7A
+	7、荣YAO 畅玩8A
+	8、荣YAO 畅玩8C
+	9、OPP Realme X7
+	10、VIV X21UD屏幕指纹版
+	11、VIV X7Plus
+	12、VIV X9i
+	13、VIV iqoo Neo855
+	14、VIV iqoo Neo855竞速版
+	15、VIV iqoo U1X
+	16、小MI 8SE
+	17、红MI 4
+	18、红MI K40Pro
+	19、SX S22Ultra S908U
+	20、SX S23Plus S916B
+	21、SX S23Plus S916BE
+	22、SX Z Flip5 F731U
+	新增12款机型RFFE总线数据：
+	1、iphxne15Pro Max
+	2、iphxne15Plus
+	3、HW Hi Nova10
+	4、OPP Realme 10Pro
+	5、OPP Reno4
+	6、VIV NexA
+	7、VIV NexS
+	8、VIV X20Plus
+	9、VIV X23幻彩版
+	10、VIV X27Pro
+	11、VIV X9 
+	12、VIV iqoo U1X
+	修正售后机型错误：
+	1、iPxdAir5_WIFI_A2588，网络错误
+	2、VIV X60，网络错误
+	3、VIV X70Pro，网络错误
+	4、红MI 9，网络错误
+[2024-05-23    Ver2.0.240523]
+	新增4款机型点位图：
+	1、SX S22Ultra S908U
+	2、SX S23Plus S916B
+	3、SX S23Plus S916BE
+	4、SX Z Flip5 F731U
+	新增1款机型走线图：
+	1、iPxd2017_4G_A1823
+	新增7款机型原理图：
+	1、iPxdPro5(2021 11in)_5G_A2301 A2459 A2460
+	2、iPxdPro5(2021 12.9in)_5G_A2379 A2461 A2462
+	3、iPxdPro5(2021 12.9in)_WIFI_A2378
+	4、SX S22Ultra S908U
+	5、SX S23Plus S916B
+	6、SX S23Plus S916BE
+	7、SX Z Flip5 F731U
+	新增10款机型实物图：
+	1、VIV Y36
+	2、SX S22Ultra S9080
+	3、SX S22Ultra S908D
+	4、SX S22Ultra S908U
+	5、SX S22Ultra S908W
+	6、SX S23Plus S916B
+	7、SX Z Flip5 F731BE
+	8、SX Z Flip5 F731U
+	9、SX Z Flip5 F731W
+	10、一加 Ace2Pro
+	新增25款机型座子阻值：
+	1、iPxd2022_5G_A3162
+	2、iPxd2021_4G_A2603 A2604 A2605
+	3、iPxd2018(9.7)_4G_A1954
+	4、iPxd2018_WIFI_A1893
+	5、iPxd2017_WIFI_A1822
+	6、iPxdAir2_4G_A1567
+	7、iPxdAir2_WIFI_A1566
+	8、iPxdPro3(2018 11in)_4G_A1934 A1979 A2013
+	9、iPxdPro3(2018 11in)_WIFI_A1980
+	10、iPxdPro2(2017 10.5in)_WIFI_A1701
+	11、iPxdmini5_WIFI_A2133
+	12、iPxdmini4_4G_A1550
+	13、iPxdmini2_WIFI_A1489
+	14、iPxdmini_WIFI_A1432
+	15、OPP A2 Pro
+	16、VIV Y100
+	17、VIV Y76S
+	18、红MI Note10Pro_4G
+	19、SX S22Ultra S9080
+	20、SX S22Ultra S908D
+	21、SX S22Ultra S908E
+	22、SX S22Ultra S908W
+	23、SX Z Flip5 F731B
+	24、SX Z Flip5 F731BE
+	25、SX Z Flip5 F731W
+	新增6款机型RFFE总线数据：
+	1、VIV Nex2
+	2、VIV U1
+	3、VIV X20Plus
+	4、VIV X9
+	5、VIV Y66BA
+	6、红MI K60
+	修正售后机型错误：
+	1、iphxne14Pro Max，网络错误
+	2、iphxneXR，网络错误
+	3、HW Nova6_5G，网络错误
+	4、HW Nova8Pro，一脚错误
+	5、荣YAO Play3，位号错误
+	6、OPP A93_5G，网络错误
+[2024-05-16    Ver2.0.240516]
+	新增11款机型点位图：
+	1、OPP A2 Pro
+	2、VIV Y100
+	3、VIV Y76S
+	4、红MI Note10Pro_4G
+	5、SX S22Ultra S9080
+	6、SX S22Ultra S908D
+	7、SX S22Ultra S908E
+	8、SX S22Ultra S908W
+	9、SX Z Flip5 F731B
+	10、SX Z Flip5 F731BE
+	11、SX Z Flip5 F731W
+	新增7款机型原理图：
+	1、SX S22Ultra S9080
+	2、SX S22Ultra S908D
+	3、SX S22Ultra S908E
+	4、SX S22Ultra S908W
+	5、SX Z Flip5 F731B
+	6、SX Z Flip5 F731BE
+	7、SX Z Flip5 F731W
+	新增10款机型实物图：
+	1、HW Hi 畅享60Pro
+	2、荣YAO 100Pro
+	3、OPP FindN3 Flip
+	4、OPP Reno11
+	5、VIV Y36i
+	6、SX A53 A5360
+	7、SX A53 A536N
+	8、SX S23 S911B
+	9、SX S23Ultra S918B
+	10、SX Z Fold4 F936B
+	新增26款机型座子阻值：
+	1、iPxdPro2(2017 10.5in)_4G_A1709 A1852
+	2、iPxdPro2(2017 12.9in)_4G_A1671 A1821
+	3、HW Mate60
+	4、HW 畅享20SE
+	5、HW 畅享9P
+	6、荣YAO Note10
+	7、OPP R9SPlus
+	8、VIV X100
+	9、VIV Xplay5
+	10、小MI 5X
+	11、小MI 9SE
+	12、小MI Max3
+	13、小MI Mix2
+	14、小MI Mix2S
+	15、小MI Mix3
+	16、小MI Note3
+	17、红MI 6A
+	18、红MI K20
+	19、红MI K30至尊
+	20、红MI Note4X
+	21、红MI S2
+	22、SX A53 A5360
+	23、SX A53 A536B
+	24、SX A53 A536E
+	25、SX A53 A536N
+	26、一加 5T
+	新增1款机型索引：
+	1、荣YAO 畅玩8A
+	新增5款机型RFFE总线数据：
+	1、OPP A11X
+	2、VIV X21S
+	3、VIV X27
+	4、VIV iqoo Z7 
+	5、SX A70 A705FN
+	修正售后机型错误：
+	1、iphxne12Mini，一脚错误
+	2、iphxneXR，位号错误
+	3、iPxdAir5_WIFI_A2588，一脚错误
+	4、iPxdPro3(2018 12.9in)_WIFI_A1876，一脚错误
+	5、HW Mate9Pro，网络错误
+	6、HW 畅享9S，网络错误
+[2024-05-10    Ver2.0.240510]
+	新增6款机型点位图：
+	1、HW Mate60
+	2、VIV X100
+	3、SX A53 A5360
+	4、SX A53 A536B
+	5、SX A53 A536E
+	6、SX A53 A536N
+	新增1款机型走线图：
+	1、iPxdPro2(2017 12.9in)_4G_A1671 A1821
+	新增2款机型排线：
+	1、iphxne13Pro Max后置摄像头
+	2、iphxne13Pro后置摄像头
+	新增4款机型原理图：
+	1、SX A53 A5360
+	2、SX A53 A536B
+	3、SX A53 A536E
+	4、SX A53 A536N
+	新增4款机型实物图：
+	1、荣YAO 60HN2
+	2、VIV Y100i
+	3、VIV iqoo Z8
+	4、红MI K70
+	新增14款机型座子阻值：
+	1、荣YAO Magic5Pro
+	2、VIV Y67
+	3、小MI 5
+	4、小MI 5C
+	5、小MI 5S
+	6、小MI Max2
+	7、红MI 4A
+	8、红MI 5
+	9、红MI 6
+	10、红MI Note
+	11、红MI Note4
+	12、MZ 16S
+	13、MZ Mx5
+	14、MZ Pro5
+	新增1款机型索引：
+	1、荣YAO 畅玩7A
+	新增3款机型RFFE总线数据：
+	1、iphxne15Pro Max美版
+	2、iphxne15Pro美版
+	3、OPP Reno十倍变焦版
+	修正售后机型错误：
+	1、iPxd2021_WIFI_A2602，网络错误
+	2、荣YAO 畅玩40Plus，一脚错误
+	3、小MI 9，网络错误
+[2024-04-29    Ver2.0.240429]
+	新增1款机型排线：
+	1、iphxne13Mini后置摄像头
+	新增1款机型实物图：
+	1、SX Z Fold5 F946B
+	新增4款机型座子阻值：
+	1、iPxdAir5_5G_A2589 A2591
+	2、荣YAO 100
+	3、SX S22 S901E
+	4、SX S22 S901U
+	修正售后机型错误：
+	1、iphxne13Pro，一脚错误
+	2、HW MateX3，网络错误
+	3、荣YAO 20青春，网络错误
+	4、荣YAO Magic3，网络错误
+	5、红MI 9A，网络错误
+	6、红MI K30Pro_5G，网络错误
+	7、SX S8+ G955F，网络错误
+[2024-04-25    Ver2.0.240425]
+	新增3款机型点位图：
+	1、荣YAO 100
+	2、SX S22 S901E
+	3、SX S22 S901U
+	新增1款机型走线图：
+	1、iPxdAir5_5G_A2589 A2591
+	新增6款机型原理图：
+	1、荣YAO 畅玩30Plus
+	2、小MI Mix Fold2
+	3、红MI K60至尊
+	4、红MI Note11E
+	5、SX S22 S901E
+	6、SX S22 S901U
+	新增6款机型实物图：
+	1、iPxd2020(10.2)_4G_A2428 A2429 A2430
+	2、HW 畅享70
+	3、荣YAO V30
+	4、VIV iqoo Z8X
+	5、小MI 14
+	6、SX Z Flip5 F731B
+	新增14款机型位置图：
+	1、荣YAO 畅玩30Plus
+	2、小MI 12Pro天玑版
+	3、小MI Mix Fold2
+	4、小MI Mix Fold3
+	5、红MI K60至尊
+	6、红MI Note11E
+	7、红MI Note11T
+	8、红MI Note13
+	9、红MI Note13Pro
+	10、红MI Note13Pro+
+	11、小MI 平板6
+	12、小MI 平板6 Max14
+	13、小MI 平板6Pro
+	14、红MI Pad SE
+	新增28款机型座子阻值：
+	1、HW Mate30EPro
+	2、HW Nova6_5G
+	3、荣YAO 20i版本1
+	4、荣YAO 20i版本2
+	5、荣YAO Play7T
+	6、OPP A33
+	7、OPP A57
+	8、OPP FindX6Pro
+	9、OPP Realme V25
+	10、VIV Nex
+	11、VIV X Flod2
+	12、VIV Y11_4G
+	13、VIV iqoo Neo8Pro
+	14、VIV iqoo Z6X
+	15、小MI 11Pro
+	16、小MI 9
+	17、小MI Max1
+	18、小MI Mix1
+	19、小MI PcohponeF1
+	20、红MI 10X_5G
+	21、黑S 4
+	22、黑S Helo
+	23、SX A32 A326B
+	24、SX A32 A326BR
+	25、SX S22Plus S906E
+	26、SX S22Plus S906U
+	27、一加 3T
+	28、一加 6
+	新增1款机型索引：
+	1、荣YAO 畅玩7
+	新增3款机型RFFE总线数据：
+	1、iphxne15Pro
+	2、iphxne15
+	3、小MI 9SE
+	修正售后机型错误：
+	1、HW Hi Nova9Pro，网络错误
+	2、荣YAO Magic3至臻版，一脚错误
+[2024-04-18    Ver2.0.240418]
+	新增8款机型点位图：
+	1、荣YAO Play7T
+	2、OPP FindX6Pro
+	3、VIV iqoo Neo8Pro
+	4、黑S Helo
+	5、SX A32 A326B
+	6、SX A32 A326BR
+	7、SX S22Plus S906E
+	8、SX S22Plus S906U
+	新增1款机型排线：
+	1、iphxne13后置摄像头
+	新增5款机型原理图：
+	1、红MI Note12RPro
+	2、SX A32 A326B
+	3、SX A32 A326BR
+	4、SX S22Plus S906E
+	5、SX S22Plus S906U
+	新增7款机型实物图：
+	1、HW Mate60
+	2、荣YAO 100
+	3、OPP A2 Pro
+	4、OPP K11
+	5、VIV X100
+	6、VIV X90Pro+
+	7、VIV Y100
+	新增15款机型座子阻值：
+	1、iphxne14Pro Max后置摄像头
+	2、iphxne14Pro后置摄像头
+	3、iPxdPro3(2018 12.9in)_WIFI_A1876
+	4、HW Mate40
+	5、HW 麦芒8
+	6、OPP A5
+	7、小MI 10Pro
+	8、小MI 8后指纹版
+	9、小MI 8屏幕指纹版
+	10、小MI CC9
+	11、小MI Note2
+	12、小MI Play
+	13、红MI K40Pro+
+	14、红MI Note7
+	15、一加 5
+	新增1款机型索引：
+	1、荣YAO V9
+	新增2款机型RFFE总线数据：
+	1、OPP K10X
+	2、OPP K5
+	修正售后机型错误：
+	1、iphxne12Pro，网络错误
+	2、iPxd2017_WIFI_A1822，网络错误
+	3、iPxdmini4_4G_A1550，一脚错误
+	4、iPxdmini4_WIFI_A1538，一脚错误
+	5、HW Mate20，网络错误
+	6、HW Mate30Pro_4G，一脚错误
+[2024-04-11    Ver2.0.240411]
+	新增1款机型点位图：
+	1、HW Mate40
+	新增3款机型走线图：
+	1、iphxne14Pro Max后置摄像头
+	2、iphxne14Pro后置摄像头
+	3、iPxdPro3(2018 12.9in)_WIFI_A1876
+	新增2款机型原理图：
+	1、小MI Poco X3
+	2、MZ 18Pro
+	新增5款机型实物图：
+	1、iPxdPro2(2017 12.9in)_4G_A1671 A1821
+	2、黑S 4S
+	3、SX A70 A705F
+	4、MZ Pro7高配版
+	5、DJ 御3
+	新增48款机型位置图：
+	1、SX S21 G991B
+	2、SX S21 G991U
+	3、SX S21 G991U1
+	4、SX S21 G991W
+	5、SX S21+ G996U
+	6、SX S21+ G996U1
+	7、SX S21+ G996W
+	8、SX S22 S901B
+	9、SX S22+ S906B
+	10、SX S21FE G990B
+	11、SX S21FE G990E
+	12、SX S21FE G990N
+	13、SX S21FE G990U
+	14、SX S21FE G990W
+	15、SX S21Ultra G998B
+	16、SX S21Ultra G998N
+	17、SX S21Ultra G998U
+	18、SX S21Ultra G998U1
+	19、SX S21Ultra G998W
+	20、SX S22Ultra S908B
+	21、SX S22Ultra S908U
+	22、SX S23 S911U
+	23、SX S23 S911W
+	24、SX S23+ S916U
+	25、SX S23+ S916W
+	26、SX S23Ultra S918B
+	27、SX S23Ultra S918BE
+	28、SX S23Ultra S918U
+	29、SX S23Ultra S918W
+	30、SX W22 W2022
+	31、SX W23 W9023
+	32、SX Z Flip F700F
+	33、SX Z Flip F700U
+	34、SX Z Flip F700U1
+	35、SX Z Flip F700W
+	36、SX Z Flip3 F711U
+	37、SX Z Flip4 F721U
+	38、SX Z Flip4 F721W
+	39、SX Z Flip5 F731B
+	40、SX Z Flip5 F731U
+	41、SX Z Fold3 F926U
+	42、SX Z Fold3 F926U1
+	43、SX Z Fold3 F926W
+	44、SX Z Fold4 F936B
+	45、SX Z Fold5 F946B
+	46、SX Z Fold5 F946U
+	47、SX Z Fold5 F946U1
+	48、SX Z Fold5 F946W
+	新增10款机型座子阻值：
+	1、iphxne14后置摄像头
+	2、荣YAO Magic4Pro
+	3、荣YAO X50
+	4、OPP A1X
+	5、OPP A1活力版
+	6、OPP A37M
+	7、OPP A83T
+	8、VIV S17Pro
+	9、VIV X Flip
+	10、红MI Note12RPro
+	新增1款机型RFFE总线数据：
+	1、OPPO Realme GT Neo2
+	修正售后机型错误：
+	1、iphxne11，网络错误
+	2、红MI K30Pro_5G，网络错误
+[2024-04-02    Ver2.0.240402]
+	新增2款机型点位图：
+	1、荣YAO Magic4Pro
+	2、红MI Note12RPro
+	新增1款机型排线：
+	1、iphxne14后置摄像头
+	新增2款机型实物图：
+	1、OPP A2
+	2、VIV iqoo Z7i
+	新增45款机型位置图：
+	1、SX A24 A245F
+	2、SX A24 A245M
+	3、SX A25 A256U
+	4、SX A32 A326U
+	5、SX A32 A326W
+	6、SX A33 A3360
+	7、SX A33 A336B
+	8、SX A33 A336E_SEA_MEA
+	9、SX A33 A336E_SWA
+	10、SX A34 A3460
+	11、SX A34 A346B
+	12、SX A34 A346E
+	13、SX A34 A346M
+	14、SX A42 A4260
+	15、SX A42 A426B
+	16、SX A42 S426DL
+	17、SX A42 A426N
+	18、SX A42 A426U
+	19、SX A42 A426U1
+	20、SX F41 F415
+	21、SX Fold F9000
+	22、SX Fold F900F
+	23、SX Fold F900U
+	24、SX Fold F900U1
+	25、SX Note20Ultra N985F
+	26、SX Note20Ultra N986B
+	27、SX Note20Ultra N986BR
+	28、SX Note20 N981U
+	29、SX S20FE G780G
+	30、SX S20FE G781U
+	31、SX S20FE G781U1
+	32、SX S20FE G781V
+	33、SX S20FE G781W
+	34、SX S20Ultra G988B
+	35、SX S20Ultra G988BR
+	36、SX S20Ultra G988U
+	37、SX S20 G980F
+	38、SX S20 G981B
+	39、SX S20 G981U
+	40、SX S20 G981V
+	41、SX S20+ G985F
+	42、SX S20+ G986B
+	43、SX S20+ G986BR
+	44、SX S20+ G986U
+	45、SX S20+ G986W
+	新增3款机型排线阻值：
+	1、iphxne14Pro Max前置摄像头
+	2、iphxne14Plus前置摄像头
+	3、iphxne14Plus后置摄像头
+	新增1款机型RFFE总线数据：
+	1、VIV S17
+	修正售后机型错误：
+	1、iphxneXS，网络错误
+	2、VIV Y33S，网络错误
+[2024-03-29    Ver2.0.240329]
+	新增7款机型点位图：
+	1、荣YAO X50
+	2、OPP A1X
+	3、OPP A1活力版
+	4、OPP A37M
+	5、OPP A83T
+	6、VIV S17Pro
+	7、VIV X Flip
+	新增3款机型排线：
+	1、iphxne14Pro Max前置摄像头
+	2、iphxne14Plus前置摄像头
+	3、iphxne14Plus后置摄像头
+	新增2款机型实物图：
+	1、iPxd2017_4G_A1823
+	2、OPP Realme Gt Neo5Pro
+	新增5款机型位置图：
+	1、小MI 14
+	2、小MI 14Pro
+	3、红MI K70
+	4、红MI K70E
+	5、红MI K70Pro
+	新增11款机型座子阻值：
+	1、iphxne15Pro Max前置摄像头
+	2、iphxne15Pro前置摄像头
+	3、iphxne15Plus前置摄像头
+	4、iphxne15前置摄像头
+	5、iphxne14Pro前置摄像头
+	6、iphxne14Plus红外点阵排线
+	7、iPxdAir4_4G版_A2324 A2072 A2325
+	8、HW Mate40Pro HN5
+	9、VIV Y33S
+	10、小MI Poco X3
+	11、MZ 18Pro
+	新增1款机型索引：
+	1、荣YAO Magic
+	新增2款机型RFFE总线数据：
+	1、HW Nova10版本2
+	2、MZ 18Pro
+	修正售后机型错误：
+	1、iphxne13，网络错误
+	2、iphxne12Mini，网络错误
+	3、iphxneXS，一脚错误
+	4、HW Mate40Pro HN2，一脚错误
+	5、HW Mate40Pro HN3，一脚错误
+	6、HW Mate40Pro HN5，一脚错误
+	7、HW 麦芒9，封装错误
+	8、VIV X50，网络错误
+	9、VIV iqoo Neo5，一脚错误
+[2024-03-21    Ver2.0.240321]
+	新增4款机型点位图：
+	1、HW Mate40Pro HN5
+	2、VIV Y33S
+	3、小MI Poco X3
+	4、MZ 18Pro
+	新增1款机型走线图：
+	1、iPxdAir4_4G版_A2324 A2072 A2325
+	新增6款机型排线：
+	1、iphxne15Pro Max前置摄像头
+	2、iphxne15Pro前置摄像头
+	3、iphxne15Plus前置摄像头
+	4、iphxne15前置摄像头
+	5、iphxne14Pro前置摄像头
+	6、iphxne14Plus红外点阵排线
+	新增3款机型实物图：
+	1、HW Mate40
+	2、SX Z Fold3 F926B
+	3、MZ 18Pro
+	新增6款机型座子阻值：
+	1、iphxne15Pro Max红外点阵排线
+	2、iphxne15Pro红外点阵排线
+	3、iphxne15Plus红外点阵排线
+	4、iphxne15红外点阵排线
+	5、HW Nova5
+	6、一加 9
+	新增1款机型索引：
+	1、荣YAO 9青春
+	新增2款机型RFFE总线数据：
+	1、OPP Realme Gt 大师探索版
+	2、红MI 6Pro
+	修正售后机型错误：
+	1、HW Nova8Pro，网络错误
+[2024-03-15    Ver2.0.240315]
+	新增3款机型点位图：
+	1、HW Nova5
+	2、荣YAO Magic4至臻版
+	3、一加 9
+	新增4款机型排线：
+	1、iphxne15Pro Max红外点阵排线
+	2、iphxne15Pro红外点阵排线
+	3、iphxne15Plus红外点阵排线
+	4、iphxne15红外点阵排线
+	新增2款机型实物图：
+	1、iPxdmini6_WIFI
+	2、SX A50S A507FN
+	新增7款机型座子阻值：
+	1、iPxdmini6_WIFI
+	2、HW Mate50 RS保时捷
+	3、荣YAO 80GT
+	4、荣YAO X30Max
+	5、OPP A56S
+	6、OPP Realme11Pro
+	7、红MI K60Ultra
+	新增2款机型索引：
+	1、荣YAO 8X Max
+	2、一加 5T
+	新增2款机型RFFE总线数据：
+	1、HW Hi Nova9Pro
+	2、红MI Note11EPro
+	修正售后机型错误：
+	1、OPP R17，一脚错误
+	2、红MI Note9Pro，网络错误
+[2024-03-01    Ver2.0.240301]
+	新增6款机型点位图：
+	1、HW Mate50 RS保时捷
+	2、荣YAO 80GT
+	3、荣YAO X30Max
+	4、OPP A56S
+	5、OPP Realme11Pro
+	6、红MI K60Ultra
+	新增1款机型走线图：
+	1、iPxdmini6_WIFI
+	新增14款机型实物图：
+	1、OPP FindX6Pro
+	2、小MI 10T
+	3、SX A20 A205G
+	4、SX A20 A205GN
+	5、SX A20 A205U
+	6、SX A32 A325F
+	7、SX A72 A725F
+	8、SX A80 A8050
+	9、SX Note20 N980F
+	10、SX S22 S901E
+	11、SX S22 S901U
+	12、SX S22Plus S906E
+	13、SX Z Flip3 F711B
+	14、SX Z Flip4 F721B
+	新增1款机型索引：
+	1、一加 3T
+	修正售后机型错误：
+	1、iphxne13，网络错误
+[2024-02-22    Ver2.0.240222]
+	新增3款机型点位图：
+	1、OPP Realme Gt Neo5SE
+	2、OPP Realme Gt2大师探索版
+	3、小MI 10T
+	新增1款机型原理图：
+	1、小MI 10T
+	新增5款机型实物图：
+	1、SX A20 A205W
+	2、SX A30S A307G
+	3、SX A50 A505GN
+	4、SX A52 A5260
+	5、一加 7
+	新增2款机型索引：
+	1、MZ 16T
+	2、MZ Pro6
+	修正售后机型错误：
+	1、iphxne14Plus，网络错误
+	2、iphxne12Pro，脚位错误
+	3、iphxne11，摆放错误
+	4、HW P30，网络错误
+	5、荣YAO Play3，位号错误
+	6、红MI K30_5G，网络错误
+[2024-02-02    Ver2.0.240202]
+	新增6款机型点位图：
+	1、荣YAO Magic V
+	2、荣YAO Magic5Pro
+	3、OPP Reno10Pro+
+	4、VIV X Flod2
+	5、VIV Y11S
+	6、VIV Y11_4G
+	新增13款机型实物图：
+	1、HW 优畅享50Plus
+	2、荣YAO Magic4Pro
+	3、OPP A1X
+	4、OPP A1活力版
+	5、OPP Realme V30
+	6、红MI Note10Pro_4G
+	7、红MI Note9Pro海外版
+	8、红MI Note9S
+	9、黑S 5
+	10、SX A10 A105M
+	11、SX A30S A307FN
+	12、SX A30S A307GT
+	13、SX S21Plus G996B
+	新增1款机型索引：
+	1、荣YAO Play
+	修正售后机型错误：
+	1、iphxne12Pro，网络错误
+	2、iPxdPro3(2018 12.9in)_4G，网络错误
+	3、荣YAO 50Pro，网络错误
+[2024-01-25    Ver2.0.240125]
+	新增9款机型点位图：
+	1、HW Hi Nova10
+	2、HW Mate40Pro HN2
+	3、HW Nova10版本2
+	4、HW Nova8SE活力版
+	5、OPP Realme V30
+	6、OPP Realme V30T
+	7、VIV X Flod+
+	8、VIV X Fold
+	9、红MI 12C
+	新增2款机型走线图：
+	1、iphxne14Pro Max红外点阵排线
+	2、iPxdPro4(2020 12.9in)_4G
+	新增4款机型原理图：
+	1、红MI 12C
+	2、SX A70 A705FN
+	3、SX A70 A705GM
+	4、SX A70 A705MN
+	新增22款机型实物图：
+	1、HW Nova10版本2
+	2、HW Nova5
+	3、荣YAO 畅玩30M
+	4、OPP A83T
+	5、OPP Realme Gt2大师探索版
+	6、VIV Y77T
+	7、VIV iqoo Neo8Pro
+	8、红MI 6Pro
+	9、黑S 2Pro
+	10、SX A20 A205F
+	11、SX A21S A217F
+	12、SX A32 A326BR
+	13、SX A40 A405FM
+	14、SX A50 A505FM
+	15、SX A50 A505GT
+	16、SX A50 A505U
+	17、SX A50 A505YN
+	18、SX A52S A528B
+	19、SX A53 A536B
+	20、SX A53 A536E
+	21、SX Note10 N970F
+	22、MZ 17
+	修正售后机型错误：
+	1、iphxne13Pro Max，网络错误
+	2、iphxne11，封装错误
+	3、iphxneXS，网络错误
+	4、HW Mate20X_5G，网络错误
+	5、荣YAO V30_5G，网络错误
+[2024-01-11    Ver2.0.240111]
+	新增4款机型点位图：
+	1、HW Nova7SE活力版
+	2、荣YAO Play6TPro
+	3、OPP A1_5G
+	4、VIV S17
+	新增1款机型走线图：
+	1、iphxne14Pro红外点阵排线
+	新增4款机型实物图：
+	1、OPP A73T
+	2、红MI Note2移动版
+	3、黑S Helo
+	4、一加 6T
+	新增82款机型位置图：
+	1、Lenov 801LV
+	2、Lenov CT X636F
+	3、Lenov PB 6505
+	4、Lenov PB1 770M
+	5、Lenov PB2 650
+	6、Lenov TB 125FU
+	7、Lenov TB 128FU
+	8、Lenov TB 128XU
+	9、Lenov TB 132FU
+	10、Lenov TB 328FU
+	11、Lenov TB 328XU
+	12、Lenov TB 350FU
+	13、Lenov TB 350XU
+	14、Lenov TB 7104 P98995
+	15、Lenov TB 7104 P98996
+	16、Lenov TB 7304F
+	17、Lenov TB 7304i
+	18、Lenov TB 7304X
+	19、Lenov TB 7305F
+	20、Lenov TB 7305i
+	21、Lenov TB 7305X
+	22、Lenov TB 7306F
+	23、Lenov TB 7306X
+	24、Lenov TB 7504
+	25、Lenov TB 7504F
+	26、Lenov TB 7504X
+	27、Lenov TB 8304F
+	28、Lenov TB 8505
+	29、Lenov TB 8505XC
+	30、Lenov TB 8506F
+	31、Lenov TB 8506FS
+	32、Lenov TB 8506S
+	33、Lenov TB 8506XS
+	34、Lenov TB 8704
+	35、Lenov TB 8704F
+	36、Lenov TB 8705F
+	37、Lenov TB J606F
+	38、Lenov TB J606L
+	39、Lenov TB J607F
+	40、Lenov TB J616F
+	41、Lenov TB J706F
+	42、Lenov TB J706L
+	43、Lenov TB Q706F
+	44、Lenov TB X304F
+	45、Lenov TB X304L
+	46、Lenov TB X306
+	47、Lenov TB X306F
+	48、Lenov TB X306X
+	49、Lenov TB X504
+	50、Lenov TB X504F
+	51、Lenov TB X605
+	52、Lenov TB X605FC
+	53、Lenov TB X605LC
+	54、Lenov TB X606F
+	55、Lenov TB X606X
+	56、Lenov TB X6C6
+	57、Lenov TB X6C6F
+	58、Lenov TB X6C6L
+	59、Lenov TB X6C6NB
+	60、Lenov TB X704A
+	61、Lenov TB X704V
+	62、Lenov TB X704Y
+	63、Lenov TB X704_LTE
+	64、Lenov TB X704_WIFI
+	65、Lenov TB X705
+	66、Lenov TB2 X30
+	67、Lenov TB3 850F
+	68、Lenov TB3 X70F
+	69、Lenov TB3 X70L
+	70、Lenov YB J912_LTE
+	71、Lenov YB J912_WIFI
+	72、Lenov YB Q501F
+	73、Lenov YB Q501G
+	74、Lenov YB Q501L
+	75、Lenov YT J706_LTE
+	76、Lenov YT J706_WIFI
+	77、Lenov YT K606F
+	78、Lenov YT X703F
+	79、Lenov YT X703L
+	80、Lenov YT X703X
+	81、Lenov YT X705
+	82、Lenov YT3 X90
+	修正售后机型错误：
+	1、OPP Realme Q5狂欢版，网络错误
+	2、OPP Realme Q5，网络错误
+[2024-01-04    Ver2.0.240104]
+	新增13款机型点位图：
+	1、荣YAO 70Pro
+	2、荣YAO Magic5
+	3、荣YAO Play5T活力版
+	4、OPP A36
+	5、OPP Realme Q5
+	6、OPP Realme Q5狂欢版
+	7、OPP Realme V11S
+	8、VIV Y10
+	9、VIV Y10 T1
+	10、VIV Y32T
+	11、SX A70 A705FN
+	12、SX A70 A705GM
+	13、SX A70 A705MN
+	新增5款机型实物图：
+	1、HW Nova11Ultra
+	2、荣YAO Magic V
+	3、荣YAO Magic4至臻版
+	4、OPP Realme V11S
+	5、VIV S17T
+	新增1款机型索引：
+	1、荣YAO Note8
+	修正售后机型错误：
+	1、iphxne13，网络错误
+[2023-12-28    Ver2.0.231228]
+	新增8款机型点位图：
+	1、HW Nova11Pro
+	2、HW Nova11Ultra
+	3、HW 麦芒5
+	4、荣YAO 90Pro
+	5、荣YAO Play4TPro
+	6、OPP A73T
+	7、VIV X80Pro
+	8、VIV iqoo Z7i
+	新增1款机型走线图：
+	1、iPxdPro3(2018 12.9in)_4G
+	新增15款机型实物图：
+	1、iPxdPro3(2018 12.9in)_4G
+	2、HW Mate50 RS保时捷
+	3、HW Nova7SE活力版
+	4、HW 畅享30E
+	5、HW 麦芒5
+	6、荣YAO 80GT
+	7、荣YAO Magic5Pro
+	8、荣YAO Play6TPro
+	9、荣YAO Play7T
+	10、OPP A37M
+	11、VIV Y_PD2140AM
+	12、红MI Note12RPro
+	13、SX S9 G960U
+	14、MZ Mx4Pro
+	15、一加 9
+	新增1款机型索引：
+	1、荣YAO Note10
+	修正售后机型错误：
+	1、HW Nova5Pro，网络错误
+	2、荣YAO 9X，网络错误
+[2023-12-22    Ver2.0.231222]
+	新增7款机型点位图：
+	1、HW Hi Nova9Pro
+	2、HW Nova7i
+	3、HW 麦芒10
+	4、OPP Realme Gt2Pro
+	5、VIV S17T
+	6、VIV iqoo 11曼岛特别版
+	7、小MI 11TPro
+	新增1款机型走线图：
+	1、VIV Y_PD2140AM
+	新增12款机型实物图：
+	1、HW Mate40Pro HN5
+	2、HW 麦芒10
+	3、荣YAO 70Pro
+	4、荣YAO 畅玩20Pro
+	5、SX A10 A105FN
+	6、SX A20 S205DL
+	7、SX A22 A225M
+	8、SX A30S A307GN
+	9、SX A40 A405FN
+	10、SX A51 A515F
+	11、SX A51 A515FM
+	12、SX S22Plus S906U
+	新增36款机型位置图：
+	1、Lenov A5(L18021)
+	2、Lenov A6(L19041)
+	3、Lenov A7(L19111)
+	4、Lenov A8(L10041)
+	5、Lenov K10Note(L38111)
+	6、Lenov K10Plus(L39051)
+	7、Lenov K11
+	8、Lenov K11Power
+	9、Lenov K12
+	10、Lenov K12Note
+	11、Lenov K13
+	12、Lenov K13Note
+	13、Lenov K13Pro
+	14、Lenov K14Note 版本1
+	15、Lenov K14Note 版本2
+	16、Lenov K14Plus
+	17、Lenov K15
+	18、Lenov K15Plus 版本1
+	19、Lenov K15Plus 版本2
+	20、Lenov K5(A6020a40)
+	21、Lenov K5Plus(A6020a46)
+	22、Lenov K6(K33a48)
+	23、Lenov K6(K33b36)
+	24、Lenov K6(K33b37)
+	25、Lenov K6Note(K53a48)
+	26、Lenov K6Plus(K53b36)
+	27、Lenov K6Plus(K53b37)
+	28、Lenov K6Power(K33a42)
+	29、Lenov K8
+	30、Lenov K8Note
+	31、Lenov K8Plus
+	32、Lenov K8Pro
+	33、Lenov K9(L38043)
+	34、Lenov K9Note(L38012)
+	35、Lenov Z6
+	36、Lenov 拯救者电竞2Pro
+	修正售后机型错误：
+	1、HW 畅享8，网络错误
+	2、红MI K30至尊，网络错误
+[2023-12-15    Ver2.0.231215]
+	新增4款机型点位图：
+	1、HW Mate40Pro HN3
+	2、荣YAO Magic VS
+	3、荣YAO 畅玩40
+	4、OPP Reno10
+	新增1款机型走线图：
+	1、iPxdPro5(2021 12.9in)_5G
+	新增7款机型原理图：
+	1、HW Mate30 RS保时捷
+	2、OPP A11X
+	3、OPP Realme X2Pro
+	4、OPP Realme X50M
+	5、小MI 12SUltra
+	6、黑S 5RS
+	7、MZ 16T
+	新增15款机型实物图：
+	1、iPxdPro3(2018 12.9in)_WIFI
+	2、HW Hi Nova10
+	3、HW Hi Nova9Pro
+	4、荣YAO Play4TPro
+	5、荣YAO Play5T活力版
+	6、小MI 12SUltra
+	7、红MI Note9_4G
+	8、SX A02 A022F
+	9、SX A20 A205FN
+	10、SX A22 A225F
+	11、SX A31 A315G
+	12、SX A32 A326B
+	13、SX A70 A705GM
+	14、SX A70 A705MN
+	15、SX S22Ultra S908E
+	新增2款机型索引：
+	1、红MI 8
+	2、红MI 8A
+	修正售后机型错误：
+	1、HW Nova8Pro，一脚错误
+	2、HW 畅享20SE，网络错误
+[2023-12-07    Ver2.0.231207]
+	新增20款机型点位图：
+	1、HW Mate30 RS保时捷
+	2、HW Mate40Pro+
+	3、OPP A11X
+	4、OPP A58X
+	5、OPP FindN2 Flip
+	6、OPP R11S Plus
+	7、OPP R11T
+	8、OPP Realme X2Pro
+	9、OPP Realme X50M
+	10、OPP Reno十倍变焦版
+	11、VIV U3
+	12、VIV X90S
+	13、VIV Y53T
+	14、VIV Y70T
+	15、VIV iqoo 10曼岛特别版
+	16、VIV iqoo 10赛道特别版
+	17、VIV iqoo Neo845
+	18、小MI 12SUltra
+	19、黑S 5RS
+	20、MZ 16T
+	新增6款机型走线图：
+	1、iphxne14前置摄像头
+	2、iphxne14红外点阵排线
+	3、HW Mate60Pro
+	4、VIV Y73T
+	5、VIV iqoo Z5
+	6、VIV iqoo Z6X
+	新增1款机型原理图：
+	1、红MI K30S至尊
+	新增12款机型实物图：
+	1、iphxne15Pro Max美版
+	2、HW Mate40Pro HN2
+	3、HW Mate40Pro HN3
+	4、荣YAO 90Pro
+	5、荣YAO X50
+	6、小MI 11TPro
+	7、红MI 4高配版
+	8、红MI 6
+	9、MZ Mx6
+	10、Switch Lite
+	11、Switch 长续航版
+	12、DJ 御3Pro
+	新增9款机型位置图：
+	1、infini PR652C
+	2、infini X6810
+	3、infini X6811
+	4、infini X6811B
+	5、infini X6812
+	6、infini X6812B
+	7、infini X6815
+	8、infini X6816
+	9、infini X6817
+	修正售后机型错误：
+	1、iphxne12Pro，网络错误
+	2、荣YAO 20青春，网络错误
+[2023-12-01    Ver2.0.231201]
+	新增2款机型走线图：
+	1、荣YAO X20SE版本2
+	2、黑S 3Pro
+	新增9款机型点位图：
+	1、HW 畅享50Z
+	2、HW 畅享Z_5G
+	3、荣YAO Play5TPro
+	4、VIV S17E
+	5、小MI Civi1S
+	6、红MI K30S至尊
+	7、红MI Note10S
+	8、红MI Note10S国际版
+	9、红MI Note10 4G海外版
+	新增12款机型原理图：
+	1、小MI 13
+	2、小MI 13Pro
+	3、小MI Civi1S
+	4、小MI Civi2
+	5、红MI K60E
+	6、红MI Note10S
+	7、红MI Note10S国际版
+	8、红MI Note10 4G海外版
+	9、红MI Note11R
+	10、红MI Note12Pro
+	11、红MI Note12Pro极速版
+	12、红MI Note12TPro
+	新增11款机型实物图：
+	1、OPP FindN2
+	2、OPP FindX3 Neo
+	3、OPP Realme11
+	4、OPP Reno10Pro+
+	5、VIV X Flip
+	6、VIV iqoo 11曼岛特别版
+	7、小MI Max2
+	8、红MI K60Ultra
+	9、红MI Note1S
+	10、Switch NS
+	11、Switch Oled
+	新增2款机型索引：
+	1、红MI 6
+	2、红MI 6A
+	修正售后机型错误：
+	1、iphxne14Plus，网络错误
+	2、iphxne14，网络错误
+[2023-11-23    Ver2.0.231123]
+	新增3款机型走线图：
+	1、iphxne15Pro Max美版
+	2、iphxne15Pro美版
+	3、iPxdmini3_WIFI
+	新增4款机型点位图：
+	1、小MI 13
+	2、小MI 13Pro
+	3、小MI Mix Fold2
+	4、一加 10Pro
+	新增3款机型原理图：
+	1、红MI 10A
+	2、红MI Note11EPro
+	3、红MI Note12
+	新增19款机型实物图：
+	1、iphxne15Pro Max
+	2、iphxne15Pro美版
+	3、iphxne15Plus
+	4、iPxd2020(12.9)_4G
+	5、iPxdAir4_4G
+	6、iPxdPro5(2021 11in)_WIFI
+	7、VIV iqoo 10赛道特别版
+	8、小MI 11
+	9、小MI 13Pro
+	10、小MI 5
+	11、小MI 5C
+	12、小MI 5S
+	13、红MI 4A
+	14、红MI 5
+	15、红MI Note
+	16、红MI Note4
+	17、红MI S2
+	18、MZ 16S
+	19、MZ Mx5
+	新增58款机型故障标注图：
+	1、iphxne15Pro Max
+	2、iphxne15Pro
+	3、iphxne15Plus
+	4、iphxne15
+	5、HW Hi Nova9
+	6、HW Hi Nova9SE
+	7、HW Mate60Pro
+	8、HW Nova10SE
+	9、HW Nova11
+	10、HW Nova11Pro
+	11、HW Nova8SE活力版
+	12、HW P20Pro
+	13、HW 畅享20E
+	14、HW 畅享50Z
+	15、HW 畅享60
+	16、HW 畅享60Pro
+	17、HW 畅享60X
+	18、HW 畅享9Plus
+	19、HW 麦芒8
+	20、荣YAO 80
+	21、荣YAO 80SE
+	22、荣YAO X30Max
+	23、小MI 10
+	24、小MI 11Pro
+	25、小MI 11T
+	26、小MI 11至尊
+	27、小MI 5X
+	28、小MI 6
+	29、小MI 8SE
+	30、小MI 8屏幕指纹版
+	31、小MI 8探索
+	32、小MI 9Pro
+	33、小MI CC9
+	34、小MI Max1
+	35、小MI Mix1
+	36、小MI Mix3
+	37、小MI Play
+	38、小MI Poco X3
+	39、红MI K30S至尊
+	40、红MI K30_4G
+	41、红MI K30至尊
+	42、红MI Note10S国际版
+	43、红MI Note11EPro
+	44、红MI Note12Pro
+	45、红MI Note12Pro+
+	46、红MI Note12Pro极速版
+	47、红MI Note8
+	48、红MI Note9T
+	49、红MI Note9_5G
+	50、黑S 4
+	51、黑S 4Pro
+	52、黑S 4SPro
+	53、SX A3 A320F
+	54、SX A50 A505F
+	55、SX A80 A805F
+	56、MZ Pro5
+	57、MZ Pro6
+	58、一加 3T
+	修正售后机型错误：
+	1、iphxne13Pro Max，一脚错误
+	2、iPxdPro5(2021 11in)_5G，网络错误
+	3、HW Mate40 RS保时捷，网络错误
+[2023-11-17    Ver2.0.231117]
+	新增8款机型点位图：
+	1、HW 畅享20E
+	2、VIV Y78
+	3、VIV Y78M
+	4、红MI Note11R
+	5、红MI Note12Pro
+	6、红MI Note12TPro
+	7、一加 11 2S
+	8、一加 11
+	新增13款机型实物图：
+	1、荣YAO Magic5
+	2、OPP A5
+	3、OPP K11X
+	4、OPP Realme Q5狂欢版
+	5、VIV S17E
+	6、VIV X Flod+
+	7、VIV X Flod2
+	8、VIV Xplay5
+	9、小MI 10至尊
+	10、红MI 12C
+	11、SX S10+ G975U
+	12、MZ Pro5
+	13、一加 6
+	新增103款机型位置图：
+	1、SX A02 A022F
+	2、SX A02 A022G
+	3、SX A02 A022M
+	4、SX A02S A025F
+	5、SX A02S A025G
+	6、SX A02S A025M
+	7、SX A10 A105F
+	8、SX A10 A105G
+	9、SX A10 A105M
+	10、SX A10 A105N
+	11、SX A20 A205F
+	12、SX A20 A205FN
+	13、SX A20 A205G
+	14、SX A20 A205GN
+	15、SX A20 A205S
+	16、SX A20 A205U
+	17、SX A20 A205W
+	18、SX A20 A205YN
+	19、SX A20 S205DL
+	20、SX A21S A217F
+	21、SX A21S A217M
+	22、SX A22 A225F
+	23、SX A22 A225M
+	24、SX A30 A305F
+	25、SX A30 A305FN
+	26、SX A30 A305G
+	27、SX A30 A305GN
+	28、SX A30 A305GT
+	29、SX A30 A305YN
+	30、SX A30S A307F
+	31、SX A30S A307FN
+	32、SX A30S A307G
+	33、SX A30S A307GN
+	34、SX A30S A307GT
+	35、SX A31 A315F
+	36、SX A31 A315G
+	37、SX A32 A325F
+	38、SX A32 A325M
+	39、SX A32 A326B
+	40、SX A32 A326BR
+	41、SX A33 A336M
+	42、SX A40 A405F
+	43、SX A40 A405FM
+	44、SX A40 A405FN
+	45、SX A50 A505F
+	46、SX A50 A505FM
+	47、SX A50 A505FN
+	48、SX A50 A505G
+	49、SX A50 A505GN
+	50、SX A50 A505GT
+	51、SX A50 A505YN
+	52、SX A50S A5070
+	53、SX A50S A507FN
+	54、SX A51 A515F
+	55、SX A51 A515FM
+	56、SX A52 A5260
+	57、SX A52 A526B
+	58、SX A52S A528B
+	59、SX A53 A536B
+	60、SX A53 A536E
+	61、SX A70 A705F
+	62、SX A70 A705FN
+	63、SX A70 A705GM
+	64、SX A70 A705MN
+	65、SX A70 A705W
+	66、SX A72 A725F
+	67、SX A72 A725M
+	68、SX A73 A736B
+	69、SX A80 A8050
+	70、SX A80 A805F
+	71、SX M02 M022F
+	72、SX M02 M022G
+	73、SX M02 M022M
+	74、SX M02 M025F
+	75、SX M10S M107F
+	76、SX M20 M205F
+	77、SX M20 M205FN
+	78、SX M20 M205G
+	79、SX M20 M205M
+	80、SX M32 M326B
+	81、SX Note20 N980F
+	82、SX Note20 N981B
+	83、SX Note20 N981BR
+	84、SX S21Plus G996B
+	85、SX S22 S901E
+	86、SX S22Plus G901U
+	87、SX S22Plus G906E
+	88、SX S22Plus G906U
+	89、SX S22Ultra S908E
+	90、SX S23 S911B
+	91、SX S23 S911BE
+	92、SX S23Plus S916B
+	93、SX S23Plus S916BE
+	94、SX Z Flip3 F711B
+	95、SX Z Flip4 F721B
+	96、SX Z Flip4 F721BE
+	97、SX Z Fold3 F926B
+	98、MOTO XT2307(Edge40 Neo)
+	99、MOTO XT2321(Razr 40 Ultra)
+	100、MOTO XT2323(Razr 40))
+	101、MOTO XT2341(G14)
+	102、MOTO XT2343(G54)
+	103、MOTO XT2347(G84)
+	新增7款机型故障标注图：
+	1、OPP R11
+	2、OPP R9
+	3、VIV Y11_4G
+	4、VIV Y35+
+	5、VIV Y53T
+	6、VIV Y78
+	7、VIV Y78+
+	修正售后机型错误：
+	1、HW 麦芒8，位号错误
+[2023-11-09    Ver2.0.231109]
+	新增4款机型点位图：
+	1、OPP K10X
+	2、VIV iqoo 11
+	3、VIV iqoo 11Pro
+	4、红MI K60E
+	新增11款机型实物图：
+	1、HW Mate60Pro
+	2、荣YAO 畅玩9Plus
+	3、OPP R11
+	4、OPP R9
+	5、OPP Reno
+	6、OPP Reno Ace2
+	7、小MI 5X
+	8、小MI Max3
+	9、小MI Poco X3
+	10、黑S 4Pro
+	11、MZ Pro6
+	新增1款机型索引：
+	1、红MI Note7Pro
+	修正售后机型错误：
+	1、iphxne13，网络错误
+	2、HW Mate40Pro，网络错误
+	3、HW P30，封装错误
+	4、HW P30Pro，封装错误
+	5、红MI Note10Pro，网络错误
+[2023-11-03    Ver2.0.231103]
+	新增7款机型点位图：
+	1、荣YAO 90
+	2、OPP Realme Q5i
+	3、VIV Y35+
+	4、VIV Y53S
+	5、VIV iqoo 5Pro
+	6、红MI Note11EPro
+	7、红MI Note12Pro极速版
+	新增4款机型走线图：
+	1、iphxne15Pro Max
+	2、iphxne15Pro
+	3、iphxne15Plus
+	4、iphxne15
+	新增14款机型实物图：
+	1、荣YAO Magic VS
+	2、荣YAO X30Max
+	3、OPP A57
+	4、OPP Realme Gt Neo5SE
+	5、OPP Realme11Pro
+	6、小MI 8探索
+	7、小MI CC9
+	8、小MI CC9E
+	9、小MI Civi1S
+	10、红MI K30S至尊
+	11、红MI Note9T
+	12、SX S21 G996U
+	13、一加 11 2S
+	14、DJ Air2
+	新增1款机型索引：
+	1、红MI Note7
+	修正售后机型错误：
+	1、荣YAO 70，网络错误
+[2023-10-27    Ver2.0.231027]
+	新增3款机型点位图：
+	1、OPP Reno10Pro
+	2、小MI Civi2
+	3、红MI Note12Pro+
+	新增1款机型走线图：
+	1、iPxdPro4(2020 11in)_4G
+	新增21款机型实物图：
+	1、iphxne15Pro
+	2、iphxne15
+	3、iPxd2020(12.9)_WIFI
+	4、iPxdmini3_WIFI
+	5、HW P60
+	6、HW P60Pro
+	7、OPP A56S
+	8、OPP K10活力版
+	9、VIV Y35+
+	10、小MI 11T
+	11、小MI 8SE
+	12、小MI 9T
+	13、小MI Mix Fold2
+	14、小MI Play
+	15、红MI 10A
+	16、红MI Note9Pro
+	17、黑S 4
+	18、SX A5 A510F
+	19、SX S9+ G965F
+	20、一加 3T
+	21、DJ Mini3Pro
+	修正售后机型错误：
+	1、HW Nova5Pro，封装错误
+[2023-10-20    Ver2.0.231020]
+	新增7款机型点位图：
+	1、HW P60
+	2、HW P60Pro
+	3、OPP K10活力版
+	4、VIV iqoo 10
+	5、VIV iqoo 10Pro
+	6、红MI 10A
+	7、红MI Note12
+	新增23款机型实物图：
+	1、iphxne15Pro Max尾插
+	2、荣YAO 90
+	3、OPP FindX(2CC008-1)
+	4、OPP R15梦境版
+	5、OPP R17Pro
+	6、OPP R9Plus
+	7、OPP Reno10Pro
+	8、VIV X90S
+	9、小MI Mix1
+	10、黑S 2
+	11、SX A3 A320F
+	12、SX A5 A520F
+	13、SX A7 A750FN
+	14、SX A9 A920F
+	15、SX Note20 N981U
+	16、SX S20+ G986U
+	17、SX S6 G925F
+	18、SX S9 G960F
+	19、DJ Air2S
+	20、DJ Mini1
+	21、DJ Mini2
+	22、DJ 御2
+	23、DJ 御Pro
+	修正售后机型错误：
+	1、HW 畅享10，网络错误
+	2、红MI Note9Pro，脚位错误
+[2023-10-12    Ver2.0.231012]
+	新增1款机型排线：
+	1、iphxne15Pro Max尾插
+	新增6款机型点位图：
+	1、OPP Realme 10Pro
+	2、VIV iqoo Neo7SE
+	3、小MI 6
+	4、红MI Note11E
+	5、一加 7Pro
+	6、一加 8T
+	新增18款机型实物图：
+	1、iphxne15Plus尾插
+	2、iphxne15尾插
+	3、HW Nova10SE
+	4、VIV S17
+	5、VIV Y78
+	6、红MI Note11EPro
+	7、红MI Note12Pro
+	8、红MI Note12TPro
+	9、SX A40S A3050
+	10、SX A50 A505F
+	11、SX A7 A710FD
+	12、SX A7 A720F
+	13、SX A8 A530F
+	14、SX A80 A805F
+	15、SX Note4 N910C
+	16、SX Note5 N920C
+	17、SX Note8 N950F
+	18、SX S8 G955U
+	新增2款机型索引：
+	1、iPxd2017_WIFI
+	2、iPxdAir3_WIFI
+	修正售后机型错误：
+	1、iphxne11，网络错误
+	2、iPxd2017_WIFI，脚位错误
+	3、红MI K30S，网络错误
+[2023-09-27    Ver2.0.230927]
+	新增7款机型点位图：
+	1、HW Hi Nova9
+	2、HW MateX3
+	3、HW Nova10SE
+	4、OPP Realme Gt Neo5
+	5、OPP Realme Gt 大师探索版
+	6、VIV iqoo Neo8
+	7、一加Ace2V
+	新增1款机型原理图：
+	1、红MI Note12Turbo
+	新增3款机型实物图：
+	1、SX S6 G928F
+	2、SX S8 G950F
+	3、SX S8 G950U
+	新增4款机型位置图：
+	1、红MI Note12Pro极速版
+	2、红MI Note12Turbo
+	3、MOTO XT2335
+	4、小MI 平板5Pro(12.4)
+	修正售后机型错误：
+	1、荣YAO 80SE，网络错误
+	2、VIV Z5X，脚位错误
+	3、红MI Note11_5G，网络错误
+[2023-09-22    Ver2.0.230922]
+	新增1款机型排线：
+	1、iphxne15Plus尾插
+	新增8款机型点位图：
+	1、iPxdPro5(2021 11in)_5G
+	2、HW Hi Nova9SE
+	3、HW 畅享60
+	4、HW 畅享60Pro
+	5、荣YAO 80
+	6、荣YAO 80SE
+	7、荣YAO X50i
+	8、红MI Note12Turbo
+	新增17款机型实物图：
+	1、HW Hi Nova9
+	2、OPP Realme Gt Neo5
+	3、OPP Reno10
+	4、VIV S17Pro
+	5、VIV Y11_4G
+	6、VIV Y53T
+	7、小MI 6
+	8、小MI PcohponeF1
+	9、红MI 3S
+	10、红MI K60E
+	11、红MI Note12Pro极速版
+	12、红MI Note12Pro+
+	13、SX Note9 N960F
+	14、SX S20Ultra G988U
+	15、一加 7Pro
+	16、一加 8T
+	17、一加Ace2V
+	新增85款机型位置图：
+	1、MOTO Tab G70 LTE_LTE
+	2、MOTO Tab G70 LTE_WiFi
+	3、MOTO Tab G70_LTE
+	4、MOTO Tab G70_WiFi
+	5、MOTO XT1942
+	6、MOTO XT1970
+	7、MOTO XT2000
+	8、MOTO XT2010
+	9、MOTO XT2013
+	10、MOTO XT2016
+	11、MOTO XT2027
+	12、MOTO XT2041
+	13、MOTO XT2043
+	14、MOTO XT2061
+	15、MOTO XT2063
+	16、MOTO XT2067
+	17、MOTO XT2071
+	18、MOTO XT2073
+	19、MOTO XT2075
+	20、MOTO XT2083
+	21、MOTO XT2087
+	22、MOTO XT2091
+	23、MOTO XT2093
+	24、MOTO XT2113_1
+	25、MOTO XT2113_3
+	26、MOTO XT2115
+	27、MOTO XT2117
+	28、MOTO XT2125
+	29、MOTO XT2127
+	30、MOTO XT2128
+	31、MOTO XT2129
+	32、MOTO XT2131
+	33、MOTO XT2133
+	34、MOTO XT2135
+	35、MOTO XT2137
+	36、MOTO XT2139
+	37、MOTO XT2141
+	38、MOTO XT2143
+	39、MOTO XT2147
+	40、MOTO XT2149
+	41、MOTO XT2153
+	42、MOTO XT2155
+	43、MOTO XT2159
+	44、MOTO XT2163
+	45、MOTO XT2165
+	46、MOTO XT2167
+	47、MOTO XT2169
+	48、MOTO XT2171
+	49、MOTO XT2173
+	50、MOTO XT2173_CA
+	51、MOTO XT2175
+	52、MOTO XT2201
+	53、MOTO XT2205
+	54、MOTO XT2211
+	55、MOTO XT2213
+	56、MOTO XT2215
+	57、MOTO XT2219
+	58、MOTO XT2221
+	59、MOTO XT2223
+	60、MOTO XT2225
+	61、MOTO XT2227
+	62、MOTO XT2229
+	63、MOTO XT2231_P410
+	64、MOTO XT2231_P411
+	65、MOTO XT2233
+	66、MOTO XT2235
+	67、MOTO XT2237
+	68、MOTO XT2239_P2
+	69、MOTO XT2239_P3
+	70、MOTO XT2241
+	71、MOTO XT2243
+	72、MOTO XT2245
+	73、MOTO XT2251
+	74、MOTO XT2255
+	75、MOTO XT2271
+	76、MOTO XT2301
+	77、MOTO XT2303
+	78、MOTO XT2309
+	79、MOTO XT2311
+	80、MOTO XT2313
+	81、MOTO XT2315
+	82、MOTO XT2317
+	83、MOTO XT2331
+	84、MOTO XT2333
+	85、MOTO XT2345
+	修正售后机型错误：
+	1、iphxne8Plus_高通，网络错误
+[2023-09-14    Ver2.0.230914]
+	新增7款机型点位图：
+	1、HW Nova11
+	2、HW PocketS
+	3、HW 畅享60X
+	4、OPP A58
+	5、OPP K10Pro
+	6、VIV Y78+
+	7、红MI K60
+	新增1款机型原理图：
+	1、红MI K60
+	新增11款机型实物图：
+	1、OPP FindN2 Flip
+	2、小MI 10
+	3、小MI 9Pro
+	4、红MI K20
+	5、红MI K30Pro_5G
+	6、红MI K30_5G
+	7、红MI Note10S国际版
+	8、红MI Note8Pro
+	9、红MI Note9_5G
+	10、黑S 4SPro
+	11、SX Note8 N950U
+	新增8款机型故障标注图：
+	1、OPP R15
+	2、VIV Y70T
+	3、小MI 9
+	4、小MI Note3
+	5、红MI 6A
+	6、红MI 8A
+	7、红MI 9
+	8、一加 5T
+	修正售后机型错误：
+	1、iphxne11Pro Max，一脚错误
+	2、iPxdPro5(2021 12.9in)_WIFI，网络错误
+	3、HW Nova6_5G，一脚错误
+	4、HW 畅享20Pro，网络错误
+[2023-09-08    Ver2.0.230908]
+	新增1款机型排线：
+	1、iphxne15尾插
+	新增6款机型点位图：
+	1、OPP Reno5版本2
+	2、OPP Reno9Pro
+	3、VIV X Note
+	4、VIV Z5i
+	5、VIV iqoo Neo7
+	6、一加 AcePro
+	新增17款机型实物图：
+	1、HW Nova11Pro
+	2、HW P20Pro
+	3、HW 畅享60
+	4、HW 畅享60X
+	5、HW 畅享9Plus
+	6、荣YAO 80SE
+	7、荣YAO X50i
+	8、VIV Y67
+	9、VIV Y78+
+	10、VIV iqoo Neo8
+	11、VIV iqoo Z6X
+	12、小MI 11至尊
+	13、小MI Max1
+	14、小MI Mix3
+	15、红MI 8
+	16、红MI K30_4G
+	17、红MI Note10
+	新增1款机型索引：
+	1、iPxd2019_WIFI
+	修正售后机型错误：
+	1、iphxne13Pro Max红外点阵排线，网络错误
+	2、iphxneSE(2020)，网络错误
+	3、HW Mate40 RS保时捷，一脚错误
+	4、HW Nova7SE，网络错误
+	5、HW 畅享10Plus，网络错误
+[2023-08-31    Ver2.0.230831]
+	新增2款机型排线：
+	1、iphxne12Pro触摸排线
+	2、iphxne12触摸排线
+	新增6款机型点位图：
+	1、OPP Realme 10Pro+
+	2、OPP Realme Q5Pro
+	3、OPP Reno6
+	4、红MI Note11TPro+
+	5、一加 Ace
+	6、一加 Ace竞速版
+	新增1款机型原理图：
+	1、红MI Note11TPro+
+	新增15款机型实物图：
+	1、iPxdPro5(2021 12.9in)_5G
+	2、HW Hi Nova9SE
+	3、HW MateX3
+	4、HW Nova11
+	5、HW 畅享50Z
+	6、HW 畅享60Pro
+	7、荣YAO 80
+	8、荣YAO 畅玩40
+	9、OPP A1_5G
+	10、OPP Realme Gt2大师探索版
+	11、VIV iqoo 10曼岛特别版
+	12、小MI 11Pro
+	13、红MI K60
+	14、红MI Note12
+	15、红MI Note12Turbo
+	修正售后机型错误：
+	1、红MI K30Pro_5G，网络错误
+[2023-08-25    Ver2.0.230825]
+	新增7款机型点位图：
+	1、OPP FindX6
+	2、OPP Reno9Pro+
+	3、VIV S16
+	4、VIV S16Pro
+	5、VIV iqoo Z7
+	6、小MI 12SPro
+	7、一加 Ace2
+	新增1款机型原理图：
+	1、小MI 12SPro
+	新增7款机型实物图：
+	1、HW Nova8SE活力版
+	2、HW 畅享20E
+	3、OPP Realme Q5
+	4、小MI 8屏幕指纹版
+	5、红MI 10X_5G
+	6、红MI K40Pro+
+	7、红MI Note8
+	新增3款机型位置图：
+	1、红MI Note12R
+	2、红MI Note12T
+	3、红MI Pad
+	修正售后机型错误：
+	1、iphxneXR，网络错误
+	2、HW Mate40Pro，网络错误
+	3、HW P30Pro，网络错误
+	4、HW P40，位号错误
+	5、红MI Note9_5G，网络错误
+	6、SX Note10+ N976B，位号错误
+[2023-08-17    Ver2.0.230817]
+	新增3款机型点位图：
+	1、VIV S15E
+	2、VIV Y77E
+	3、VIV iqoo Z6
+	新增2款机型原理图：
+	1、红MI K50至尊
+	2、红MI K60Pro
+	新增11款机型实物图：
+	1、HW 麦芒8
+	2、OPP R15
+	3、VIV Y70T
+	4、小MI 9
+	5、小MI Note3
+	6、红MI 6A
+	7、红MI 8A
+	8、红MI 9
+	9、红MI K30至尊
+	10、SX S6 G920F
+	11、一加 5T
+	新增40款机型故障标注图：
+	1、HW P9
+	2、OPP A58
+	3、OPP A58X
+	4、OPP K10X
+	5、OPP Realme Q5Pro
+	6、OPP Realme V30T
+	7、VIV S15E
+	8、VIV X60TPro+
+	9、VIV Y53S T2
+	10、VIV Y73T
+	11、VIV Y77
+	12、VIV iqoo 10
+	13、VIV iqoo 10Pro
+	14、VIV iqoo 11
+	15、VIV iqoo Neo7SE
+	16、VIV iqoo Z6
+	17、小MI 12SPro
+	18、小MI 13
+	19、小MI 8后指纹
+	20、小MI 8青春
+	21、小MI Mix2
+	22、小MI Mix2S
+	23、小MI Note2
+	24、红MI K20Pro
+	25、红MI K50至尊
+	26、红MI K60Pro
+	27、红MI Note10Pro
+	28、红MI Note10S
+	29、红MI Note11TPro+
+	30、红MI Note7
+	31、红MI Note7Pro
+	32、SX S7 G930FD
+	33、SX S7 G930V
+	34、MZ 16T
+	35、一加 10Pro
+	36、一加 5
+	37、一加 9Pro
+	38、一加 Ace
+	39、一加 Ace2
+	40、一加 AcePro
+	修正售后机型错误：
+	1、HW Nova6_5G，网络错误
+	2、OPP A7，一脚错误
+[2023-08-11    Ver2.0.230811]
+	新增9款机型点位图：
+	1、荣YAO Play4
+	2、OPP A1 Pro
+	3、OPP A55S
+	4、OPP Realme 10
+	5、VIV S16E
+	6、VIV T2X
+	7、VIV Y53S T2
+	8、VIV iqoo Neo7竞速版
+	9、VIV iqoo U5E
+	新增34款机型原理图：
+	1、OPP A11版本1
+	2、OPP A32
+	3、OPP A52
+	4、OPP A53_5G
+	5、OPP A55
+	6、OPP A56
+	7、OPP A72
+	8、OPP A8
+	9、OPP A91
+	10、OPP A92S
+	11、OPP A93_5G
+	12、OPP A95
+	13、OPP FindX3
+	14、OPP K5
+	15、OPP K7X
+	16、OPP Realme Gt
+	17、OPP Realme X2
+	18、OPP Realme X50_5G
+	19、OPP Realme X50Pro_5G
+	20、OPP Realme X7Pro
+	21、OPP Reno Ace1
+	22、OPP Reno Ace2
+	23、OPP Reno3
+	24、OPP Reno3元气版
+	25、OPP Reno4
+	26、OPP Reno4Pro
+	27、OPP Reno5K_5G
+	28、OPP Reno5Pro
+	29、OPP Reno5Pro+_5G
+	30、OPP Reno5版本2
+	31、OPP Reno6
+	32、OPP Reno6Pro
+	33、一加 8Pro
+	34、一加 9Pro
+	新增16款机型实物图：
+	1、iphxne13Mini尾插
+	2、iphxneSE3尾插
+	3、iphxneSE(2020)尾插
+	4、iphxne11尾插
+	5、小MI 8后指纹版
+	6、小MI 8青春
+	7、小MI Mix2
+	8、小MI Mix2S
+	9、小MI Note2
+	10、红MI K20Pro
+	11、红MI Note10Pro
+	12、红MI Note7
+	13、红MI Note7Pro
+	14、SX S7 G930FD
+	15、SX S7 G930V
+	16、一加 5
+	新增28款机型位置图：
+	1、OPP A11版本1
+	2、OPP A11版本2
+	3、OPP A32
+	4、OPP A52
+	5、OPP A53_5G
+	6、OPP A55
+	7、OPP A56
+	8、OPP A72
+	9、OPP A8
+	10、OPP A91
+	11、OPP A92S
+	12、OPP A93_5G
+	13、OPP A95
+	14、OPP FindX3
+	15、OPP K5
+	16、OPP K7X
+	17、OPP Reno Ace1
+	18、OPP Reno Ace2
+	19、OPP Reno3
+	20、OPP Reno3元气版
+	21、OPP Reno4
+	22、OPP Reno4Pro
+	23、OPP Reno5K_5G
+	24、OPP Reno5Pro
+	25、OPP Reno5Pro+_5G
+	26、OPP Reno5版本1
+	27、OPP Reno5版本2
+	28、OPP Reno6Pro
+	新增10款机型故障标注图：
+	1、HW 畅享Z_5G
+	2、荣YAO Play5TPro
+	3、OPP A55S
+	4、VIV T2X
+	5、VIV Y32T
+	6、VIV Y35
+	7、VIV iqoo 11Pro
+	8、一加 7T
+	9、一加 8Pro
+	10、一加 Ace竞速版
+	修正售后机型错误：
+	1、iphxne12Pro，网络错误
+	2、iPxdmini5_WIFI，摆放错误
+	3、HW Mate30_5G，摆放错误
+	4、HW Mate40Pro，网络错误
+[2023-08-03    Ver2.0.230803]
+	新增5款机型点位图：
+	1、HW Mate50E
+	2、OPP K9X
+	3、OPP Reno9
+	4、VIV Y77
+	5、红MI K50至尊
+	新增26款机型实物图：
+	1、iphxne14Pro Max尾插
+	2、iphxne14Pro尾插
+	3、iphxne14Plus尾插
+	4、iphxne14尾插
+	5、iphxne13Pro Max尾插
+	6、iphxne13Pro尾插
+	7、iphxne13尾插
+	8、iphxne12Pro Max尾插
+	9、iphxne12Pro尾插
+	10、iphxne12Mini尾插
+	11、iphxne12尾插
+	12、HW P9
+	13、HW PocketS
+	14、红MI K60Pro
+	15、OPP Realme V30T
+	16、OPP Reno9
+	17、VIV X60TPro+
+	18、VIV X90Pro
+	19、VIV Y53S T2
+	20、VIV Y73T
+	21、VIV Y77
+	22、MZ 16T
+	23、一加 10Pro
+	24、一加 Ace
+	25、一加 Ace2
+	26、一加 Ace竞速版
+	修正售后机型错误：
+	1、iphxne12Pro，网络错误
+	2、iphxne11，网络错误
+	3、iphxneXR，标号错误
+	4、荣YAO 20青春，网络错误
+	5、OPP FindX5，摆放错误
+[2023-07-28    Ver2.0.230728]
+	新增6款机型点位图：
+	1、OPP Realme X7Pro至尊版
+	2、VIV X60T
+	3、VIV X60TPro+
+	4、VIV X90
+	5、VIV X90Pro
+	6、红MI K60Pro
+	新增23款机型实物图：
+	1、HW 畅享Z_5G
+	2、荣YAO Play5TPro
+	3、OPP A55S
+	4、OPP A58
+	5、OPP A58X
+	6、OPP K10X
+	7、OPP Realme Q5Pro
+	8、OPP Reno9Pro+
+	9、VIV S15E
+	10、VIV T2X
+	11、VIV Y32T
+	12、VIV Y35
+	13、VIV iqoo 10
+	14、VIV iqoo 11
+	15、VIV iqoo 11Pro
+	16、VIV iqoo Neo7SE
+	17、VIV iqoo Z6
+	18、小MI 13
+	19、红MI K50至尊
+	20、红MI Note10S
+	21、红MI Note11TPro+
+	22、一加 9Pro
+	23、一加 AcePro
+	新增16款机型故障标注图：
+	1、荣YAO Note10
+	2、荣YAO X40GT
+	3、OPP Realme 10
+	4、OPP Realme 10Pro
+	5、OPP Realme 10Pro+
+	6、VIV S16
+	7、VIV S16E
+	8、VIV S16Pro
+	9、VIV Y77E
+	10、VIV iqoo Neo7
+	11、VIV iqoo Neo7竞速版
+	12、VIV iqoo U5E
+	13、VIV iqoo Z7
+	14、VIV iqoo Z7X
+	15、小MI Civi2
+	16、红MI Note11E
+	修正售后机型错误：
+	1、iphxneXR，网络错误
+	2、HW Nova9，一脚错误
+	3、VIV S10E，网络错误
+[2023-07-20    Ver2.0.230720]
+	新增3款机型点位图：
+	1、OPP FindN
+	2、VIV Y35M
+	3、一加 7T
+	新增21款机型实物图：
+	1、HW Mate50E
+	2、荣YAO Note10
+	3、OPP FindX6
+	4、OPP Realme 10
+	5、OPP Realme 10Pro
+	6、OPP Realme 10Pro+
+	7、VIV S16
+	8、VIV S16E
+	9、VIV S16Pro
+	10、VIV X90
+	11、VIV Y77E
+	12、VIV iqoo 10Pro
+	13、VIV iqoo Neo7
+	14、VIV iqoo Neo7竞速版
+	15、VIV iqoo U5E
+	16、VIV iqoo Z7
+	17、VIV iqoo Z7X
+	18、小MI 12SPro
+	19、小MI Civi2
+	20、红MI Note11E
+	21、一加 7T
+	新增27款机型位置图：
+	1、OPP Realme Gt
+	2、OPP Realme Gt Neo
+	3、OPP Realme X2
+	4、OPP Realme X50_5G
+	5、OPP Realme X50Pro_5G
+	6、OPP Realme X7Pro
+	7、小MI 13
+	8、小MI 13Pro
+	9、小MI 13Ultra
+	10、小MI Civi1S
+	11、小MI Civi2
+	12、小MI Civi3
+	13、红MI K50至尊
+	14、红MI K60
+	15、红MI K60E
+	16、红MI K60Pro
+	17、红MI Note11EPro
+	18、红MI Note11R
+	19、红MI Note11TPro+
+	20、红MI Note12
+	21、红MI Note12Pro
+	22、红MI Note12Pro+ 120W
+	23、红MI Note12Pro+ 210W
+	24、红MI Note12RPro
+	25、一加 8
+	26、一加 8Pro
+	27、一加 9Pro
+	新增9款机型故障标注图：
+	1、iPxdmini_3G
+	2、荣YAO Magic4
+	3、OPP A1 Pro
+	4、OPP K10Pro
+	5、VIV X Fold
+	6、VIV X70Pro+
+	7、小MI Mix Fold
+	8、小MI Mix4
+	9、一加 9R
+	修正售后机型错误：
+	1、iphxne14Plus，网络错误
+	2、HW 畅享10Plus，网络错误
+	3、VIV Y7S，标号错误
+[2023-07-14    Ver2.0.230714]
+	新增6款机型点位图：
+	1、VIV S7E活力版
+	2、VIV Y3
+	3、VIV Y35
+	4、VIV iqoo 5Pro_5G版传奇版
+	5、VIV iqoo 5Pro_5G版赛道版
+	6、一加 9Pro
+	新增2款机型实物图：
+	1、OPP A1 Pro
+	2、OPP K10Pro
+	新增30款机型故障标注图：
+	1、HW Mate30EPro
+	2、HW Mate30Pro_4G
+	3、HW Mate30Pro_5G
+	4、HW Mate50
+	5、HW Mate50Pro
+	6、HW MateRS
+	7、HW P50Pocket
+	8、HW P50Pro高通版
+	9、HW P50Pro麒麟版
+	10、荣YAO Magic
+	11、OPP Realme X50Pro_5G
+	12、OPP Realme X50Pro玩家版
+	13、OPP Reno Ace1
+	14、OPP Reno10X
+	15、OPP Reno3Pro
+	16、OPP Reno5Pro+_5G
+	17、OPP Reno6Pro+
+	18、OPP RenoZ
+	19、VIV Nex
+	20、VIV Nex2
+	21、VIV Nex3
+	22、VIV Nex3S
+	23、VIV X50
+	24、VIV X50Pro
+	25、VIV X60Pro
+	26、VIV iqoo 3
+	27、小MI 10Pro
+	28、小MI 10S
+	29、黑S 3
+	30、黑S 3S
+	修正售后机型错误：
+	1、iphxne13Pro Max，一脚错误
+	2、iphxne11，网络错误
+	3、HW Mate30_5G，摆放错误
+	4、HW Mate40Pro，一脚错误
+	5、HW 畅享10E，网络错误
+	6、荣YAO X40GT，网络错误
+	7、OPP FindX5Pro，网络错误
+	8、VIV S9，网络错误
+[2023-07-06    Ver2.0.230706]
+	新增1款机型点位图：
+	1、荣YAO X40GT
+	新增15款机型排线：
+	1、iphxne14Pro Max尾插
+	2、iphxne14Pro尾插
+	3、iphxne14Plus尾插
+	4、iphxne14尾插
+	5、iphxne13Pro Max尾插
+	6、iphxne13Pro尾插
+	7、iphxne13尾插
+	8、iphxne13Mini尾插
+	9、iphxne12Pro Max尾插
+	10、iphxne12Pro尾插
+	11、iphxne12Mini尾插
+	12、iphxne12尾插
+	13、iphxneSE3尾插
+	14、iphxneSE(2020)尾插
+	15、iphxne11尾插
+	新增1款机型索引：
+	1、红MI 9A
+	新增16款机型故障标注图：
+	1、HW Nova3i
+	2、HW P30Pro
+	3、HW P9Plus
+	4、荣YAO Play
+	5、荣YAO V9
+	6、荣YAO 畅玩7
+	7、荣YAO 畅玩7A
+	8、OPP K1
+	9、OPP K3
+	10、VIV Y66BA
+	11、小MI 11青春
+	12、小MI 12
+	13、小MI 12Pro
+	14、小MI 12X
+	15、小MI Civi
+	16、红MI K40Pro
+	修正售后机型错误：
+	1、iphxne14Plus，网络错误
+	2、HW 畅享10E，网络错误
+	3、OPP FindX3Pro，网络错误
+[2023-06-30    Ver2.0.230630]
+	新增4款机型点位图：
+	1、OPP R11 Plusk
+	2、OPP R11 Plus
+	3、VIV T1X
+	4、红MI K40Pro+
+	新增1款机型原理图：
+	1、红MI K40Pro+
+	新增16款机型实物图：
+	1、HW Nova3i
+	2、荣YAO Magic
+	3、荣YAO Play
+	4、荣YAO V9
+	5、荣YAO 畅玩7A
+	6、OPP Reno Ace1
+	7、OPP Reno10X
+	8、OPP Reno3Pro
+	9、OPP RenoZ
+	10、VIV Nex
+	11、小MI 10Pro
+	12、小MI 10S
+	13、小MI 11青春
+	14、小MI 12Pro
+	15、小MI Civi
+	16、红MI K40Pro
+	修正售后机型错误：
+	1、iphxne13Pro，一脚错误
+	2、iphxneXR，标号错误
+	3、iPxdAir3_WIFI，网络错误
+	4、HW Mate30Pro_5G，网络错误
+	5、HW Nova2S，网络错误
+	6、HW Nova8，位号错误
+	7、HW 畅享20，网络错误
+	8、HW 畅享8，位号错误
+	9、OPP A35，摆放错误
+	10、OPP A72，网络错误
+	11、一加 3T，摆放错误
+[2023-06-20    Ver2.0.230620]
+	新增6款机型点位图：
+	1、OPP Realme X7
+	2、OPP Reno5K_5G
+	3、VIV X21UD屏幕指纹版
+	4、VIV X9i
+	5、VIV iqoo Neo855竞速版
+	6、VIV iqoo U1X
+	新增5款机型实物图：
+	1、HW P30Pro
+	2、荣YAO 畅玩7
+	3、OPP K1
+	4、OPP K3
+	5、VIV Y66BA
+	新增1款机型索引：
+	1、红MI Note11TPro
+	新增10款机型故障标注图：
+	1、HW Mate9Pro
+	2、HW Nova2S
+	3、HW P10
+	4、HW 畅享8
+	5、HW 麦芒6
+	6、荣YAO 8X
+	7、荣YAO 9青春
+	8、荣YAO 畅玩8A
+	9、荣YAO 畅玩8C
+	10、VIV Y75
+	修正售后机型错误：
+	1、HW Mate30Pro_5G，原理图错误
+[2023-06-16    Ver2.0.230616]
+	新增5款机型点位图：
+	1、OPP FindX5Pro
+	2、OPP Realme Q3T
+	3、OPP Realme Q3i
+	4、VIV U1
+	5、OPP Realme V25
+	新增17款机型实物图：
+	1、iPxdAir5_WIFI
+	2、iPxdPro4(2020 11in)_4G
+	3、iPxdPro4(2020 11in)_WIFI
+	4、iPxdPro1(2016 9.7in)_WIFI2
+	5、HW Mate30EPro
+	6、HW Mate9Pro
+	7、HW MateXS
+	8、HW MateXS版本2
+	9、HW Nova2S
+	10、HW 麦芒6
+	11、荣YAO 8X
+	12、荣YAO 9青春
+	13、荣YAO 畅玩8A
+	14、荣YAO 畅玩8C
+	15、VIV X50Pro
+	16、VIV X60Pro
+	17、VIV Y75
+	新增9款机型故障标注图：
+	1、HW Mate9
+	2、HW Nova2Plus
+	3、HW Nova7SE
+	4、荣YAO 30青春
+	5、荣YAO 8X Max
+	6、荣YAO V10
+	7、VIV X20A
+	8、VIV X7Plus
+	9、VIV X9Plus
+	修正售后机型错误：
+	1、iphxne12Mini，网络错误
+	2、HW Mate30Pro_5G，网络错误
+	3、HW P10，位号错误
+	4、荣YAO V10，位号错误
+[2023-06-08    Ver2.0.230608]
+	新增3款机型点位图：
+	1、荣YAO Magic3至臻版
+	2、OPP FindX5
+	3、OPP Realme V5
+	新增12款机型实物图：
+	1、HW Mate9
+	2、HW Nova2Plus
+	3、HW Nova7SE
+	4、HW P10
+	5、HW P9Plus
+	6、荣YAO 30青春
+	7、荣YAO 8X Max
+	8、荣YAO V10
+	9、VIV X20A
+	10、VIV X50
+	11、VIV X7Plus
+	12、VIV X9Plus
+	新增9款机型故障标注图：
+	1、HW Mate20X_5G
+	2、HW Nova4
+	3、HW P10Plus
+	4、HW P20
+	5、HW 麦芒9
+	6、荣YAO 10青春
+	7、荣YAO 8
+	8、荣YAO Note8
+	9、VIV X50Pro+
+	修正售后机型错误：
+	1、iphxne12Pro Max，网络错误
+	2、HW Nova6_5G，网络错误
+	3、HW 畅享20Pro，一脚错误
+[2023-06-02    Ver2.0.230602]
+	新增5款机型点位图：
+	1、HW MateXS版本2
+	2、HW P50
+	3、OPP Realme Q3S
+	4、VIV Y85A
+	5、VIV Y93A
+	新增2款机型中文原理图：
+	1、iphxne11Pro Max
+	2、iphxne11Pro
+	新增7款机型实物图：
+	1、HW Nova4
+	2、HW P10Plus
+	3、HW P20
+	4、HW 麦芒9
+	5、荣YAO 10青春
+	6、荣YAO 8
+	7、荣YAO Note8
+	新增13款机型故障标注图：
+	1、VIV iqoo 5
+	2、VIV iqoo Neo6SE
+	3、红MI 9A
+	4、红MI K30S
+	5、红MI K40
+	6、红MI K40S
+	7、红MI K40游戏增强版
+	8、红MI K50
+	9、红MI K50Pro
+	10、红MI K50电竞版
+	11、红MI Note11Pro
+	12、红MI Note11Pro+
+	13、黑S 4S
+	修正售后机型错误：
+	1、红MI K30S，网络错误
+[2023-05-25    Ver2.0.230525]
+	新增5款机型点位图：
+	1、iPxdAir5_WIFI
+	2、iPxd2021Pro(12.9)_WIFI
+	3、iPxd2020Pro(11)_WIFI
+	4、VIV iqoo Neo5S
+	5、VIV iqoo U5
+	新增1款机型中文原理图：
+	1、iphxne11
+	新增6款机型实物图：
+	1、红MI 9A
+	2、红MI K30S
+	3、红MI K40
+	4、红MI K40游戏增强版
+	5、红MI Note11Pro
+	6、红MI Note11Pro+
+	新增28款机型故障标注图：
+	1、HW Mate30_5G
+	2、HW Nova6_4G
+	3、HW Nova6_5G
+	4、HW P40Pro
+	5、荣YAO 30Pro
+	6、荣YAO 80Pro
+	7、荣YAO Play4Pro
+	8、荣YAO V30Pro
+	9、荣YAO V30_5G
+	10、OPP Realme Gt2Pro
+	11、VIV S10Pro
+	12、VIV X Note
+	13、VIV X27Pro
+	14、VIV X30
+	15、VIV X60
+	16、VIV X60T
+	17、VIV X80
+	18、VIV X80Pro
+	19、VIV iqoo 5Pro_5G版传奇版
+	20、VIV iqoo 5Pro_5G版赛道版
+	21、VIV iqoo 7
+	22、VIV iqoo 8
+	23、VIV iqoo 8Pro
+	24、VIV iqoo 9
+	25、VIV iqoo 9Pro
+	26、VIV iqoo Neo6
+	27、VIV iqoo Pro
+	28、VIV iqoo Pro_5G
+	修正售后机型错误：
+	1、HW Nova5Pro，网络错误
+	2、HW Nova6_5G，网络错误
+	3、VIV S7E_5G，网络错误
+	4、红MI K40，网络错误
+[2023-05-19    Ver2.0.230519]
+	新增4款机型点位图：
+	1、iPxdPro(9.7)_WIFI版版本2
+	2、OPP Realme Q
+	3、VIV Y97A
+	4、VIV iqoo Z1_5G
+	新增8款机型实物图：
+	1、HW Mate40Pro
+	2、HW MateXS
+	3、HW 畅享8
+	4、VIV X27Pro
+	5、VIV X30
+	6、黑S 3
+	7、黑S 3S
+	8、黑S 4S
+	新增24款机型故障标注图：
+	1、iPxd2021_WIFI
+	2、iPxd2019_4G
+	3、iPxd2018(9.7)_4G
+	4、iPxd2_new
+	5、iPxdAir_4G
+	6、iPxdAir3_4G
+	7、iPxdAir4_WIFI
+	8、iPxdPro(10.5)_4G
+	9、iPxdPro(9.7)_4G
+	10、iPxdPro3(11)_4G
+	11、iPxdPro3(11)_WIFI
+	12、iPxdmini2_4G
+	13、iPxdmini3_4G
+	14、iPxdmini4_4G
+	15、iPxdmini5_4G
+	16、VIV NexA
+	17、VIV X30Pro
+	18、VIV X9SPlus
+	19、VIV Y30
+	20、VIV Y5S
+	21、VIV Y73S
+	22、VIV Y7S
+	23、VIV Y83
+	24、VIV Y9S
+	修正售后机型错误：
+	1、iPxdmini5_4G，位号错误
+	2、HW Nova5Pro，网络错误
+[2023-05-12    Ver2.0.230512]
+	新增6款机型点位图：
+	1、iPxd2021_4G
+	2、iPxd2021Pro(11)_5G
+	3、iPxd2020Pro(12.9)_4G
+	4、OPP Realme X50_5G
+	5、VIV X23幻彩版
+	6、VIV iqoo Neo6
+	新增9款机型实物图：
+	1、荣YAO X40
+	2、VIV X60
+	3、VIV X9SPlus
+	4、VIV Y30
+	5、VIV Y5S
+	6、VIV Y73S
+	7、VIV Y7S
+	8、VIV Y83
+	9、VIV Y9S
+	新增1款机型索引：
+	1、iPxd2020(10.2)_WIFI
+	新增45款机型故障标注图：
+	1、iPxdAir_WIFI
+	2、iPxdPro(10.5)_WIFI
+	3、iPxdPro(9.7)_WIFI
+	4、iPxdPro2(12.9)_WIFI
+	5、荣YAO 20青春
+	6、荣YAO 30S
+	7、荣YAO 30_5G
+	8、荣YAO 50
+	9、荣YAO 50Pro
+	10、荣YAO Play3
+	11、荣YAO Play4T
+	12、荣YAO Play6T
+	13、荣YAO V40
+	14、荣YAO V40轻奢版
+	15、荣YAO X10Max
+	16、荣YAO X20SE
+	17、荣YAO X40
+	18、荣YAO 畅玩40Plus
+	19、VIV NexS
+	20、VIV Nex双面屏版
+	21、VIV S1
+	22、VIV S12Pro
+	23、VIV S15
+	24、VIV S15Pro
+	25、VIV S1Pro
+	26、VIV S5
+	27、VIV S6
+	28、VIV S7
+	29、VIV S7高通版
+	30、VIV X20Plus
+	31、VIV X21
+	32、VIV X21S
+	33、VIV X21iA
+	34、VIV X23
+	35、VIV X27
+	36、VIV X9
+	37、VIV X9S
+	38、VIV Y10 T1
+	39、VIV Y93
+	40、VIV Y93S
+	41、VIV Y97
+	42、VIV iqoo
+	43、VIV iqoo Neo3
+	44、VIV iqoo Neo5SE
+	45、VIV iqoo Neo855
+	修正售后机型错误：
+	1、iphxne13Pro，网络错误
+	2、iphxne8_高通，网络错误
+	3、iphxne8_Intel，网络错误
+	4、HW P30Pro，网络错误
+	5、OPP R17，网络错误
+	6、VIV iqoo 7，一脚错误
+[2023-05-05    Ver2.0.230505]
+	新增5款机型点位图：
+	1、荣YAO 80Pro
+	2、荣YAO Play4T
+	3、荣YAO Play6T
+	4、荣YAO X40
+	5、荣YAO 畅玩40Plus
+	新增9款机型实物图：
+	1、荣YAO Play3
+	2、荣YAO V30_5G版
+	3、VIV S7高通
+	4、VIV X21
+	5、VIV X21iA
+	6、VIV X27
+	7、VIV X9
+	8、VIV X9S
+	9、VIV Y10 T1
+	修正售后机型错误：
+	1、iphxne12Mini，网络错误
+	2、HW Nova6_5G，网络错误
+	3、荣YAO V30_5G版，网络错误
+[2023-04-27    Ver2.0.230427]
+	新增13款机型实物图：
+	1、荣YAO V30Pro
+	2、荣YAO V40
+	3、荣YAO V40轻奢版
+	4、荣YAO X20SE
+	5、VIV S1
+	6、VIV S5
+	7、VIV S6
+	8、VIV S7
+	9、VIV X20Plus
+	10、VIV X21S
+	11、VIV X23
+	12、VIV Y93S
+	13、VIV Y97
+	新增1款机型索引：
+	1、荣YAO Magic2
+[2023-04-21    Ver2.0.230421]
+	新增4款机型点位图：
+	1、iPxd2022_5G
+	2、VIV S12Pro
+	3、VIV S15
+	4、VIV iqoo Neo5SE
+	新增1款机型中文原理图：
+	1、iphxneXR
+	新增16款机型实物图：
+	1、荣YAO 20青春
+	2、荣YAO 30_5G
+	3、荣YAO 30S
+	4、荣YAO 50
+	5、荣YAO 50Pro
+	6、荣YAO Play4T
+	7、荣YAO Play6T
+	8、荣YAO X40GT
+	9、荣YAO 畅玩40Plus
+	10、VIV Nex3
+	11、VIV NexS
+	12、VIV Nex双面屏
+	13、VIV S1Pro
+	14、VIV Y93
+	15、VIV iqoo
+	16、VIV iqoo Neo855
+	新增21款机型故障标注图：
+	1、iPxd2020(10.2)_WIFI
+	2、iPxd2019_WIFI
+	3、iPxd2017_WIFI
+	4、iPxdmini5_WIFI
+	5、iPxdmini4_WIFI
+	6、iPxdmini2_WIFI
+	7、iPxdmini_WIFI
+	8、iPxdAir3_WIFI
+	9、iPxdAir2_WIFI
+	10、HW Nova3E
+	11、HW 畅享10Plus
+	12、HW 畅享20SE
+	13、荣YAO 10
+	14、荣YAO 20Pro
+	15、荣YAO 20S
+	16、荣YAO X10
+	17、OPP Realme Gt Neo
+	18、OPP Realme Gt 大师探索
+	19、VIV iqoo Z1X_5G
+	20、VIV iqoo Z1_5G
+	21、VIV iqoo Z5
+	修正售后机型错误：
+	1、iphxne6Plus，网络错误
+	2、HW Mate30Pro_5G，网络错误
+	3、HW Nova8Pro，网络错误
+	4、红MI K40S，网络错误
+	5、一加 8Pro，网络错误
+[2023-04-14    Ver2.0.230414]
+	新增1款机型点位图：
+	1、HW MateXS
+	新增1款机型原理图：
+	1、红MI Note11_5G
+	新增9款机型实物图：
+	1、HW Nova3E
+	2、HW Nova6_4G
+	3、HW 畅享10Plus
+	4、HW 畅享20SE
+	5、荣YAO 10
+	6、荣YAO 20Pro
+	7、荣YAO 20S
+	8、荣YAO X10
+	9、VIV iqoo Neo3
+	新增28款机型故障标注图：
+	1、HW 畅享10
+	2、HW 畅享10E
+	3、HW 畅享10S
+	4、HW 畅享20
+	5、HW 畅享50
+	6、HW 畅享8E
+	7、HW 畅享8Plus
+	8、HW 畅享9E
+	9、HW 畅享9P
+	10、HW 畅享9S
+	11、HW 麦芒7
+	12、荣YAO 20i版本2
+	13、荣YAO 9X
+	14、荣YAO Magic2
+	15、OPP K9X
+	16、OPP R11 Plus
+	17、OPP R11 Plusk
+	18、OPP R11T
+	19、OPP Realme Gt Neo3
+	20、OPP Realme V23
+	21、OPP Realme X50_5G
+	22、OPP Realme X70Pro至尊
+	23、OPP Realme3
+	24、VIV iqoo Neo845
+	25、VIV iqoo Neo855竞速
+	26、VIV iqoo U1
+	27、VIV iqoo U5
+	28、红MI Note11TPro
+	修正售后机型错误：
+	1、iphxne13Pro Max，一脚错误
+	2、OPP R9SPlus，一脚错误
+[2023-04-07    Ver2.0.230407]
+	新增5款机型点位图：
+	1、HW Nova10
+	2、荣YAO 畅玩30
+	3、OPP A91
+	4、OPP Realme V23
+	5、VIV iqoo 9Pro
+	新增13款机型实物图：
+	1、HW 畅享10
+	2、HW 畅享10E
+	3、HW 畅享10S
+	4、HW 畅享20
+	5、HW 畅享8E
+	6、HW 畅享8Plus
+	7、HW 畅享9E
+	8、HW 畅享9P
+	9、HW 畅享9S
+	10、HW 麦芒7
+	11、荣YAO 20i版本2
+	12、荣YAO 9X
+	13、荣YAO Magic2
+	新增21款机型故障标注图：
+	1、HW Mate20Pro
+	2、HW Mate20X_4G
+	3、HW Mate30_4G
+	4、HW NZONES7Pro
+	5、HW Nova10
+	6、HW Nova10Pro
+	7、HW Nova5i
+	8、HW Nova6SE
+	9、HW Nova7
+	10、HW Nova7Pro
+	11、HW Nova8
+	12、HW Nova8Pro
+	13、HW Nova9Z
+	14、HW P30
+	15、HW 畅享9
+	16、荣YAO 畅玩20
+	17、OPP A11S
+	18、OPP A36
+	19、OPP A37
+	20、OPP A53
+	21、黑S 5Pro
+	修正售后机型错误：
+	1、iphxne13Pro Max，网络错误
+	2、iphxneXR，标号错误
+	3、iphxne8Plus_高通，网络错误
+	4、iPxdPro(9.7)_WIFI，网络错误
+	5、HW Mate20，网络错误
+	6、HW Mate30_5G，一脚错误
+	7、HW Mate40Pro，网络错误
+	8、HW 畅享20SE，网络错误
+	9、HW 畅享9，网络错误
+	10、HW 麦芒9，一脚错误
+	11、OPP K3，网络错误
+	12、OPP R17Pro，一脚错误
+	13、红MI 9A，网络错误
+	14、红MI Note9_5G，网络错误
+[2023-03-30    Ver2.0.230330]
+	新增7款机型点位图：
+	1、HW Nova9SE
+	2、荣YAO Play4Pro
+	3、荣YAO Play5T
+	4、OPP K10
+	5、OPP Realme Gt Neo3
+	6、OPP Realme Gt2
+	7、红MI Note11_5G
+	新增1款机型原理图：
+	1、荣YAO Play4Pro
+	新增11款机型实物图：
+	1、HW Nova5i
+	2、HW Nova6SE
+	3、HW Nova6_5G
+	4、HW Nova7Pro
+	5、HW Nova8
+	6、HW Nova8Pro
+	7、HW P30
+	8、HW P40
+	9、HW P40Pro
+	10、HW 畅享9
+	11、荣YAO 畅玩20
+	新增1款机型索引：
+	1、MZ Pro7Plus
+	修正售后机型错误：
+	1、HW Nova5iPro，网络错误
+[2023-03-25    Ver2.0.230325]
+	新增7款机型点位图：
+	1、HW Nova10Pro
+	2、HW 畅享50
+	3、HW 畅享50Pro
+	4、HW 麦芒10SE
+	5、荣YAO X30
+	6、OPP A97
+	7、VIV X80
+	新增17款机型实物图：
+	1、iPxd2022_5G
+	2、iPxd2021Pro(11)_5G
+	3、iPxd2021Pro(12.9)_5G
+	4、iPxd2020Pro(11)_4G
+	5、iPxd2020Pro(12.9)_4G
+	6、iPxdAir5_5G
+	7、HW Mate20X_4G
+	8、HW Mate20X_5G
+	9、HW Mate30Pro_4G
+	10、HW Mate30Pro_5G
+	11、HW Mate30_4G
+	12、HW MateRS
+	13、HW MateX
+	14、HW Nova10
+	15、HW Nova7
+	16、荣YAO 80Pro
+	17、荣YAO Play4Pro
+	新增1款机型索引：
+	1、MZ Mx4Pro
+	新增28款机型故障标注图：
+	1、HW Mate10Pro
+	2、HW Nova4E
+	3、HW Nova5Pro
+	4、HW Nova5Z
+	5、HW Nova5iPro
+	6、HW Nova8SE
+	7、HW Nova9Pro
+	8、HW Nova9SE
+	9、HW P50
+	10、HW P50E
+	11、HW 畅享20Plus
+	12、HW 畅享20Pro
+	13、HW 畅享50Pro
+	14、HW 畅享Max
+	15、HW 麦芒10SE
+	16、HW 麦芒11
+	17、荣YAO 60SE
+	18、荣YAO 70
+	19、荣YAO Play4
+	20、荣YAO Play5
+	21、荣YAO Play5T
+	22、荣YAO V20
+	23、荣YAO X40i
+	24、荣YAO 畅玩30
+	25、荣YAO 畅玩30Plus
+	26、VIV S7T
+	27、红MI Note11_4G
+	28、红MI Note11_5G
+	修正售后机型错误：
+	1、iphxne13Pro Max，网络错误
+	2、HW P20，网络错误
+	3、HW P40Pro，原理图位号错误
+	4、OPP R15X(2BD193-0)，网络错误
+	5、VIV S10，网络错误
+[2023-03-16    Ver2.0.230316]
+	新增8款机型点位图：
+	1、HW Mate50
+	2、HW P50E
+	3、HW P50Pro高通版
+	4、HW 麦芒11
+	5、荣YAO X40i
+	6、OPP Realme V20
+	7、小MI Mix4
+	8、红MI K50电竞版
+	新增2款机型原理图：
+	1、红MI K50电竞版
+	2、小MI Mix4
+	新增3款机型中文原理图：
+	1、iphxneXS Max
+	2、iphxneXS
+	3、小MI Mix4
+	新增12款机型实物图：
+	1、iPxd2021_4G版
+	2、HW Mate10Pro
+	3、HW Mate20Pro
+	4、HW Nova10Pro
+	5、HW Nova9
+	6、HW 畅享50
+	7、荣YAO 60SE
+	8、荣YAO 70
+	9、荣YAO Play5T
+	10、荣YAO X40i
+	11、小MI 12
+	12、小MI 12X
+	新增3款机型位置图：
+	1、红MI 10Pro
+	2、红MI 12C
+	3、红MI A1+
+	新增54款机型故障标注图：
+	1、OPP A72
+	2、OPP A73
+	3、OPP A7N
+	4、OPP A83
+	5、OPP Realme Gt Neo2T
+	6、OPP Realme Gt2
+	7、OPP Realme Q2Pro
+	8、OPP Realme Q2_5G版
+	9、OPP Realme Q2i
+	10、OPP Realme Q3Pro狂欢版
+	11、OPP Realme Q3S
+	12、OPP Realme Q3T
+	13、OPP Realme Q3i
+	14、OPP Realme V11
+	15、OPP Realme V13
+	16、OPP Realme V15
+	17、OPP Realme V20
+	18、OPP Realme V25
+	19、OPP Realme V3
+	20、OPP Realme V5
+	21、OPP Realme X
+	22、OPP Realme X2
+	23、OPP Realme X2Pro
+	24、OPP Realme X50M
+	25、OPP Realme X7
+	26、OPP Realme X青春版
+	27、OPP Reno5K_5G版
+	28、OPP Reno8Pro
+	29、OPP Reno8Pro+
+	30、OPP Reno8_5G版
+	31、VIV S7E_5G版
+	32、VIV S7E活力版
+	33、VIV T1X
+	34、VIV U1
+	35、VIV U3
+	36、VIV U3X
+	37、VIV X21A
+	38、VIV X21UD屏幕指纹版
+	39、VIV X21i
+	40、VIV X23幻彩版
+	41、VIV X7
+	42、VIV X9i
+	43、VIV Y3
+	44、VIV Y32
+	45、VIV Y3S
+	46、VIV Y79A
+	47、VIV Y85A
+	48、VIV Y97A
+	49、VIV Z1i
+	50、VIV Z1青春版
+	51、VIV Z3
+	52、VIV Z3i
+	53、VIV Z5i
+	54、VIV iqoo Neo5活力版
+	修正售后机型错误：
+	1、iphxne12Pro，网络错误
+	2、iphxne11Pro，网络错误
+	3、OPP FindX(2CC008-1)，一脚错误
+	4、小MI 10青春，网络错误
+[2023-03-02    Ver2.0.230302]
+	新增6款机型点位图：
+	1、荣YAO 60SE
+	2、OPP Realme3
+	3、OPP Reno8Pro
+	4、小MI Mix Fold
+	5、红MI K50Pro
+	6、红MI Note11_4G版
+	新增3款机型原理图：
+	1、OPP Realme3
+	2、小MI Mix Fold
+	3、红MI K50Pro
+	新增6款机型实物图：
+	1、HW Mate40 RS保时捷
+	2、HW Mate50Pro
+	3、HW Nova9SE
+	4、红MI Note11_4G版
+	5、红MI Note11_5G版
+	6、黑S 5Pro
+	修正售后机型错误：
+	1、iphxneXS，网络错误
+	2、小MI 8后指纹版，网络错误
+[2023-02-24    Ver2.0.230224]
+	新增8款机型点位图：
+	1、HW Mate40 RS保时捷
+	2、HW Nova9Z
+	3、荣YAO 60Pro
+	4、荣YAO 70
+	5、OPP Reno8Pro+
+	6、小MI 12
+	7、小MI 12X
+	8、黑S 5Pro
+	新增3款机型原理图：
+	1、小MI 12
+	2、小MI 12X
+	3、黑S 5Pro
+	新增9款机型实物图：
+	1、HW Mate50
+	2、HW P50E
+	3、HW P50Pro高通版
+	4、HW P50Pro麒麟版
+	5、HW 畅享50Pro
+	6、HW 麦芒11
+	7、荣YAO 畅玩30
+	8、小MI Mix Fold
+	9、小MI Mix4
+	新增4款机型故障标注图：
+	1、OPP K10
+	2、OPP K9S_5G版
+	3、OPP Realme Q
+	4、OPP Reno5
+	修正售后机型错误：
+	1、iphxne11Pro Max，网络错误
+	2、iphxne11Pro，网络错误
+	3、iPxdmini4_4G版，一脚错误
+	4、iPxdmini4_WIFI版，一脚错误
+	5、HW Mate30Pro_5G版，位号错误
+[2023-02-16    Ver2.0.230216]
+	新增3款机型点位图：
+	1、HW Mate50Pro
+	2、HW P50Pro麒麟版
+	3、VIV X21i
+	新增1款机型实物图：
+	1、HW 麦芒10SE
+	新增8款机型位置图：
+	1、infini X506S版本1
+	2、infini X506S版本2
+	3、HW MatePad C3
+	4、HW MatePad C3Lite
+	5、HW MatePad SE青春
+	6、HW MatePad T8
+	7、HW MatePad(10.4)
+	8、HW 平板M6
+	新增7款机型故障标注图：
+	1、OPP A56
+	2、OPP A7
+	3、OPP A79
+	4、OPP A97
+	5、OPP A9X
+	6、OPP K9
+	7、VIV iqoo Neo5
+	修正售后机型错误：
+	1、iphxne14Plus，网络错误
+	2、HW Mate40Pro，一脚错误
+[2023-02-11    Ver2.0.230211]
+	新增4款机型点位图：
+	1、HW MateX2
+	2、OPP K9
+	3、红MI K40S
+	4、红MI K50
+	新增3款机型原理图：
+	1、红MI K40S
+	2、红MI K50
+	3、红MI Note11TPro
+	新增4款机型实物图：
+	1、HW Mate30_5G版
+	2、OPP Realme Q3T
+	3、红MI K50电竞版
+	4、VIV iqoo Neo6
+	新增3款机型故障标注图：
+	1、VIV Y91
+	2、VIV Y93A
+	3、VIV iqoo Z3
+	新增148款机型位置图：
+	1、infini A11
+	2、infini A12
+	3、infini A14
+	4、infini A15
+	5、infini A16
+	6、infini A16Plus
+	7、infini A20
+	8、infini A21
+	9、infini A22
+	10、infini A22Pro
+	11、infini A23
+	12、infini A31
+	13、infini A32F
+	14、infini A40
+	15、infini A41
+	16、infini A41Plus
+	17、infini A42
+	18、infini A42Plus
+	19、infini A43
+	20、infini A44版本1
+	21、infini A44版本2
+	22、infini A45
+	23、infini A51
+	24、infini A52
+	25、infini A62
+	26、infini CE7
+	27、infini H538
+	28、infini HotS3Lite
+	29、infini HotS3X
+	30、infini Hot1
+	31、infini Hot2
+	32、infini Hot5
+	33、infini Hot6
+	34、infini it1352
+	35、infini it1353
+	36、infini it1353P
+	37、infini it1400
+	38、infini it1401
+	39、infini it1402
+	40、infini it1508版本1
+	41、infini it1508版本2
+	42、infini it6330
+	43、infini itelW6004
+	44、infini itelW6004P
+	45、infini KE6J
+	46、infini Note4
+	47、infini Note4Plus
+	48、infini Note4S
+	49、infini P5
+	50、infini P12
+	51、infini P13
+	52、infini P32
+	53、infini P51
+	54、infini PA03
+	55、infini S12
+	56、infini S20
+	57、infini S31
+	58、infini S32
+	59、infini S33
+	60、infini W5001P
+	61、infini W6502
+	62、infini X451版本1
+	63、infini X451版本2
+	64、infini X454
+	65、infini X455
+	66、infini X501
+	67、infini X502
+	68、infini X503
+	69、infini X505
+	70、infini X506
+	71、infini X507
+	72、infini X509版本1
+	73、infini X509版本2
+	74、infini X510版本1
+	75、infini X510版本2
+	76、infini X511
+	77、infini X521版本1
+	78、infini X521版本2
+	79、infini X522
+	80、infini X550
+	81、infini X551
+	82、infini X552
+	83、infini X553
+	84、infini X554
+	85、infini X555
+	86、infini X556版本1
+	87、infini X556版本2
+	88、infini X557
+	89、infini X559
+	90、infini X571
+	91、infini X572
+	92、infini X573
+	93、infini X600
+	94、infini X601版本1
+	95、infini X601版本2
+	96、infini X602
+	97、infini X604
+	98、infini X605
+	99、infini X606
+	100、infini X608
+	101、infini X609
+	102、infini X610
+	103、infini X612
+	104、infini X622
+	105、infini X623
+	106、infini X624
+	107、infini X625B
+	108、infini X625C
+	109、infini X626
+	110、infini X627
+	111、infini X650
+	112、infini X650B
+	113、infini X650C
+	114、infini X650D
+	115、infini X652
+	116、infini X652A
+	117、infini X652B
+	118、infini X652C
+	119、infini X653
+	120、infini X653C
+	121、infini X655F
+	122、infini X656
+	123、infini X657
+	124、infini X657B
+	125、infini X657C
+	126、infini X658版本1
+	127、infini X658版本2
+	128、infini X659
+	129、infini X660C
+	130、infini X680F
+	131、infini X682C
+	132、infini X683
+	133、infini X683B
+	134、infini X687
+	135、infini X687B
+	136、infini X689
+	137、infini X690
+	138、infini X690B
+	139、infini X692
+	140、infini X960B
+	141、infini X960C
+	142、infini X5010版本1
+	143、infini X5010版本2
+	144、infini X5511
+	145、infini X5514
+	146、infini X5515
+	147、infini X5516
+	148、infini X5516B
+	修正售后机型错误：
+	1、iphxne14Pro Max，一脚错误
+	2、iphxne14Pro，一脚错误
+	3、iphxne11，网络错误
+[2023-02-02    Ver2.0.230202]
+	新增5款机型点位图：
+	1、HW Nova9
+	2、HW P50Pocket
+	3、荣YAO Magic4
+	4、OPP Realme Q2i
+	5、红MI Note11TPro
+	新增4款机型实物图：
+	1、OPP Reno8Pro
+	2、OPP Reno8Pro+
+	3、VIV T1X
+	4、红MI K40S
+	修正售后机型错误：
+	1、iphxne13，一脚错误
+	2、iphxneXR，网络错误
+[2023-01-13    Ver2.0.230113]
+	新增1款机型点位图：
+	1、HW Mate40E_4G
+	新增12款机型实物图：
+	1、HW MateX2
+	2、HW P50Pocket
+	3、OPP A97
+	4、OPP FindN
+	5、OPP Realme Gt Neo3
+	6、OPP Realme Gt2Pro
+	7、OPP Realme V20
+	8、VIV X Fold
+	9、VIV X Note
+	10、VIV X80
+	11、VIV X80Pro
+	12、红MI Note11TPro
+	新增2款机型位置图：
+	1、HW Mate10 RS保时捷
+	2、HW Mate20 RS保时捷
+	修正售后机型错误：
+	1、HW Mate30_5G版，一脚错误
+	修正以下机型错误：
+	1、HW Nova6SE
+	2、HW Nova7
+	3、HW P30
+	4、HW 畅享9
+	5、荣YAO 8X
+	6、荣YAO 9青春
+	7、荣YAO Play
+	8、OPP Reno5Pro+_5G版
+	9、VIV Y9S
+[2023-01-06    Ver2.0.230106]
+	新增4款机型点位图：
+	1、HW 畅享Max
+	2、荣YAO 30Pro
+	3、荣YAO X10Max
+	4、荣YAO 畅玩30Plus
+	新增1款机型原理图：
+	1、荣YAO 30Pro
+	新增2款机型实物图：
+	1、HW Nova8SE
+	2、荣YAO V20
+	新增6款机型位置图：
+	1、小MI Poco M3
+	2、小MI Poco X3
+	3、小MI Poco X3 2021
+	4、红MI 10A
+	5、红MI Note10S
+	6、红MI Note11S
+	修正售后机型错误：
+	1、iPxdAir4_WIFI版，一脚错误
+	修正以下机型错误：
+	1、HW P10Plus
+	2、HW P20
+	3、荣YAO 20S
+	4、荣YAO 50SE
+	5、荣YAO 8X Max
+	6、荣YAO X20
+	7、OPP A11
+	8、OPP A9
+	9、OPP A95
+	10、OPP Reno7SE
+	11、VIV NexS
+	12、小MI 8探索
+	13、红MI Note11Pro+
+[2022-12-29    Ver2.0.221229]
+	新增7款机型点位图：
+	1、HW Mate30EPro
+	2、HW NZONES7Pro
+	3、荣YAO Magic3
+	4、OPP Realme V3
+	5、OPP Realme X50Pro_5G版
+	6、黑S 4S
+	7、黑S 4SPro
+	新增2款机型实物图：
+	1、红MI K50
+	2、红MI K50Pro
+	新增1款机型位置图：
+	1、黑S 5Pro
+	新增1款机型故障标注图：
+	1、OPP R9TM
+	修正售后机型错误：
+	1、iphxne12，网络错误
+	2、HW Mate30_4G版，一脚错误
+	修正以下机型错误：
+	1、iPxd2018(9.7)_4G版
+	2、iPxdPro3(11)_4G版
+	3、iPxdPro3(11)_WIFI版
+	4、VIV Y93
+[2022-12-23    Ver2.0.221223]
+	新增2款机型点位图：
+	1、VIV NexA
+	2、VIV Z3
+	新增1款机型位置图：
+	1、小MI 12SUltra
+	新增35款机型故障标注图：
+	1、iPxd2018_WIFI版
+	2、iPxd4
+	3、iPxd3
+	4、iPxd2
+	5、HW Mate10
+	6、HW Mate20
+	7、HW Mate40_5G版
+	8、HW Nova3
+	9、荣YAO 50SE
+	10、荣YAO 60
+	11、荣YAO 60Pro
+	12、荣YAO Magic3
+	13、荣YAO Magic3至臻版
+	14、荣YAO X20
+	15、荣YAO X30
+	16、荣YAO X30i
+	17、OPP A11
+	18、OPP A11X
+	19、OPP A3
+	20、OPP A52
+	21、OPP A55
+	22、OPP A59M
+	23、OPP A59S
+	24、OPP A7X
+	25、OPP A8
+	26、OPP A9
+	27、OPP A91
+	28、OPP A92S
+	29、OPP K7
+	30、OPP K7X
+	31、OPP K9Pro_5G版
+	32、OPP R11S
+	33、OPP R11S Plus
+	34、OPP Reno6
+	35、VIV iqoo U5X
+	修正售后机型错误：
+	1、HW Mate40Pro，一脚错误
+	修正以下机型错误：
+	1、HW Mate30Pro_4G版
+	2、HW Mate30Pro_5G版
+	3、HW Nova5i
+	4、HW Nova9Pro
+	5、HW 畅享20SE
+	6、荣YAO 30青春
+	7、VIV Nex3
+	8、VIV X70
+[2022-12-16    Ver2.0.221216]
+	新增5款机型点位图：
+	1、荣YAO 60
+	2、VIV S7T
+	3、VIV X70Pro+
+	4、VIV Y91
+	5、VIV Z3i
+	新增9款机型实物图：
+	1、HW Mate40E_4G
+	2、HW NZONES7Pro
+	3、HW Nova9Z
+	4、HW P50
+	5、HW 畅享Max
+	6、荣YAO 30Pro
+	7、荣YAO Magic4
+	8、荣YAO X10Max
+	9、荣YAO 畅玩30Plus
+	新增8款机型位置图：
+	1、小MI 12S
+	2、小MI 12SPro
+	3、红MI K40S
+	4、红MI K50
+	5、红MI K50Pro
+	6、红MI K50电竞版
+	7、红MI Note11SE
+	8、红MI Note11TPro
+	修正售后机型错误：
+	1、HW Nova8Pro，网络错误
+	修正以下机型错误：
+	1、iphxneSE(2020)
+	2、iPxdmini4_4G版
+	3、iPxdmini4_WIFI版
+	4、iPxdAir2_4G版
+	5、iPxdAir2_WIFI版
+	6、HW Nova2S
+	7、HW Nova6_4G版
+	8、HW P40Pro+
+	9、HW P9
+	10、HW 畅享9S
+	11、HW 麦芒8
+	12、荣YAO 9XPro
+	13、荣YAO V30
+	14、荣YAO 畅玩7
+	15、OPP Realme Gt Neo2
+	16、OPP Realme Q3Pro
+	17、VIV X50Pro
+	18、VIV X60
+	19、VIV Y10 T1版
+	20、VIV Y55S
+	21、VIV iqoo Z3
+	22、小MI 8SE
+	23、小MI 9SE
+	24、小MI CC9
+	25、红MI Note10
+	26、红MI Note7Pro
+	27、红MI Note8Pro
+	28、SX A50 A505F
+	29、SX A7 A730F
+	30、SX Note4 N910C
+	31、SX W2016
+[2022-12-08    Ver2.0.221208]
+	新增3款机型点位图：
+	1、VIV S15Pro
+	2、VIV iqoo Neo6SE
+	3、VIV iqoo Z1X_5G版
+	完善4款机型实物图：
+	1、iphxne14Pro Max
+	2、iphxne14Pro
+	3、iphxne14Plus
+	4、iphxne14
+	修正售后机型错误：
+	1、红MI K30_5G版，网络错误
+	修正以下机型错误：
+	1、iphxne14Plus
+	2、iphxne14
+	3、iPxd2021_WIFI版
+	4、iPxd2019_WIFI版
+	5、iPxdPro(10.5)_WIFI版
+	6、iPxdmini5_4G版
+	7、iPxdmini5_WIFI版
+	8、iPxdAir3_WIFI版
+	9、iPxdAir_WIFI版
+	10、HW Nova8Pro
+	11、HW Nova8SE
+	12、HW 畅享10S
+	13、HW 畅享9P
+	14、荣YAO 20
+	15、荣YAO 20Pro
+	16、荣YAO 20i版本1
+	17、荣YAO X20SE
+	18、VIV T1
+	19、VIV X60曲屏版
+	20、VIV Y53S T1版
+	21、小MI 10Pro
+	22、小MI 10S
+	23、小MI 11
+	24、小MI 8青春
+	25、小MI 9
+	26、小MI 9Pro
+	27、小MI PcohponeF1
+	28、小MI Play
+	29、红MI K30_4G版
+	30、红MI K30_5G版
+	31、红MI Note11Pro
+	32、黑S 4
+	33、SX A60 A6060
+	34、SX F9000折叠
+	35、SX Note20 N981U
+	36、SX S20+ G986U
+	37、SX S21 G996U
+[2022-12-02    Ver2.0.221202]
+	新增13款机型点位图：
+	1、OPP A11S
+	2、OPP A53
+	3、OPP A55
+	4、OPP A72
+	5、OPP A7X
+	6、OPP FindX2
+	7、OPP FindX3Pro
+	8、OPP Reno5Pro+_5G版
+	9、OPP Reno8_5G版
+	10、VIV Y32
+	11、VIV iqoo 5
+	12、VIV iqoo 9
+	13、VIV iqoo Pro_5G版
+	修正售后机型错误：
+	1、iphxne13，基带电源错误
+	2、iPxd2017_WIFI版，硬盘错误
+	3、iPxdAir_WIFI版，网络错误
+	修正以下机型错误：
+	1、iphxne11Pro Max
+	2、iphxne11Pro
+	3、iPxdPro2(12.9)_WIFI版
+	4、iPxdPro(12.9)_4G版
+	5、iPxdPro(9.7)_4G版
+	6、iPxdmini6_4G版
+	7、iPxdmini4_WIFI版
+	8、iPxdAir4_WIFI版
+	9、HW Mate30Pro_5G版
+	10、HW Mate30_4G版
+	11、HW MateRS
+	12、HW Nova7Pro
+	13、HW P30Pro
+	14、HW P40Pro
+	15、HW 畅享10
+	16、HW 畅享10Plus
+	17、HW 畅享20SE
+	18、荣YAO 30_5G版
+	19、荣YAO V20
+	20、荣YAO V30Pro
+	21、荣YAO 畅玩20
+	22、小MI 11Pro
+	23、小MI CC9Pro
+	24、小MI Note3
+	25、红MI K30S
+	26、红MI K30至尊
+	27、红MI Note9Pro
+	28、红MI Note9_5G版
+	29、黑S 3
+	30、黑S 3S
+[2022-11-26    Ver2.0.221126]
+	新增106款机型位置图：
+	1、GIONE F100
+	2、GIONE F100S
+	3、GIONE F100SD
+	4、GIONE F103
+	5、GIONE F103B
+	6、GIONE F103S
+	7、GIONE F105
+	8、GIONE F106
+	9、GIONE F106L
+	10、GIONE F109
+	11、GIONE F301
+	12、GIONE F303
+	13、GIONE F306
+	14、GIONE F5
+	15、GIONE Gn100
+	16、GIONE Gn100T
+	17、GIONE Gn105
+	18、GIONE Gn106
+	19、GIONE Gn107
+	20、GIONE Gn108
+	21、GIONE Gn125
+	22、GIONE Gn128
+	23、GIONE Gn135
+	24、GIONE Gn136
+	25、GIONE Gn136T
+	26、GIONE Gn137
+	27、GIONE Gn138
+	28、GIONE Gn139
+	29、GIONE Gn150
+	30、GIONE Gn151
+	31、GIONE Gn152
+	32、GIONE Gn160
+	33、GIONE Gn160T
+	34、GIONE Gn168T
+	35、GIONE Gn170
+	36、GIONE Gn180
+	37、GIONE Gn181
+	38、GIONE Gn200
+	39、GIONE Gn205
+	40、GIONE Gn205H
+	41、GIONE Gn206
+	42、GIONE Gn210
+	43、GIONE Gn305
+	44、GIONE Gn308
+	45、GIONE Gn320
+	46、GIONE Gn330
+	47、GIONE Gn350B
+	48、GIONE Gn360
+	49、GIONE Gn380
+	50、GIONE Gn518
+	51、GIONE Gn538B
+	52、GIONE Gn700W
+	53、GIONE Gn705T
+	54、GIONE Gn705W
+	55、GIONE Gn706L
+	56、GIONE Gn708T
+	57、GIONE Gn708W
+	58、GIONE Gn709L
+	59、GIONE Gn715
+	60、GIONE Gn728
+	61、GIONE Gn777
+	62、GIONE Gn777E
+	63、GIONE Gn787
+	64、GIONE Gn800
+	65、GIONE Gn810
+	66、GIONE Gn818T
+	67、GIONE Gn858
+	68、GIONE Gn868
+	69、GIONE Gn868H
+	70、GIONE M2017
+	71、GIONE M3
+	72、GIONE M3S
+	73、GIONE M5
+	74、GIONE M5Plus
+	75、GIONE M5畅享版
+	76、GIONE M6
+	77、GIONE M6Plus
+	78、GIONE M6S
+	79、GIONE M6SPlus
+	80、GIONE M7
+	81、GIONE M7Plus
+	82、GIONE S10
+	83、GIONE S10B
+	84、GIONE S10C
+	85、GIONE S10L
+	86、GIONE S11
+	87、GIONE S11L
+	88、GIONE S11S
+	89、GIONE S11SL
+	90、GIONE S11芳华版
+	91、GIONE S5
+	92、GIONE S5.1
+	93、GIONE S5.1Pro
+	94、GIONE S5.5
+	95、GIONE S5.5L
+	96、GIONE S6
+	97、GIONE S6Pro
+	98、GIONE S7
+	99、GIONE S8
+	100、GIONE S9
+	101、GIONE 大金刚
+	102、GIONE 大金刚2
+	103、GIONE 金刚
+	104、GIONE 金刚2
+	105、GIONE 金刚3
+	106、GIONE 金刚3L
+	新增26款机型实物图：
+	1、OPP K9
+	2、OPP K9X
+	3、OPP R11 Plus
+	4、OPP R11 Plusk
+	5、OPP R11S
+	6、OPP R11S Plus
+	7、OPP R9TM
+	8、OPP Realme Gt Neo
+	9、OPP Realme Q
+	10、OPP Realme Q2i
+	11、OPP Realme Q3S
+	12、OPP Realme V25
+	13、OPP Realme V5
+	14、OPP Realme X50_5G版
+	15、OPP Realme X7
+	16、OPP Realme X70Pro至尊版
+	17、OPP Realme3
+	18、OPP Reno5K_5G版
+	19、OPP Reno6
+	20、VIV X21A
+	21、VIV X21UD屏幕指纹版
+	22、VIV X21i
+	23、VIV X23幻彩版
+	24、VIV X7
+	25、VIV X9i
+	26、VIV Z1i
+	修正售后机型错误：
+	1、iphxne11，网络错误
+	2、荣YAO 10，网络错误
+	修正以下机型错误：
+	1、iphxne13Pro Max
+	2、iphxne13Pro
+	3、iphxne13
+	4、iphxne13Mini
+	5、iphxneSE3
+	6、iPxdAir_WIFI版
+	7、HW Nova2Plus
+	8、HW P40Pro
+	9、HW 畅享10E
+	10、HW 畅享20
+	11、HW畅享8E
+	12、荣YAO 30S
+	13、荣YAO 50
+	14、荣YAO 50pro
+	15、荣YAO Play5
+	16、荣YAO V40轻奢版
+	17、荣YAO 畅玩8A
+	18、OPP Reno6Pro+
+	19、VIV iqoo 8Pro
+	20、小MI 10
+	21、小MI 10至尊
+	22、小MI 10青春
+	23、小MI 11青春
+	24、小MI 12Pro
+	25、小MI 5X
+	26、小MI CC9E
+	27、小MI Civi
+	28、红MI 10X_4G版
+	29、红MI 10X_5G版
+	30、红MI 9A
+	31、红MI K20Pro
+	32、红MI K30Pro_5G版
+	33、红MI K30_5G版
+	34、红MI K40
+	35、红MI K40游戏增强版
+	36、黑S 4pro
+[2022-11-18    Ver2.0.221118]
+	新增12款机型点位图：
+	1、iphxne14Pro Max
+	2、iphxne14Pro
+	3、iphxne14Plus
+	4、iphxne14
+	5、OPP A52
+	6、OPP A59S
+	7、OPP A9
+	8、OPP A92S
+	9、OPP K7X
+	10、OPP Realme V11
+	11、VIV X30Pro
+	12、VIV Y3S
+	更新2款机型中文原理图：
+	1、iphxne12Pro
+	2、iphxne12
+	新增22款机型实物图：
+	1、荣YAO Magic3
+	2、OPP Realme X50M
+	3、OPP Realme X50Pro_5G版
+	4、OPP Realme X50Pro玩家版
+	5、VIV S12Pro
+	6、VIV S15
+	7、VIV S7E活力版
+	8、VIV U1
+	9、VIV U3
+	10、VIV U3X
+	11、VIV X60T
+	12、VIV X70Pro+
+	13、VIV Y79A
+	14、VIV Y85A
+	15、VIV Y93A
+	16、VIV Y97A
+	17、VIV iqoo Neo5SE
+	18、VIV iqoo Neo845
+	19、VIV iqoo Neo855竞速版
+	20、VIV iqoo Pro_5G版
+	21、VIV iqoo U1
+	22、VIV iqoo U5
+	修正错误：
+	1、iphxne13Pro，网络错误
+	2、VIV iqoo Z3，网络错误
+	3、荣YAO 50，封装错误
+[2022-11-10    Ver2.0.221110]
+	新增4款机型点位图：
+	1、OPP A11
+	2、OPP A59M
+	3、OPP A9X
+	4、OPP Realme V15
+	新增20款机型实物图：
+	1、OPP A11S
+	2、OPP A11X
+	3、OPP A36
+	4、OPP A53
+	5、OPP A7N
+	6、OPP FindX2
+	7、OPP FindX3Pro
+	8、OPP FindX5
+	9、OPP FindX5Pro
+	10、VIV Y3
+	11、VIV Z1
+	12、VIV Z1青春版
+	13、VIV Z3
+	14、VIV Z3i
+	15、VIV Z5i
+	16、VIV iqoo 5
+	17、VIV iqoo 5Pro_5G版传奇版
+	18、VIV iqoo 5Pro_5G版赛道版
+	19、VIV iqoo 9
+	20、VIV iqoo 9Pro
+	修正错误：
+	1、iphxne13Pro Max，网络错误
+[2022-11-04    Ver2.0.221104]
+	新增1款机型位置图：
+	1、VIV X21 israel
+	新增4款机型故障标注图：
+	1、iphxne14Pro Max
+	2、iphxne14Pro
+	3、iphxne14Plus
+	4、iphxne14
+	新增13款机型点位图：
+	1、HW Nova9Pro
+	2、OPP A3
+	3、OPP A37
+	4、OPP A7
+	5、OPP A73
+	6、OPP A83
+	7、OPP Realme Gt Neo2T
+	8、OPP Realme Q2_5G版
+	9、OPP Realme V13
+	10、OPP Realme X
+	11、VIV S10E
+	12、VIV S10Pro
+	13、VIV Z5X
+	新增18款机型实物图：
+	1、iphxne14Pro
+	2、iphxne14Plus
+	3、iPxdPro3(11)_4G版
+	4、iPxdPro3(11)_WIFI版
+	5、iPxdAir_4G版
+	6、OPP A11
+	7、OPP A52
+	8、OPP A55
+	9、OPP A72
+	10、OPP A79
+	11、OPP A7X
+	12、OPP A9
+	13、OPP A91
+	14、OPP A9X
+	15、VIV S7T
+	16、VIV Y32
+	17、VIV Y3S
+	18、VIV Y91
+	修正错误：
+	1、iphxne13Pro，网络错误
+	2、HW Mate40Pro，网络错误
+[2022-10-27    Ver2.0.221027]
+	新增72款机型位置图：
+	1、OPP A1
+	2、OPP A1 Sling
+	3、OPP A1 Young
+	4、OPP A1尾插
+	5、OPP A1K
+	6、OPP A3 Young
+	7、OPP A33W
+	8、OPP A37S
+	9、OPP A37S尾插
+	10、OPP A5 india
+	11、OPP A5 Lite
+	12、OPP A5Plus
+	13、OPP A5S
+	14、OPP A59Y
+	15、OPP A7N
+	16、OPP A7V india
+	17、OPP A7X india
+	18、OPP A7Y
+	19、OPP A73S
+	20、OPP A9 Lite
+	21、OPP F1(2DA001)
+	22、OPP F1(2DA015)
+	23、OPP F1S(2DA057-SC)
+	24、OPP F1S(2DA065-2)
+	25、OPP F1S(2DA065-SB)
+	26、OPP F3
+	27、OPP F3Plus
+	28、OPP F5
+	29、OPP F5尾插
+	30、OPP F7
+	31、OPP F7 Lite
+	32、OPP F7 Youth
+	33、OPP F7 Youth尾插
+	34、OPP F9(2BD120)
+	35、OPP F9(2DB361)
+	36、OPP F9(2BD120)尾插
+	37、OPP F9S
+	38、OPP K1 Sling
+	39、OPP Mix
+	40、OPP Mix Pro
+	41、OPP Mix1 Dubai
+	42、OPP R15 Lite
+	43、OPP R15S
+	44、OPP R7 Lite
+	45、OPP R7F
+	46、OPP R7G
+	47、OPP Realme1
+	48、OPP Realme1S
+	49、OPP Realme2
+	50、OPP Realme3
+	51、OPP Realme4
+	52、OPP Realme C2
+	53、VIV X21N
+	54、VIV X21S Mayanmar
+	55、VIV Y3 Asia
+	56、VIV Y3 Spanish
+	57、VIV Y3S African
+	58、VIV Y69M
+	59、VIV Y69Pro
+	60、VIV Y69S
+	61、VIV Y7 Young
+	62、VIV Y7M
+	63、VIV Y7N
+	64、VIV Y71 Asia
+	65、VIV Y71S
+	66、VIV Y75N
+	67、VIV Y81 Arabian
+	68、VIV Y81 Vietnan
+	69、VIV Y91N
+	70、VIV Y91S
+	71、VIV Z3 Asia
+	72、VIV Z3N
+	新增23款机型点位图：
+	1、iphxne12Pro Max前置摄像头
+	2、iphxne12Pro Max后置摄像头
+	3、iphxne12Pro前置摄像头
+	4、iphxne12Pro后置摄像头
+	5、iphxne12Mini前置摄像头
+	6、iphxne12Mini后置摄像头
+	7、iphxne12前置摄像头
+	8、iphxne12后置摄像头
+	9、iphxneSE(2020)前置摄像头
+	10、iphxne11Pro Max后置摄像头
+	11、iphxne11Pro后置摄像头
+	12、iphxne11后置摄像头
+	13、iphxneXS Max后置摄像头
+	14、iphxneXS后置摄像头
+	15、iphxneX_高通后置摄像头
+	16、荣YAO Play5
+	17、OPP A8
+	18、OPP K7
+	19、OPP Realme Q2Pro
+	20、OPP Realme X2
+	21、VIV S7E_5G版
+	22、VIV Y50
+	23、VIV Y52S T1版
+	新增13款机型实物图：
+	1、iphxne14Pro Max
+	2、iphxne14
+	3、iPxd2020(10.2)_WIFI版
+	4、iPxd2017_WIFI版
+	5、OPP A3
+	6、OPP A37
+	7、OPP A59M
+	8、OPP A59S
+	9、OPP A7
+	10、OPP A73
+	11、OPP A8
+	12、OPP A83
+	13、OPP A92S
+	修正错误：
+	1、iPxd2017_WIFI版，一脚错误
+	2、红MI Note11Pro，网络错误
+[2022-10-21    Ver2.0.221021]
+	新增5款机型点位图：
+	1、OPP K9S_5G版
+	2、OPP Realme Gt 大师探索版
+	3、OPP Realme X7Pro
+	4、VIV X70T
+	5、VIV Y10 T1版
+	新增17款机型实物图：
+	1、iPxd2021_WIFI版
+	2、iPxd2019_4G版
+	3、iPxd2019_WIFI版
+	4、iPxdPro(9.7)_4G版
+	5、iPxdPro(9.7)_WIFI版
+	6、iPxdmini6_4G版
+	7、iPxdmini5_4G版
+	8、OPP Realme V11
+	9、OPP Realme V13
+	10、OPP Realme V3
+	11、OPP Reno5Pro+_5G版
+	12、OPP Reno8_5G版
+	13、VIV NexA
+	14、VIV S10Pro
+	15、VIV S15Pro
+	16、VIV S7E_5G版
+	17、VIV X30Pro
+	修正错误：
+	1、HW Nova7，网络错误
+	2、红MI 10X_5G版，位号错误
+[2022-10-13    Ver2.0.221013]
+	新增35款机型故障标注图：
+	1、VIV S10
+	2、VIV S10E
+	3、VIV S12
+	4、VIV S9
+	5、VIV S9E
+	6、VIV T1
+	7、VIV X60Pro+
+	8、VIV X60曲屏版
+	9、VIV X70
+	10、VIV X70Pro
+	11、VIV X70T
+	12、VIV Xplay6
+	13、VIV Y10
+	14、VIV Y30G
+	15、VIV Y31S
+	16、VIV Y31S标准版
+	17、VIV Y33S
+	18、VIV Y50
+	19、VIV Y51S
+	20、VIV Y52S
+	21、VIV Y52S T1版
+	22、VIV Y53S
+	23、VIV Y53S NFC版
+	24、VIV Y53S T1版
+	25、VIV Y55S
+	26、VIV Y70S
+	27、VIV Y71T
+	28、VIV Y75S
+	29、VIV Y76S
+	30、VIV Z5
+	31、VIV Z5X
+	32、VIV Z6
+	33、VIV iqoo U1X
+	34、VIV iqoo U3
+	35、VIV iqoo U3X_5G版
+	新增5款机型点位图：
+	1、VIV Nex3S
+	2、VIV T1
+	3、VIV Y30G
+	4、VIV Y55S
+	5、VIV iqoo 8
+	新增12款机型实物图：
+	1、iPxd2
+	2、iPxd2_new
+	3、iPxdmini5_WIFI版
+	4、OPP Realme Q2_5G版
+	5、OPP Realme Q2Pro
+	6、OPP Realme Q3i
+	7、OPP Realme Q3Pro狂欢版
+	8、OPP Realme V15
+	9、OPP Realme V23
+	10、OPP Realme X
+	11、OPP Realme X2
+	12、OPP Realme X青春版
+	修正错误：
+	1、iphxne11，一脚错误
+	2、荣YAO 50Pro，网络错误
+	3、VIV S1，网络错误
+	4、小MI 12Pro，网络错误
+[2022-09-29    Ver2.0.220929]
+	新增1款机型位置图：
+	1、荣YAO 平板5
+	新增4款机型点位图：
+	1、荣YAO 50SE
+	2、荣YAO X30i
+	3、OPP FindX3
+	4、OPP Realme Gt Neo2
+	完善1款机型原理图：
+	1、HW P40Pro
+	新增10款机型实物图：
+	1、OPP Realme Gt Neo2T
+	2、OPP Realme Gt2
+	3、OPP Realme X2Pro
+	4、VIV Z5
+	5、VIV iqoo Neo5S
+	6、VIV iqoo Neo6SE
+	7、VIV iqoo U1X
+	8、VIV iqoo U5X
+	9、VIV iqoo Z1_5G版
+	10、VIV iqoo Z1X_5G版
+	修正错误：
+	1、iphxne11Pro Max，网络错误
+	2、iphxne11Pro，网络错误
+[2022-09-23    Ver2.0.220923]
+	新增13款机型位置图：
+	1、HW 畅享平板(10.1)
+	2、HW 平板C5
+	3、HW 平板M2(A04L)
+	4、HW 平板M3
+	5、HW 平板M3青春
+	6、HW 平板M3青春_WIFI
+	7、HW 平板M5
+	8、HW 平板M5青春
+	9、HW 平板T3
+	10、HW 平板T3专享
+	11、荣YAO 平板2(JDN-AL00)
+	12、荣YAO 平板2(JDN-W09)
+	13、荣YAO 平板X2
+	新增8款机型点位图：
+	1、iphxne11红外前像排线
+	2、荣YAO X20
+	3、OPP K9Pro_5G版
+	4、OPP Realme Gt 大师版
+	5、OPP Realme Q3
+	6、OPP Reno6Pro+
+	7、VIV S12
+	8、VIV X50Pro+
+	新增10款机型实物图：
+	1、HW Nova9Pro
+	2、荣YAO Play4
+	3、OPP K10
+	4、OPP K7
+	5、OPP K7X
+	6、VIV Y33S
+	7、VIV Y50
+	8、VIV Y71T
+	9、VIV Y75S
+	10、VIV Z5X
+	完善1款机型点位图网络：
+	1、小MI 10
+	修正错误：
+	1、SX S21 G996U，一脚错误
+[2022-09-16    Ver2.0.220916]
+	新增30款机型故障标注图：
+	1、OPP A32
+	2、OPP A35
+	3、OPP A53_5G版
+	4、OPP A93S
+	5、OPP A93_5G版
+	6、OPP A95
+	7、OPP A96
+	8、OPP K5
+	9、OPP R9KM
+	10、OPP R9SK
+	11、OPP Realme Gt
+	12、OPP Realme Gt Neo2
+	13、OPP Realme Gt Neo闪速版
+	14、OPP Realme Gt 大师版
+	15、OPP Realme Q3
+	16、OPP Realme Q3Pro
+	17、OPP Realme X7Pro
+	18、OPP Reno2
+	19、OPP Reno2Z
+	20、OPP Reno3
+	21、OPP Reno3元气版
+	22、OPP Reno4
+	23、OPP Reno4Pro
+	24、OPP Reno4SE
+	25、OPP Reno5Pro
+	26、OPP Reno6Pro
+	27、OPP Reno7
+	28、OPP Reno7Pro
+	29、OPP Reno7SE
+	30、OPP Reno十倍变焦版
+	新增7款机型点位图：
+	1、VIV Nex2
+	2、VIV S7
+	3、VIV Y31S
+	4、VIV Y52S
+	5、VIV iqoo U3
+	6、VIV iqoo Z3
+	7、一加 8Pro
+	新增10款机型实物图：
+	1、荣YAO 50SE
+	2、荣YAO 60
+	3、荣YAO 60Pro
+	4、荣YAO Magic3至臻版
+	5、荣YAO Play5
+	6、荣YAO X20
+	7、荣YAO X30
+	8、荣YAO X30i
+	9、OPP Realme Gt 大师探索版
+	10、VIV iqoo 8
+	修正错误：
+	1、iphxne11，网络错误
+[2022-09-09    Ver2.0.220909]
+	新增7款机型点位图：
+	1、OPP R9KM
+	2、VIV S10
+	3、VIV X70
+	4、VIV iqoo 3
+	5、VIV iqoo 7
+	6、VIV iqoo 8Pro
+	7、VIV iqoo U3X_5G版
+	新增9款机型实物图：
+	1、OPP FindX3
+	2、OPP Realme Gt 大师版
+	3、OPP Realme Q3
+	4、OPP Realme X7Pro
+	5、OPP Reno十倍变焦版
+	6、VIV Nex2
+	7、VIV X50Pro+
+	8、VIV Y52S
+	9、VIV iqoo U3
+	下架1款机型原理图：
+	1、HW P40Pro
+	修正错误：
+	1、红MI Note9_4G版，封装1、2脚位置错误
+[2022-09-05    Ver2.0.220905]
+	新增30款机型故障标注图：
+	1、iphxne13Pro Max
+	2、iphxne13Pro
+	3、iphxne13
+	4、iphxne13Mini
+	5、iphxne12Pro Max
+	6、iphxne12Pro
+	7、iphxne12Mini
+	8、iphxne12
+	9、iphxneSE3
+	10、iphxneSE(2020)
+	11、iphxne11Pro Max
+	12、iphxne11Pro
+	13、iphxne11
+	14、iphxneXS Max
+	15、iphxneXS
+	16、iphxneXR
+	17、iphxneX_高通
+	18、iphxneX_Intel
+	19、iphxne8Plus_高通
+	20、iphxne8Plus_Intel
+	21、iphxne8_高通
+	22、iphxne8_Intel
+	23、iphxne7Plus_高通
+	24、iphxne7Plus_Intel
+	25、iphxne7_高通
+	26、iphxne7_Intel
+	27、iphxne6SPlus
+	28、iphxne6S
+	29、iphxne6Plus
+	30、iphxne6
+	新增9款机型点位图：
+	1、OPP A35
+	2、OPP A56
+	3、OPP Realme Gt
+	4、OPP Realme Gt Neo闪速版
+	5、OPP Reno4SE
+	6、OPP Reno7
+	7、VIV X60曲屏版
+	8、VIV Y51S
+	9、VIV iqoo Pro
+	新增10款机型实物图：
+	1、VIV S10
+	2、VIV S10E
+	3、VIV S12
+	4、VIV X70
+	5、VIV X70T
+	6、VIV Y31S
+	7、VIV Y52S T1版
+	8、VIV Y53S
+	9、VIV iqoo U3X_5G版
+	10、一加 8Pro
+	修正错误：
+	1、iPxdPro(10.5)_WIFI版，封装位置错误
+	2、iPxdAir3_WIFI版，封装位置错误
+[2022-08-27    Ver2.0.220827]
+	新增3款机型位置图：
+	1、荣YAO 30Pro
+	2、荣YAO 30Pro+
+	3、荣YAO Play4Pro
+	新增8款机型点位图：
+	1、OPP A96
+	2、OPP R9SK
+	3、OPP Reno4Pro
+	4、OPP Reno5Pro
+	5、OPP Reno6Pro
+	6、VIV Xplay6
+	7、VIV Y53S NFC版
+	8、VIV Z6
+	新增9款机型实物图：
+	1、iphxneSE3
+	2、OPP A35
+	3、OPP Realme Gt Neo闪速版
+	4、VIV Y30G
+	5、VIV Y55S
+	6、VIV iqoo 3
+	7、VIV iqoo 7
+	8、VIV iqoo 8Pro
+	9、VIV iqoo Z5
+[2022-08-19    Ver2.0.220819]
+	新增12款机型位置图：
+	1、小MI Mix4
+	2、小MI Mix Fold
+	3、红MI Note电信
+	4、红MI Note联通
+	5、红MI Note移动
+	6、小MI 平板1
+	7、小MI 平板2
+	8、小MI 平板3
+	9、小MI 平板4Plus
+	10、小MI 平板5
+	11、小MI 平板5Pro
+	12、小MI 平板5Pro_5G
+	新增8款机型点位图：
+	1、iPxd2019_4G版
+	2、OPP A32
+	3、OPP Reno4
+	4、OPP Reno7Pro
+	5、OPP Reno7SE
+	6、VIV X70Pro
+	7、VIV Y70S
+	8、VIV iqoo Neo5活力版
+	完善1款机型原理图：
+	1、荣YAO 20i版本2
+	新增6款机型实物图：
+	1、OPP A56
+	2、OPP K9Pro_5G版
+	3、OPP K9S_5G版
+	4、OPP Realme Gt
+	5、OPP Reno5
+	6、OPP Reno7
+	修正错误：
+	1、HW Mate30Pro_5G版，封装错误
+[2022-08-13    Ver2.0.220813]
+	新增8款机型点位图：
+	1、OPP A53_5G版
+	2、OPP A95
+	3、OPP FindX兰博基尼版
+	4、OPP K5
+	5、OPP Reno3Pro
+	6、OPP Reno10X
+	7、VIV S9E
+	8、VIV X60Pro+
+	完善1款机型原理图：
+	1、荣YAO V30
+	新增1款机型实物图：
+	1、HW Mate40_5G版
+	完善3款机型实物图：
+	1、OPP Realme Q3Pro
+	2、OPP Reno3
+	3、OPP Reno3元气版
+	修正错误：
+	1、iphxne11，网络封装放置错误
+	2、iPxd2017_WIFI版，封装脚位错误
+	3、HW Mate30_5G版，网络错误
+[2022-08-05    Ver2.0.220805]
+	新增8款机型点位图：
+	1、iphxneSE3
+	2、OPP A93S
+	3、OPP A93_5G版
+	4、OPP Reno2
+	5、OPP Reno2Z
+	6、VIV S9
+	7、VIV iqoo Neo5
+	8、一加 9R
+	完善1款机型原理图：
+	1、荣YAO 30_5G版
+	新增5款机型实物图：
+	1、iPxdPro(10.5)_WIFI版
+	2、iPxdmini4_WIFI版
+	3、iPxdAir3_WIFI版
+	4、HW 畅享20Pro
+	5、VIV Y51S
+	完善1款机型实物图：
+	1、iPxd3
+	修正错误：
+	1、iphxne13Pro Max，网络错误
+	2、iphxne13Pro，网络错误
+	3、iphxneXS Max，网络错误
+[2022-07-30    Ver2.0.220730]
+	新增7款机型点位图：
+	1、OPP FindX2Pro
+	2、OPP R11
+	3、OPP Realme Q3Pro
+	4、OPP Reno3
+	5、OPP Reno3元气版
+	6、OPP RenoZ
+	7、VIV Y31S标准版
+	新增2款机型实物图：
+	1、HW 畅享20Plus
+	2、VIV iqoo Pro
+	完善3款机型点位图网络：
+	1、iphxne11Pro Max
+	2、iphxne11Pro
+	3、红MI K30Pro_5G版
+	修正错误：
+	1、iphxne11，网络、位号错误
+	2、iphxne8Plus_高通，网络错误
+	3、HW Mate9，网络错误
+	4、HW Nova5Pro，封装错误
+	5、HW P40，网络错误
+[2022-07-22    Ver2.0.220722]
+	新增49款机型位置图：
+	1、小MI 11青春
+	2、小MI 12
+	3、小MI 12Pro
+	4、小MI 12X
+	5、小MI 5
+	6、小MI 5S
+	7、小MI 5X
+	8、小MI 8青春
+	9、小MI 9SE
+	10、小MI CC9
+	11、小MI CC9E
+	12、小MI Civi
+	13、小MI Max2
+	14、小MI Max3
+	15、小MI Mix2
+	16、小MI Mix2S
+	17、小MI Play
+	18、红MI 5
+	19、红MI K20
+	20、红MI K20Pro
+	21、红MI Note
+	22、红MI Note10
+	23、红MI Note11_4G版
+	24、红MI Note11Pro
+	25、红MI Note11Pro+
+	26、红MI Note7
+	27、红MI Note8Pro
+	28、红MI Note9Pro
+	29、黑S 4
+	30、黑S 4Pro
+	31、MZ 16S
+	32、MZ 16T
+	33、MZ 17
+	34、MZ 17Pro
+	35、MZ 18Pro
+	36、A5A21_NB2500
+	37、A5A21_NB2501
+	38、A5A21_NB2502
+	39、A5A21_NB2502CA
+	40、A5A21_NB2503
+	41、A7_6050A3179901-MB-A0
+	42、A10_6050A3132901-MB-A01-001
+	43、A10_G5-A01
+	44、AIR _12.5
+	45、AIR _13.3
+	46、AIR _14
+	47、R10_6050A2789401-MB-A01
+	48、R10AML _6050A3074601-MB-A01
+	49、R15_6050A2940901-MB-A01
+	新增2款机型点位图：
+	1、HW 畅享20Plus
+	2、OPP R15梦境版
+	新增1款机型原理图：
+	1、MZ 16S
+	新增8款机型实物图：
+	1、OPP R9KM
+	2、OPP R9SK
+	3、OPP Reno2Z
+	4、OPP Reno4Pro
+	5、OPP Reno4SE
+	6、OPP Reno5Pro
+	7、VIV Nex3S
+	8、VIV Xplay6
+	完善1款机型实物图：
+	1、iPxdmini2_WIFI版
+	修正错误：
+	1、iphxne12Pro，网络错误
+	2、iphxne12，网络错误
+	3、HW 畅享9Plus，网络错误
+[2022-07-16    Ver2.0.220716]
+	新增40款机型位置图：
+	1、小MI 10
+	2、小MI 10Pro
+	3、小MI 10S
+	4、小MI 10至尊
+	5、小MI 10青春
+	6、小MI 11
+	7、小MI 11Pro
+	8、小MI 11至尊
+	9、小MI 8SE
+	10、小MI 8后指纹
+	11、小MI 8屏幕指纹
+	12、小MI 8探索
+	13、小MI 9
+	14、小MI 9Pro
+	15、小MI 9T
+	16、小MI 9TPro
+	17、小MI CC9Pro
+	18、小MI PcohponeF2 Pro
+	19、小MI PcohponeX2
+	20、红MI 10X_4G版
+	21、红MI 10X_5G版
+	22、红MI 6
+	23、红MI 6A
+	24、红MI 8
+	25、红MI 8A
+	26、红MI K30Pro_5G版
+	27、红MI K30S
+	28、红MI K30_4G版
+	29、红MI K30_5G版
+	30、红MI K30至尊
+	31、红MI K40
+	32、红MI K40Pro
+	33、红MI Note10Pro
+	34、红MI Note4
+	35、红MI Note7Pro
+	36、红MI Note9_4G版
+	37、红MI Note9_5G版
+	38、红MI S2
+	39、黑S 4S
+	40、黑S 4SPro
+	新增2款机型点位图：
+	1、荣YAO X20SE
+	2、OPP Find2
+	新增8款机型实物图：
+	1、OPP A32
+	2、OPP A96
+	3、OPP Reno6Pro
+	4、OPP Reno7SE
+	5、VIV T1
+	6、VIV X70Pro
+	7、VIV Y53S NFC版
+	8、VIV Z6
+	完善2款机型实物图：
+	1、HW Nova3
+	2、VIV Y53S T1
+[2022-07-08    Ver2.0.220708]
+	新增4款机型点位图：
+	1、HW Nova5i
+	2、荣YAO 畅玩20
+	3、OPP K1
+	4、OPP Reno Ace2
+	新增8款机型实物图：
+	1、OPP K5
+	2、OPP R11T
+	3、OPP Realme Gt Neo2
+	4、OPP Reno3元气版
+	5、OPP Reno4
+	6、VIV X60曲屏版
+	7、VIV Y70S
+	8、VIV iqoo Z3
+	完善1款机型实物图：
+	1、HW Nova5Pro
+	修正错误：
+	1、iphxne11Pro Max，网络错误
+	2、iphxne11Pro，网络错误
+	3、iphxneXS Max，网络错误
+	4、iphxneXS，网络错误
+	5、HW P30，网络错误
+	6、HW 畅享10S，网络错误
+	7、VIV Y5S，网络错误
+[2022-07-02    Ver2.0.220702]
+	新增1款机型位置图：
+	1、iphxne11
+	新增9款机型点位图：
+	1、荣YAO 20Pro
+	2、荣YAO V40轻奢版
+	3、OPP R9SPlus
+	4、OPP Reno Ace1
+	5、VIV X21iA
+	6、VIV X21S
+	7、VIV Y53S T1版
+	8、VIV Y66BA
+	9、VIV iqoo Neo3
+	新增6款机型实物图：
+	1、iPxd2018(9.7)_4G版
+	2、OPP A93S
+	3、OPP Reno2
+	4、OPP Reno3
+	5、VIV S9E
+	6、VIV iqoo Neo5
+	下架4款机型点位图：
+	1、iPxd2017(9.7)_4G版
+	2、iPxdPro3(12.9)_4G版
+	3、iPxdPro2(12.9)_4G版
+	4、iPxdPro(12.9)_WIFI版
+[2022-06-24    Ver2.0.220624]
+	新增7款机型点位图：
+	1、HW 畅享10
+	2、VIV S1
+	3、VIV S7高通版
+	4、VIV iqoo
+	5、VIV iqoo Neo855
+	6、VIV iqoo Z5X
+	7、小MI 12Pro
+	新增1款机型原理图：
+	1、小MI 12Pro
+	新增15款机型实物图：
+	1、OPP A53_5G版
+	2、OPP A93_5G版
+	3、OPP A95
+	4、OPP FindX兰博基尼版
+	5、OPP Realme Q3Pro
+	6、OPP Reno6Pro+
+	7、OPP Reno7Pro
+	8、VIV S9
+	9、VIV X60Pro+
+	10、VIV Y10
+	11、VIV Y31S标准版
+	12、VIV Y53S T1版
+	13、VIV Y76S
+	14、VIV iqoo Neo5活力版
+	15、一加 9R
+	完善1款机型实物图：
+	1、HW Nova4E
+	修正错误：
+	1、iphxne11Pro Max，网络错误
+	2、iphxne11Pro，网络错误
+	3、iPxdPro3(11)_4G版，封装一脚位置错误
+	4、小MI 10至尊，镜像错误
+[2022-06-18    Ver2.0.220618]
+	新增9款机型点位图：
+	1、HW Nova8Pro
+	2、荣YAO 50
+	3、荣YAO V40
+	4、VIV Nex双面屏版
+	5、VIV S1Pro
+	6、VIV X20Plus
+	7、VIV X27
+	8、VIV Y5S
+	9、VIV Y73S
+	完善1款机型原理图：
+	1、荣YAO X10
+	新增1款机型实物图：
+	1、iPxdmini4_4G版
+	修正错误：
+	1、iphxne11Pro Max，网络错误
+	2、iphxne11Pro，网络错误
+	3、iphxne8_Intel，网络错误
+	4、HW P30，网络错误
+	5、HW P40，封装一脚位置错误
+[2022-06-10    Ver2.0.220610]
+	新增3款机型点位图：
+	1、VIV Y30
+	2、VIV Y7S
+	3、VIV Y9S
+	修正错误：
+	1、iphxne13，封装一脚位置错误
+	2、iphxne12Pro，网络错误
+	3、iphxne12，网络错误
+	4、iphxne8_高通，网络错误
+	5、iPxdPro(12.9)_WIFI版，位号错误
+	6、iPxdmini4_4G版，封装一脚位置错误
+	7、iPxdmini4_WIFI版，封装一脚位置错误
+[2022-06-02    Ver2.0.220602]
+	新增6款机型点位图：
+	1、HW Mate40_5G版
+	2、荣YAO 50Pro
+	3、VIV NexS
+	4、VIV S6
+	5、VIV Y83
+	6、VIV Y93S
+	完善1款机型原理图：
+	1、荣YAO 30S
+	完善1款机型实物图：
+	1、iPxd2018_WIFI版
+	下架1款机型点位图：
+	1、荣YAO V40
+	修正错误：
+	1、iphxne11Pro尾插，网络错误
+	2、iphxneXS Max，网络错误
+	3、HW 畅享20Pro，网络错误
+	4、SX Note20 N981U，网络错误
+[2022-05-27    Ver2.0.220527]
+	新增12款机型点位图：
+	1、iphxne13Pro Max前置摄像头
+	2、iphxne13Pro Max红外点阵排线
+	3、iphxne13Pro前置摄像头
+	4、iphxne13Pro红外点阵排线
+	5、iphxne13前置摄像头
+	6、iphxne13红外点阵排线
+	7、iphxne13Mini前置摄像头
+	8、iphxne13Mini红外点阵排线
+	9、荣YAO V30Pro
+	10、OPP K3
+	11、小MI 11至尊
+	12、小MI Civi
+	新增2款机型原理图：
+	1、小MI 11至尊
+	2、小MI Civi
+	完善1款机型点位图网络：
+	1、iPxdPro3(11)_4G版
+	完善2款机型实物图：
+	1、iphxne13
+	2、iphxne13Mini
+	修正错误：
+	1、iphxneXS Max，网络错误
+	2、iphxne8_Intel，网络错误
+[2022-05-20    Ver2.0.220520]
+	新增4款机型点位图：
+	1、iPxd2021_WIFI版
+	2、HW Mate40Pro
+	3、小MI 11青春
+	4、黑S 3S
+	新增1款机型原理图：
+	1、小MI 11青春
+	完善1款机型原理图：
+	1、荣YAO 20S
+	完善1款机型实物图：
+	1、iphxne13Pro
+	修正错误：
+	1、iphxne11Pro Max，重叠错误
+	2、iphxne11Pro，重叠错误
+	3、iPxdPro(10.5)_4G版，网络错误
+	4、HW Mate10，网络错误
+	5、HW P40Pro，原理图错误
+	6、HW 畅享9Plus，封装摆放错误
+[2022-05-13    Ver2.0.220513]
+	新增2款机型点位图：
+	1、HW 畅享20
+	2、红MI Note11Pro+
+	新增3款机型原理图：
+	1、荣YAO 20
+	2、红MI Note11Pro
+	3、红MI Note11Pro+
+	完善2款机型实物图：
+	1、iphxne13Pro Max
+	2、HW Mate10
+	完善2款机型点位图网络：
+	1、iPxdPro3(11)_WIFI版
+	2、iPxd2018(9.7)_4G版
+	修正错误：
+	1、iphxne13，网络错误
+	2、iphxne12Mini，网络错误
+	3、iphxne6Plus，封装重叠错误
+	4、HW Nova5Pro，封装错误
+	5、HW P30Pro，位号错误
+	6、HW 畅享8Plus，网络错误
+	7、荣YAO 8X，封装重叠错误
+[2022-04-29    Ver2.0.220429]
+	新增3款机型点位图：
+	1、HW Nova8SE
+	2、红MI Note11Pro
+	3、SX A40S A3050
+	完善3款机型实物图：
+	1、HW Mate20
+	2、HW Nova5iPro
+	3、HW Nova5Z
+	完善2款机型点位图网络：
+	1、iPxd2018_WIFI版
+	2、iPxd2017_WIFI版
+	修正错误：
+	1、iphxneXS Max，网络错误
+[2022-04-22    Ver2.0.220422]
+	新增4款机型点位图：
+	1、VIV Nex3
+	2、VIV Y97
+	3、红MI K40游戏增强版
+	4、SX A60 A6060
+	新增7款机型原理图：
+	1、iPxdPro3(11)_4G版
+	2、iPxdPro3(11)_WIFI版
+	3、iPxd2018_WIFI版
+	4、iPxd2017(9.7)_4G版
+	5、iPxd2017_WIFI版
+	6、HW 麦芒8
+	7、红MI K40游戏增强版
+	完善2款机型实物图：
+	1、iPxdmini2_4G版
+	2、iPxdAir2_WIFI版
+	完善22款机型点位图网络：
+	1、iphxne11Pro Max尾插
+	2、iphxne11Pro尾插
+	3、iphxne11点阵投影
+	4、iphxne11红外线
+	5、iphxne11前置摄像头
+	6、iphxne12Mini红外线
+	7、iphxne12ProMax红外线
+	8、iphxne12Pro红外线
+	9、iphxne12红外线
+	10、iphxneX高通点阵投影
+	11、iphxneX 高通红外线
+	12、iphxneX_高通尾插
+	13、iphxneXR红外线
+	14、iphxneXR前置摄像头
+	15、iphxneXR尾插
+	16、iphxneXS Max点阵投影
+	17、iphxneXS Max红外线
+	18、iphxneXS Max前置摄像头
+	19、iphxneXs红外线
+	20、iphxneXS前置摄像头
+	21、荣YAO 20青春
+	22、荣YAO X10
+	完善1款机型原理图：
+	1、荣YAO V20
+	新增2款维修知识：
+	1、iPhxne官方容量查询
+	2、苹果重启代码分析
+	修正错误：
+	1、iphxneXS，网络错误
+	2、iPxdPro(10.5)_4G版，封装摆放错误
+	3、iPxdPro(10.5)_WIFI版，网络错误
+[2022-04-15    Ver2.0.220415]
+	新增1款机型点位图：
+	1、iPxdmini6_4G版
+	完善2款机型实物图：
+	1、iPxdPro(10.5)_4G版
+	2、iPxdAir3_4G版
+	完善6款机型点位图网络：
+	1、HW 畅享8
+	2、HW 畅享9E
+	3、荣YAO 20S
+	4、荣YAO 30_5G版
+	5、荣YAO 9X
+	6、荣YAO V20
+	完善1款机型原理图：
+	1、HW Nova7
+	修正错误：
+	1、HW Mate30Pro_5G版，摆放错误
+	2、HW Mate30_5G版，摆放错误
+	3、红MI K30_5G版，网络错误
+[2022-04-08    Ver2.0.220408]
+	新增1款机型实物图：
+	1、SX S10 G973F
+	新增1款机型原理图：
+	1、iPxdmini2_4G版
+	完善5款机型点位图网络：
+	1、iPxdmini2_4G版
+	2、HW P30Pro
+	3、HW 畅享10Plus
+	4、HW 畅享20Pro
+	5、HW 麦芒7
+	完善3款机型原理图：
+	1、HW Nova7Pro
+	2、HW Nova7SE
+	3、HW  畅享20Pro
+	修正错误：
+	1、iphxne13Pro，位置错误
+	2、iphxne11Pro Max，网络错误
+	3、iphxne11Pro，网络错误
+	4、iphxneXS Max，网络错误
+	5、iphxne8_Intel，网络错误
+	6、HW Nova3E，网络错误
+	7、荣YAO V40，网络错误
+	8、红MI Note9_5G版，网络错误
+[2022-04-01    Ver2.0.220401]
+	新增6款机型点位图：
+	1、iphxne12Pro Max红外线
+	2、iphxne12Pro红外线
+	3、iphxne12Mini红外线
+	4、iphxne12红外线
+	5、HW 畅享20SE
+	6、黑S 3
+	新增1款机型实物图：
+	1、SX S8 G950F
+	新增1款机型原理图：
+	1、HW 畅享20SE
+	完善5款机型点位图网络：
+	1、iPxd2019_WIFI版
+	2、HW Nova5Z
+	3、HW Nova5iPro
+	4、HW Nova7SE
+	5、HW P30
+	修正错误：
+	1、iphxne13Pro Max，网络错误
+	2、iphxne11，网络错误
+	3、iphxne8_Intel，网络错误
+	4、HW Mate30Pro_4G版，摆放错误
+	5、VIV Xplay5，网络错误
+[2022-03-26    Ver2.0.220326]
+	完善1款机型点位图网络：
+	1、iPxd2020(10.2)_WIFI版
+[2022-03-25    Ver1.0.220325]
+	新增1款机型点位图：
+	1、VIV Y93
+	新增4款机型原理图：
+	1、iPxd2020(10.2)_WIFI版
+	2、iPxdPro(12.9)_4G版
+	3、iPxdPro(12.9)_WIFI版
+	4、iPxd2019_WIFI版
+	完善10款机型点位图网络：
+	1、HW Mate20X_4G版
+	2、HW Mate30Pro_5G版
+	3、HW MateRS
+	4、HW Nova6_5G版
+	5、HW 畅享9Plus
+	6、HW Nova5Pro
+	7、iPxdAir3_4G版
+	8、iPxdmini5_4G版
+	9、HW Nova7Pro
+	10、HW Nova7
+	完善3款机型原理图：
+	1、HW Nova6_5G版
+	2、HW P30Pro
+	3、HW 麦芒7
+	新增2款机型实物图：
+	1、iphxne11Pro尾插
+	2、iphxneXR尾插
+	修正错误：
+	1、iphxneXS Max，网络错误
+	2、iphxneXS，网络错误
+	3、iphxne8_高通，焊盘错误
+	4、iPxdPro(10.5)_4G版，一脚错误
+	5、iPxdPro(10.5)_WIFI版，一脚错误
+	6、HW Mate20Pro，位号错误
+	7、HW Mate30_5G版，一脚错误
+	8、HW Mate40Pro，网络错误
+	9、HW Nova6SE，一脚错误
+	10、荣YAO V40，网络错误
+	11、红MI K30_5G版，一脚错误
+	12、SX A50 A505F，网络错误
+	13、SX F9000折叠，一脚错误
+[2022-03-11    Ver1.0.220311]
+	新增3款机型点位图和原理图：
+	1、HW Mate20
+	2、黑S 4Pro
+	3、黑S 4
+	新增1款机型实物图：
+	1、SX S10+ G975F
+	完善3款机型原厂网络：
+	1、HW Mate20
+	2、iPxdPro(10.5)_4G版
+	3、iPxdAir2_WIFI版
+	完善2款机型原理图：
+	1、HW Mate30Pro_5G版
+	2、HW Nova5Pro
+[2022-03-03    Ver1.0.220303]
+	新增3款机型点位图：
+	1、iphxne11Pro Max前置摄像头
+	2、iphxne11Pro Max点阵投影
+	3、iphxne11Pro Max红外线
+	新增1款机型原理图：
+	1、HW Mate30_5G版
+	新增1款机型实物图：
+	1、iphxne11Pro Max尾插
+	完善3款机型原厂网络：
+	1、HW Magic2
+	2、HW Mate30_4G版
+	3、iPxdPro(10.5)_WIFI版
+[2022-02-26    Ver1.0.220226]
+	完善3款机型原厂网络：
+	1、iPxdmini5_WIFI版
+	2、iPxdmini2_WIFI版
+	3、iPxdAir3_WIFI版
+	修正错误：
+	1、iphxne11Pro,网络错误
+[2022-02-25    Ver1.0.220225]
+	新增3款机型点位图：
+	1、iphxne11Pro前置摄像头
+	2、iphxne11Pro红外线
+	3、SX S20+ G986U
+	新增1款机型实物图：
+	1、iPxdPro2(12.9)_WIFI版
+	新增1款机型原理图：
+	1、HW P40主板
+[2022-02-19    Ver1.0.220219]
+	修正错误：
+	1、HW P30Pro，网络错误
+[2022-02-18    Ver1.0.220218]
+	新增9款机型点位图：
+	1、iphxne11Pro听筒
+	2、iphxne11听筒
+	3、荣YAO 20
+	4、荣YAO 9XPro
+	5、小MI 5
+	6、小MI 5C
+	7、红MI 4
+	8、MZ 16S
+	9、A2251_820-01949-05
+	新增3款机型原理图：
+	1、荣YAO 9XPro
+	2、小MI 5
+	3、A2251_820-01949-05
+	新增1款机型实物图：
+	1、iPxdAir4_WIFI版
+[2022-02-11    Ver1.0.220211]
+	新增4款机型点位图：
+	1、荣YAO 8X
+	2、小MI Max1
+	3、小MI Mix2S
+	4、小MI Note2
+	新增3款机型原理图：
+	1、荣YAO 8X
+	2、小MI Mix2S
+	3、小MI Note2
+[2022-01-23    Ver1.0.220123]
+	新增5款机型原理图：
+	1、iPxdPro(10.5)_4G版
+	2、iPxdPro(10.5)_WIFI版
+	3、iPxdmini2_WIFI版
+	4、iPxdAir2_WIFI版
+	5、HW P40Pro+
+[2022-01-22    Ver1.0.220122]
+	修正错误：
+	1、iphxneXS Max，网络错误
+	2、iphxneXR，网络错误
+	3、iPxdmini2_WIFI版，位号错误
+	4、HW Mate40Pro，网络错误
+[2022-01-21    Ver1.0.220121]
+	新增7款机型点位图：
+	1、iPxdAir4_WIFI版
+	2、小MI 5S
+	3、小MI Mix1
+	4、小MI Mix2
+	5、小MI Mix3
+	6、小MI Note3
+	7、红MI Note10
+	新增22款机型原理图：
+	1、iPxdAir3_4G版
+	2、iPxdAir3_WIFI版
+	3、iPxdmini5_4G版
+	4、iPxdmini5_WIFI版
+	5、HW Nova3i
+	6、HW Nova3
+	7、HW Nova6_4G版
+	8、HW P40Pro
+	9、SX A5 A510F
+	10、SX A7 A710FD
+	11、红MI 5
+	12、红MI K30至尊
+	13、红MI Note10
+	14、红MI S2
+	15、荣YAO 30青春
+	16、小MI 5S
+	17、小MI Mix1
+	18、小MI Mix2
+	19、小MI Mix3
+	20、小MI Note3
+	21、小MI Note10Pro
+	22、小MI Play
+[2022-01-14    Ver1.0.220114]
+	新增7款机型点位图：
+	1、HW P40Pro+
+	2、小MI 5X
+	3、小MI 9SE
+	4、小MI Max3
+	5、小MI Note10Pro
+	6、红MI K30至尊
+	7、SX S21 G996U
+	新增3款机型原理图：
+	1、小MI 5X
+	2、小MI 9SE
+	3、小MI Max3
+	新增3款机型实物图：
+	1、iPxdPro(12.9)_4G版
+	2、iPxdAir3_4G版
+	3、iPxdAir2_WIFI版
+[2022-01-08    Ver1.0.220108]
+	新增11款机型原理图：
+	1、HW Mate20X_4G版
+	2、HW Nova5Z
+	3、HW Nova5iPro
+	4、HW 畅享10S
+	5、HW 畅享20Pro
+	6、HW 畅享9E
+	7、荣YAO 8青春
+	8、荣YAO V30Pro
+	9、MZ Mx4Pro
+	10、A2179_820-01958 J230
+	11、A2289_820-01987 J223
+[2022-01-07    Ver1.0.220107]
+	新增5款机型点位图：
+	1、HW 畅享10E
+	2、荣YAO V30
+	3、小MI 8屏幕指纹版
+	4、小MI Play
+	5、A2289_820-01987 J223
+	新增3款机型原理图：
+	1、荣YAO Note10
+	2、小MI 8屏幕指纹版
+	3、小MI PcohponeF1
+	修正错误：
+	1、iphxne7Plus_高通，阻值错误
+[2021-12-31    Ver1.0.211231]
+	新增1款机型点位图：
+	1、HW 麦芒9
+[2021-12-30    Ver1.0.211230]
+	新增4款机型点位图：
+	1、小MI 8后指纹版
+	2、小MI PcohponeF1
+	3、SX Note20 N981U
+	4、SX S20 G981U
+	新增1款机型原理图：
+	1、小MI 8后指纹版
+	修正错误：
+	1、iPxd2018_WIFI版，一脚错误
+[2021-12-25    Ver1.0.211225]
+	新增6款机型点位图：
+	1、HW Nova2Plus
+	2、HW Nova3i
+	3、HW Nova6_4G版
+	4、荣YAO 8X Max
+	5、A1708_820-00840-A
+	6、A2179_820-01958 J230
+	新增3款机型原理图：
+	1、HW Nova2Plus
+	2、荣YAO 8X Max
+	3、A1708_820-00840-A
+[2021-12-22    Ver1.0.211222]
+	新增3款机型原理图：
+	1、HW Magic
+	2、荣YAO 9青春
+	3、SX S6 G920F
+[2021-12-21    Ver1.0.211221]
+	新增1款机型实物图：
+	1、iphxne13
+	修正错误：
+	1、HW 畅享9，板面错误
+[2021-12-20    Ver1.0.211220]
+	修正错误：
+	1、荣YAO 9X，一脚错误
+[2021-12-18    Ver1.0.211218]
+	新增1款机型点位图：
+	1、荣YAO 30青春
+[2021-12-17    Ver1.0.211217]
+	新增9款机型点位图：
+	1、HW Magic
+	2、HW Note8
+	3、HW P9
+	4、荣YAO 10青春
+	5、荣YAO 30S
+	6、荣YAO 9青春
+	7、荣YAO Play
+	8、荣YAO V9
+	9、荣YAO V9Play
+	新增7款机型原理图：
+	1、HW Note8
+	2、HW P9
+	3、荣YAO 10青春
+	4、荣YAO 30S
+	5、荣YAO Play
+	6、荣YAO V9
+	7、荣YAO V9Play
+	修正错误：
+	1、iphxne7Plus_高通，阻值错误
+[2021-12-15    Ver1.0.211215]
+	新增1款机型标注：
+	1、iphxne13Mini
+[2021-12-13    Ver1.0.211213]
+	修正错误：
+	1、iphxneXS，阻值错误
+[2021-12-11    Ver1.0.211211]
+	新增1款机型点位图：
+	1、HW P9Plus
+	新增1款机型原理图：
+	1、HW P9Plus
+	新增7款机型标注：
+	1、HW 畅享10Plus
+	2、HW 畅享9
+	3、HW 畅享7Plus
+	4、HW 畅享7S
+	5、HW 麦芒6
+	6、HW 麦芒7
+	7、HW 麦芒8
+[2021-12-10    Ver1.0.211210]
+	新增9款机型点位图：
+	1、iphxne13
+	2、HW Mate9
+	3、HW Mate9Pro
+	4、HW Nova2S
+	5、HW P10Plus
+	6、HW 畅享10S
+	7、HW 畅享7S
+	8、荣YAO 8
+	9、荣YAO 8青春
+	新增6款机型原理图：
+	1、HW Mate9
+	2、HW Mate9Pro
+	3、HW Nova2S
+	4、HW P10Plus
+	5、HW 畅享7S
+	6、荣YAO 8
+	新增5款机型标注：
+	1、HW Nova4
+	2、HW Nova4E
+	3、HW Nova6SE
+	4、HW Nova8
+	5、HW P30
+[2021-12-09    Ver1.0.211209]
+	新增6款机型标注：
+	1、HW Mate20X_4G版
+	2、HW Nova3
+	3、红MI Note7
+	4、红MI Note7Pro
+	5、红MI Note8
+	6、红MI Note8Pro
+[2021-12-08    Ver1.0.211208]
+	新增1款机型实物图：
+	1、iphxne13Pro Max
+	新增6款机型标注：
+	1、红MI 8
+	2、红MI 8A
+	3、红MI K20
+	4、红MI K20Pro
+	5、红MI K30Pro_5G版
+	6、红MI Note4X
+[2021-12-07    Ver1.0.211207]
+	新增9款机型标注：
+	1、小MI 10
+	2、小MI 10Pro
+	3、小MI 9
+	4、小MI CC9
+	5、小MI CC9Pro
+	6、小MI CC9E
+	7、小MI 8青春
+	8、小MI 8探索
+	9、小MI 8SE
+[2021-12-06    Ver1.0.211206]
+	新增2款机型标注：
+	1、VIV Y67
+	2、VIV Y75
+[2021-12-04    Ver1.0.211204]
+	新增6款机型标注：
+	1、OPP R9S
+	2、OPP Reno
+	3、VIV X20A
+	4、VIV X21
+	5、VIV X7Plus
+	6、VIV X9Plus
+[2021-12-03    Ver1.0.211203]
+	新增1款机型点位图：
+	1、HW 畅玩8A
+	新增6款机型原理图：
+	1、HW 畅享7Plus
+	2、HW 畅玩7
+	3、HW 畅玩8A
+	4、HW 麦芒6
+	5、SX S8+ G955D
+	6、SX S9 G960D
+	新增5款机型标注：
+	1、荣YAO V20
+	2、OPP R15
+	3、OPP R15X(2BD193-0)
+	4、OPP R17
+	5、OPP R9Plus
+	修正错误：
+	1、HW Nova7，网络错误
+[2021-12-02    Ver1.0.211202]
+	新增3款机型标注：
+	1、荣YAO 20i版本1
+	2、荣YAO 9X
+	3、荣YAO V10
+	修正错误：
+	1、iphxne7Plus_高通，阻值错误
+[2021-12-01    Ver1.0.211201]
+	新增7款机型点位图：
+	1、HW 畅享7Plus
+	2、HW 畅玩7
+	3、HW 畅玩8C
+	4、HW 麦芒6
+	5、HW 麦芒8
+	6、SX S8+ G955D
+	7、SX S9 G960D
+	新增3款机型标注：
+	1、iphxne13Pro Max
+	2、HW 畅玩7A
+	3、荣YAO 10
+[2021-11-30    Ver1.0.211130]
+	新增3款机型标注：
+	1、HW 畅享8E
+	2、HW 畅享8Plus
+	3、HW 畅享9Plus
+[2021-11-29    Ver1.0.211129]
+	新增3款机型标注
+	1、HW Nova3E
+	2、HW P30Pro
+	3、HW 畅享8
+[2021-11-27    Ver1.0.211127]
+	新增1款机型点位图：
+	1、HW 畅玩7A
+	新增1款机型原理图：
+	1、HW 畅玩7A
+	新增2款机型标注：
+	1、HW Mate30Pro_4G版
+	2、HW MateRS
+[2021-11-26    Ver1.0.211126]
+	新增7款机型点位图：
+	1、iphxne13Pro Max
+	2、SX A10 A105F
+	3、SX A5 A520F
+	4、SX A80 A805F
+	5、SX Note4 N910F
+	6、SX S6 G928F
+	7、A1534_820-00244 X260
+	新增5款机型原理图：
+	1、SX A10 A105F
+	2、SX A5 A520F
+	3、SX A80 A805F
+	4、SX S6 G928F
+	5、A1534_820-00244 X260
+	新增2款机型标注：
+	1、HW Mate30_4G版
+	2、HW Mate30_5G版
+[2021-11-25    Ver1.0.211125]
+	新增2款机型标注：
+	1、HW Mate20
+	2、HW Mate20Pro
+[2021-11-24    Ver1.0.211124]
+	新增3款机型标注：
+	1、HW Mate10
+	2、HW Mate10Pro
+	3、HW P10
+	修正错误：
+	1、iPxdmini_WIFI版，一脚错误
+[2021-11-23    Ver1.0.211123]
+	新增2款机型标注：
+	1、HW P20
+	2、HW P20Pro
+	修正错误：
+	1、HW Nova7SE，一脚错误
+[2021-11-22    Ver1.0.211122]
+	新增1款机型原理图：
+	1、SX A70 A705F
+	新增1款机型标注：
+	1、iphxne8_Intel
+[2021-11-20    Ver1.0.211120]
+	新增6款机型点位图：
+	1、SX A3 A320F
+	2、SX A6+ A605FN
+	3、SX A7 A720F
+	4、SX A7 A730F
+	5、SX A8 A530F
+	6、SX S6 G920A
+	新增5款机型原理图：
+	1、SX A3 A320F
+	2、SX A6+ A605FN
+	3、SX A7 A720F
+	4、SX A7 A730F
+	5、SX A8 A530F
+	新增1款机型实物图：
+	1、iphxne13Mini
+	新增3款机型标注：
+	1、iphxneX_高通
+	2、iphxneX_Intel
+	3、iphxne8Plus_Intel
+[2021-11-19    Ver1.0.211119]
+	新增1款机型实物图：
+	1、荣YAO V10
+	新增1款机型标注：
+	1、iphxneXR
+	修正错误：
+	1、iPxdmini5_WIFI版，网络错误
+[2021-11-18    Ver1.0.211118]
+	新增2款机型标注：
+	1、iphxneXS
+	2、iphxneXS Max
+[2021-11-17    Ver1.0.211117]
+	新增3款机型标注：
+	1、iphxne11
+	2、iphxne11Pro
+	3、iphxne11Pro Max
+[2021-11-16    Ver1.0.211116]
+	新增2款机型标注：
+	1、iphxne12
+	2、iphxneSE(2020)
+[2021-11-15    Ver1.0.211115]
+	新增1款机型点位图：
+	1、VIV X9SPlus
+	修正错误：
+	1、iphxneX_高通，中框阻值
+	2、iphxneX_Intel，中框阻值
+	3、HW Nova7SE，网络错误
+[2021-11-13    Ver1.0.211113]
+	新增3款机型点位图：
+	1、iphxne13Mini
+	2、SX A50 A505F
+	3、SX A9 A920F
+	新增3款机型原理图：
+	1、SX A50 A505F
+	2、SX A7 A750FN
+	3、SX A9 A920F
+	新增1款机型标注：
+	1、iphxne12Mini
+[2021-11-12    Ver1.0.211112]
+	新增9款机型点位图：
+	1、SX A5 A510F
+	2、SX A7 A710FD
+	3、SX A7 A750FN
+	4、SX A70 A705F
+	5、SX Note8 N950F
+	6、SX Note10 N970F
+	7、SX Note10+ N976B
+	8、SX S6 G920F
+	9、SX S7 G930V
+	新增4款机型原理图：
+	1、SX Note8 N950F
+	2、SX Note10 N970F
+	3、SX Note10+ N976B
+	4、SX S7 G930V
+	新增2款机型标注：
+	1、iphxne13Pro
+	2、iphxne12Pro
+[2021-11-11    Ver1.0.211111]
+	新增1款机型标注：
+	1、iphxne12Pro Max
+	修正错误：
+	1、iphxne8_高通，阻值错误
+[2021-11-09    Ver1.0.211109]
+	修正错误：
+	1、iphxne12，阻值错误
+[2021-11-08    Ver1.0.211108]
+	新增6款机型原理图：
+	1、ML 2
+	2、ML 3S
+	3、ML 5
+	4、ML Metal
+	5、ML Note
+	6、A1369_820-2838 K16
+	修正错误：
+	1、荣YAO X10，一脚错误
+[2021-11-05    Ver1.0.211105]
+	新增6款机型点位图：
+	1、SX Note5 N920C
+	2、SX Note8 N950D
+	3、SX Note10 N976B_5G版
+	4、SX S6 G925F
+	5、SX S7 G930FD
+	6、SX S7E G935F
+	新增5款机型原理图：
+	1、SX Note5 N920C
+	2、SX Note8 N950D
+	3、SX Note10 N976B_5G版
+	4、SX S6 G925F
+	5、SX S7E G935F
+	修正错误：
+	1、iphxne11Pro，网络错误
+	2、iphxne11Pro Max，网络错误
+[2021-11-04    Ver1.0.211104]
+	修正错误：
+	1、iphxne6，一脚错误、网络注释显示问题
+[2021-11-02    Ver1.0.211102]
+	修正错误：
+	1、iphxne12，阻值错误
+[2021-11-01    Ver1.0.211101]
+	新增1款机型实物图：
+	1、iphxne13Pro
+	修正错误：
+	1、iphxne8Plus_高通，网络错误
+	2、iphxneXS Max，多余焊盘
+[2021-10-30    Ver1.0.211030]
+	新增1款机型点位图：
+	1、iPxdPro(12.9)_4G版
+	修正错误：
+	1、iPxdAir3_WIFI版，网络错误
+[2021-10-29    Ver1.0.211029]
+	新增2款机型点位图：
+	1、SX Note4 N910C
+	2、SX S6E+ G928A
+	新增2款机型原理图：
+	1、SX Note4 N910C
+	2、SX S6E+ G928A
+[2021-10-28    Ver1.0.211028]
+	新增4款机型原理图：
+	1、SX Note8 N950U
+	2、SX Note9 N960F
+	3、SX S6 G928X
+	4、SX S10 G973F
+[2021-10-27    Ver1.0.211027]
+	新增8款机型点位图：
+	1、SX Note8 N950U
+	2、SX Note9 N960F
+	3、SX S6 G928X
+	4、SX S8 G950U
+	5、SX S9 G960F
+	6、SX S10 G970F
+	7、SX S10 G973F
+	8、VIV X21
+	新增4款机型原理图：
+	1、SX S8 G950U
+	2、SX S9 G960F
+	3、SX S10 G970F
+	4、小MI 11Pro
+[2021-10-26    Ver1.0.211026]
+	修正错误：
+	1、A1466_820-3437-B，标号错误
+	2、A1466_820-00165-A，标号错误
+[2021-10-23    Ver1.0.211023]
+	新增2款机型点位图：
+	1、SX S9 G960U
+	2、iphxneXR尾插
+	新增1款机型原理图：
+	1、SX S9 G960U
+	修正错误：
+	1、iphxneXS，网络错误
+[2021-10-22    Ver1.0.211022]
+	新增2款机型点位图：
+	1、SX S8 G955U
+	2、A1369_820-2838 K16
+	新增1款机型原理图：
+	1、SX S8 G955U
+[2021-10-21    Ver1.0.211021]
+	新增2款机型点位图：
+	1、SX S8+ G955F
+	2、SX S9+ G965F
+	新增2款机型原理图：
+	1、SX S8+ G955F
+	2、SX S9+ G965F
+[2021-10-20    Ver1.0.211020]
+	新增4款机型点位图：
+	1、iphxne13Pro
+	2、MZ Mx4Pro
+	3、VIV X9S
+	4、宝马大板智能钥匙
+[2021-10-15    Ver1.0.211015]
+	新增4款机型点位图：
+	1、ML 2
+	2、HW P40Pro
+	3、小MI 11Pro
+	4、A1502_820-3476-A
+	新增1款机型原理图：
+	1、A1502_820-3476-A
+	新增1款机型实物图：
+	1、HW Mate20
+[2021-10-14    Ver1.0.211014]
+	新增7款机型点位图：
+	1、ML 3S
+	2、ML 5
+	3、ML Metal
+	4、ML Note
+	5、MZ Note5
+	6、VIV X9
+	7、SX S8 G950F
+	新增2款机型原理图：
+	1、MZ Note5
+	2、SX S8 G950F
+[2021-10-12    Ver1.0.211012]
+	修正错误：
+	1、iphxne11Pro，网络错误
+	2、iphxne11Pro Max，网络错误
+[2021-10-11    Ver1.0.211011]
+	修正错误：
+	1、HW P30，标号错误
+	2、iphxneX_高通，阻值错误
+[2021-10-10    Ver1.0.211010]
+	修正错误：
+	1、iphxneXS，网络错误
+[2021-10-09    Ver1.0.211009]
+	新增1款机型实物图：
+	1、HW 畅享9S
+[2021-10-08    Ver1.0.211008]
+	修正错误：
+	1、iphxne11Pro，网络错误
+	2、iphxne11Pro Max，网络错误
+	3、iPxd2019_WIFI版，网络错误
+[2021-09-30    Ver1.0.210930]
+	新增12款机型点位图：
+	1、一加 3T
+	2、一加 5T
+	3、一加 5
+	4、一加 6
+	5、ML Mx4
+	6、ML E
+	7、ML U10
+	8、ML Note2
+	9、MZ Mx5
+	10、A1369_820-3023-A
+	11、A1534_820-00045 J92
+	12、iPxdPro(9.7)_4G版
+	新增11款机型原理图：
+	1、一加 3T
+	2、一加 5T
+	3、一加 5
+	4、一加 6
+	5、ML Mx4
+	6、ML E
+	7、ML U10
+	8、ML Note2
+	9、MZ Mx5
+	10、A1369_820-3023-A
+	11、A1534_820-00045 J92
+[2021-09-28    Ver1.0.210928]
+	新增1款机型实物图：
+	1、HW Magic2
+[2021-09-27    Ver1.0.210927]
+	新增1款机型车钥匙：
+	1、宝马全智能小卡
+[2021-09-26    Ver1.0.210926]
+	修正错误：
+	1、iphxne11Pro，网络错误
+	2、iphxne11Pro Max，网络错误
+	3、iPxdPro(12.9)_4G版，网络错误
+	4、iPxdPro(12.9)_WIFI版，网络错误
+[2021-09-25    Ver1.0.210925]
+	新增4款机型原理图：
+	1、MZ Pro5
+	2、MZ Max6
+	3、ML U20
+	4、ML Max
+	新增1款机型实物图：
+	1、荣YAO Note10
+	修正错误：
+	1、iphxneXS Max，网络错误
+[2021-09-23    Ver1.0.210923]
+	新增7款机型点位图：
+	1、MZ Pro5
+	2、MZ Max6
+	3、ML U20
+	4、ML Max
+	5、VIV X9Plus
+	6、SX S10+ G975F
+	7、A1425_820-3462 D1
+	新增2款机型原理图：
+	1、SX S10+ G975F
+	2、A1425_820-3462 D1
+[2021-09-22    Ver1.0.210922]
+	新增1款机型点位图：
+	1、MZ Pro6
+	新增1款机型原理图：
+	1、MZ Pro6
+	修正错误：
+	1、iphxne6Plus，网络错误
+	2、iphxne6Plus，阻值错误
+	3、HW P30，网络错误
+	4、HW P30Pro，一脚错误
+[2021-09-18    Ver1.0.210918]
+	新增2款机型原理图：
+	1、A1466_820-3437-B
+	2、A1466_820-00165-A
+[2021-09-17    Ver1.0.210917]
+	新增2款机型点位图：
+	1、A1466_820-3437-B
+	2、A1466_820-00165-A
+	新增3款机型原理图：
+	1、MZ Pro6Plus
+	2、MZ Pro7Plus
+	3、MZ Pro7
+	新增1款机型实物图：
+	1、HW P30
+[2021-09-16    Ver1.0.210916]
+	新增4款机型点位图：
+	1、MZ Pro6Plus
+	2、MZ Pro7
+	3、MZ Pro7Plus
+	4、A1465_820-00164-A
+	新增1款机型原理图：
+	1、A1465_820-00164-A
+	修正错误：
+	1、iPxd2017(9.7)_4G版，一脚错误
+	2、iPxd2017_WIFI版，一脚错误
+[2021-09-15    Ver1.0.210915]
+	修正错误：
+	1、iphxneX_高通，阻值错误
+	2、iphxneX_Intel，阻值错误
+[2021-09-14    Ver1.0.210914]
+	新增1款机型点位图：
+	1、红MI K30S
+	新增1款机型原理图：
+	1、红MI K30S
+	修正错误：
+	1、iphxne11，阻值错误
+[2021-09-13    Ver1.0.210913]
+	新增1款机型点位图：
+	1、红MI K40Pro
+	新增1款机型硬盘：
+	1、iphxne硬盘 BGA60
+	新增1款机型原理图：
+	1、红MI K40Pro
+	新增2款机型实物图：
+	1、荣YAO 20青春
+	2、HW Nova5Z
+	修正错误：
+	1、iphxneXS Max，网络错误
+	2、iphxneXR，阻值错误
+[2021-09-11    Ver1.0.210911]
+	新增2款机型点位图：
+	1、iPxdAir2_WIFI版
+	2、HW 畅享9P
+	新增1款机型原理图：
+	1、HW 畅享9P
+[2021-09-10    Ver1.0.210910]
+	新增1款机型点位图：
+	1、VIV Nex
+	修正错误：
+	1、iPxd2019_WIFI版，网络错误
+[2021-09-09    Ver1.0.210909]
+	新增3款机型点位图：
+	1、红MI 6
+	2、小MI 10青春
+	3、A1466_820-3209 J13
+	新增1款机型硬盘：
+	1、iphxne硬盘 BGA110
+	新增3款机型原理图：
+	1、红MI 6
+	2、小MI 10青春
+	3、A1466_820-3209 J13
+	新增1款机型实物图：
+	1、HW 畅享9Plus
+[2021-09-08    Ver1.0.210908]
+	新增1款机型硬盘：
+	1、iphxne硬盘 BGA70
+	新增2款机型实物图：
+	1、HW 麦芒7
+	2、HW P10
+	修正错误：
+	1、iphxne7_高通，阻值错误
+[2021-09-04    Ver1.0.210904]
+	新增1款机型点位图：
+	1、红MI 4A
+	新增1款机型原厂网络：
+	1、荣YAO 10
+[2021-09-03    Ver1.0.210903]
+	新增2款机型点位图：
+	1、红MI S2
+	2、小MI CC9Pro
+	新增1款机型原理图：
+	1、小MI CC9Pro
+	新增2款机型实物图：
+	1、HW Nova4E
+	2、HW Nova3E
+	新增2款机型原厂网络：
+	1、红MI 5
+	2、红MI 6A
+	新增维修知识：
+	1、iPhone80MA不开机
+	2、iphone单刷CPU4014
+	3、iPhone软启动
+	4、iPhone小电流
+[2021-09-01    Ver1.0.210901]
+	新增1款机型点位图：
+	1、iPxdmini5_4G版
+	新增1款机型原理图：
+	1、小MI 11
+	修正错误：
+	1、红MI K30Pro_5G版，镜像问题
+[2021-08-31    Ver1.0.210831]
+	新增3款机型点位图：
+	1、小MI 11
+	2、红MI Note8
+	3、iPxdmini4_WIFI版
+	新增2款机型原理图：
+	1、红MI Note8
+	2、A1465_820-3435 J41
+	新增1款机型实物图：
+	1、HW Nova4
+[2021-08-28    Ver1.0.210828]
+	新增3款机型点位图：
+	1、红MI 8A
+	2、红MI 8
+	3、A1465_820-3435 J41
+	新增2款机型原理图：
+	1、红MI 8A
+	2、红MI 8
+	新增1款机型实物图：
+	1、HW Mate10Pro
+[2021-08-27    Ver1.0.210827]
+	新增6款机型点位图和原理图：
+	1、小MI 9Pro
+	2、小MI 9TPro
+	3、小MI 9T
+	4、红MI 6Pro
+	5、红MI Note7
+	6、红MI Note9_4G版
+	修正错误：
+	1、iPxd2019_WIFI版，网络错误
+[2021-08-26    Ver1.0.210826]
+	修正错误：
+	1、iphxne12Pro，网络错误
+	2、iphxne12，网络错误
+[2021-08-25    Ver1.0.210825]
+	新增1款机型实物图：
+	1、HW Mate10
+	修正错误：
+	1、iphxne11Pro，网络错误
+	2、iphxne11Pro Max，网络错误
+[2021-08-24    Ver1.0.210824]
+	修正错误：
+	1、iphxne11Pro，网络错误
+	2、iphxne11Pro Max，网络错误
+[2021-08-23    Ver1.0.210823]
+	修正错误：
+	1、iPxdmini2_4G版，脚位错误
+	2、iPxdmini2_WIFI版，脚位错误
+	3、iPxd2017_WIFI版，脚位错误
+[2021-08-21    Ver1.0.210821]
+	新增3款机型点位图：
+	1、HW 畅享8
+	2、iPxd2017_WIFI版
+	3、红MI Note9Pro
+	新增2款机型原理图：
+	1、HW 畅享8
+	2、红MI Note9Pro
+	新增维修知识：
+	1、国际各频段分布表
+	修正错误：
+	1、iphxne12Pro，网络错误
+	2、iphxne12，网络错误
+	3、iPxd2018(9.7)_4G版，网络错误
+[2021-08-20    Ver1.0.210820]
+	新增1款机型点位图：
+	1、黑S 2
+	新增4款机型原理图：
+	1、HW Mate30_4G版
+	2、HW Mate30Pro_5G版
+	3、黑S 2
+	4、SX W2016
+	新增3款机型实物图：
+	1、荣YAO Play3
+	2、荣YAO 10
+	3、HW Mate20X_4G版
+	新增维修知识：
+	1、电子基础
+[2021-08-19    Ver1.0.210819]
+	新增7款机型点位图：
+	1、HW 畅享8E
+	2、HW 畅享8Plus
+	3、红MI Note9_5G版
+	4、红MI Note8Pro
+	5、小MI 10S
+	6、iPxdAir3_4G版
+	7、iPxd2018_WIFI版
+	新增5款机型原理图：
+	1、HW 畅享8E
+	2、HW 畅享8Plus
+	3、红MI Note9_5G版
+	4、红MI Note8Pro
+	5、小MI 10S
+	新增1款机型实物图：
+	1、HW Nova5Pro
+	新增维修知识：
+	1、主板维修接地的重要性
+	2、面容虹膜工作原理
+	修正错误：
+	1、iphxneX_高通，网络错误
+	2、iphxneX_Intel，网络错误
+	3、iphxne12Pro，网络错误
+	4、iphxne12，网络错误
+[2021-08-18    Ver1.0.210818]
+	新增6款机型原理图：
+	1、红MI K40
+	2、红MI K20
+	3、红MI K20Pro
+	4、小MI 10青春
+	5、小MI 10至尊
+	6、小MI 10Pro
+[2021-08-17    Ver1.0.210817]
+	新增2款机型原理图：
+	1、小MI 11
+	2、红MI Note7Pro
+[2021-08-16    Ver1.0.210816]
+	新增维修知识：
+	1、iPxd 4G改WIFI版方法
+[2021-08-14    Ver1.0.210814]
+	新增1款机型点位图：
+	1、iPxd2019_WIFI版
+	修正错误：
+	1、iphxne11Pro,网络错误
+	2、iphxne11Pro Max，网络错误
+[2021-08-13    Ver1.0.210813]
+	新增2款机型点位图：
+	1、红MI Note7Pro
+	2、VIV Y67
+	新增1款机型原理图：
+	1、红MI Note7Pro
+[2021-08-12    Ver1.0.210812]
+	新增1款机型实物图：
+	1、iPxdmini4_WIFI版
+[2021-08-11    Ver1.0.210811]
+	新增5款机型点位图：
+	1、红MI 9A
+	2、红MI K40
+	3、小MI 10Pro
+	4、小MI 10至尊
+	5、iPxdPro2(12.9)_WIFI版
+	新增1款机型原理图：
+	1、红MI 9A
+[2021-08-09    Ver1.0.210809]
+	修正错误：
+	1、iphxne12Pro，网络错误
+	2、iphxne12，网络错误
+	3、iphxne12Pro Max，封装错误
+	4、iphxne12Mini，网络错误
+[2021-08-06    Ver1.0.210806]
+	新增4款机型点位图：
+	1、红MI K20Pro
+	2、小MI CC9E
+	3、HW P20
+	4、VIV X7Plus
+	新增2款机型原理图：
+	1、小MI CC9E
+	2、HW P20
+[2021-08-05    Ver1.0.210805]
+	修正错误：
+	1、iphxne12Pro，网络错误
+	2、iphxne12，网络错误
+	3、iPxdAir2_WIFI版，封装错误
+[2021-08-04    Ver1.0.210804]
+	修正错误：
+	1、iPxd2018(9.7)_4G版，封装错误
+	2、iPxd2018(9.7)_WIFI版，封装错误
+[2021-08-03    Ver1.0.210803]
+	修正错误：
+	1、iPxd2017(9.7)_WIFI版，网络错误
+	2、iphxne8_高通，网络错误
+[2021-08-02    Ver1.0.210802]
+	新增3款机型原理图：
+	1、红MI 9
+	2、iPxdAir2_4G版
+	3、iPxdAir2_WIFI版
+[2021-07-31    Ver1.0.210731]
+	新增1款机型实物图：
+	1、HW Nova5iPro
+	修正错误：
+	1、iPxdmini5_4G版，网络错误
+[2021-07-30    Ver1.0.210730]
+	修正错误：
+	1、iphxne12Mini，完善部分原厂网络
+[2021-07-29    Ver1.0.210729]
+	新增2款机型点位图：
+	1、HW 畅享9S
+	2、HW P20Pro
+	新增2款机型原理图：
+	1、HW 畅享9S
+	2、HW P20Pro
+[2021-07-28    Ver1.0.210728]
+	新增5款机型点位图：
+	1、红MI 10X_5G版
+	2、红MI 9
+	3、红MI K30_4G版
+	4、小MI 8青春
+	5、HW 畅享9
+	新增4款机型原理图：
+	1、红MI 10X_5G版
+	2、红MI K30_4G版
+	3、小MI 8青春
+	4、HW 畅享9
+	修正错误：
+	1、iphxne12Pro Max，网络错误
+[2021-07-23    Ver1.0.210723]
+	新增1款机型实物图：
+	1、HW Nova3
+	修正错误：
+	1、HW Nova7Pro，网络错误
+[2021-07-22    Ver1.0.210722]
+	新增3款机型点位图：
+	1、HW 畅享10S
+	2、红MI K20
+	3、SX W2016
+	修正错误：
+	1、荣YAO 9X，网络错误
+[2021-07-21    Ver1.0.210721]
+	新增3款机型点位图：
+	1、HW Mate20X_4G版
+	2、小MI 9
+	3、红MI 10X_4G版
+	新增2款机型原理图：
+	1、小MI 9
+	2、红MI 10X_4G版
+	新增1款机型实物图：
+	1、iPxd2017(9.7)_4G版
+	修正错误：
+	1、HW Magic2，网络错误
+	2、iphxne6S，网络备注
+	3、HW 畅享20Pro，板框问题
+[2021-07-20    Ver1.0.210720]
+	修复2款网络错误机型图纸：
+	1、iPxdAir3_WIFI
+	2、iphxne12Pro Max
+	更新4款机型实物图：
+	1、iPxd2018(9.7)_4G
+	2、iPxdAir2_WIFI
+	3、iPxd2017(9.7)_WIFI
+	4、iPxdAir_WIFI
+[2021-07-19    Ver1.0.210719]
+	修复4款网络错误机型图纸：
+	1、iPxdmini4_4G
+	2、iPxdmini4_WIFI
+	3、iphxne12Pro Max
+	4、HW Mate30Pro_5G
+	更新1款机型实物图：
+	1、iPxdmini5_4G
+[2021-07-17    Ver1.0.210717]
+	修复4款网络错误机型图纸：
+	1、HW Mate20
+	2、HW Mate40Pro
+	3、iPxdAir2_WIFI
+	4、iphxne12Pro Max
+	更新1款机型实物图：
+	1、iphxneX_高通
+	更新2款机型网络备注：
+	1、iphxne12Pro
+	2、iphxne12
+[2021-07-15    Ver1.0.210715]
+	新增1款机型图纸：
+	1、HW MateXS
+	新增3款机型实物图：
+	1、iPxdAir3_4G
+	2、iPxdAir3_WIFI
+	3、荣YAO V20
+	更新3款机型实物图：
+	1、iPxdAir2_4G
+	2、iPxdmini5_4G
+	3、iPxdmini3_4G
+[2021-07-14    Ver1.0.210714]
+	新增6款机型图纸：
+	1、荣YAO V30_5G
+	2、小MI 8SE
+	3、小MI CC9
+	4、小MI 8探索
+	5、红MI K30_5G
+	6、HW 畅享20Pro
+	上传4款机型原理图：
+	1、小MI CC9
+	2、小MI 8SE
+	3、小MI 8探索
+	4、红MI K30_5G
+	更新3款机型实物图：
+	1、iPxd3
+	2、iPxdmini3_4G
+	3、iPxdmini2_4G
+	修复2款网络错误机型图纸：
+	1、iPxdAir_WIFI
+	2、iphxneXS Max
+[2021-07-13    Ver1.0.210713]
+	修复5款网络错误机型图纸：
+	1、HW P30Pro
+	2、HW Nova5Pro
+	3、iPxdAir2_4G
+	4、iPxdAir2_WIFI
+	5、iphxne7_高通
+	更新3款机型实物图：
+	1、iphxne8_Intel
+	2、iPxd2018(9.7)_WIFI
+	3、iPxdmini2_4G
+[2021-07-12    Ver1.0.210712]
+	修复2款网络错误机型图纸：
+	1、iphxne11Pro
+	2、iphxne11Pro Max
+[2021-07-10    Ver1.0.210710]
+	更新1款机型实物图：
+	1、iphxne8Plus_Intel
+[2021-07-09    Ver1.0.210709]
+	修复1款网络错误机型图纸：
+	1、HW P30
+	更新2款机型实物图：
+	1、iphxneSE(2020)
+	2、iphxneX_Intel
+[2021-07-08    Ver1.0.210708]
+	上传2款机型原理图：
+	1、红MI K30Pro_5G
+	2、iphxne12Pro Max
+	修复19款网络错误机型图纸：
+	1、HW Magic2
+	2、HW Mate10Pro
+	3、HW Mate10
+	4、HW Mate20Pro
+	5、HW Mate20
+	6、HW Mate30_4G
+	7、HW Mate30Pro_5G
+	8、HW MateRS
+	9、HW Nova3E
+	10、HW Nova3
+	11、HW Nova4
+	12、HW Nova6SE
+	13、HW Nova7Pro
+	14、HW Nova7SE
+	15、HW Nova7
+	16、HW P10
+	17、HW P40
+	18、HW 麦芒7
+	19、荣YAO 9X
+	上传4款机型实物图：
+	1、iPxdPro(9.7)_4G
+	2、iPxdmini2_4G
+	3、iPxdmini_WIFI
+	4、iPxdAir2_4G
+	更新2款机型网络备注：
+	1、iphxne12Pro
+	2、iphxne12
+[2021-07-07    Ver1.0.210707]
+	上传2款机型原理图：
+	1、iphxne12Pro
+	2、iphxne12
+	修复11款网络错误机型图纸：
+	1、荣YAO 10
+	2、荣YAO 30_5G
+	3、荣YAO Note10
+	4、荣YAO Play3
+	5、荣YAO V20
+	6、荣YAO V10
+	7、OPP A5
+	8、OPP A33
+	9、OPP A57
+	10、OPP FindX(2CC008-1)
+	11、OPP Reno
+	更新3款机型实物图：
+	1、iPxdmini5_4G
+	2、iphxne12Pro Max
+	3、iphxne12
+[2021-07-06    Ver1.0.210706]
+	上传36款机型原理图：
+	1、HW Magic2
+	2、HW Mate10Pro
+	3、HW Mate10
+	4、HW Mate20Pro
+	5、HW Mate20
+	6、HW MateRS
+	7、HW Nova3E
+	8、HW Nova4E
+	9、HW Nova4
+	10、HW Nova5Pro
+	11、HW Nova6_5G
+	12、HW Nova7Pro
+	13、HW Nova7SE
+	14、HW Nova7
+	15、HW P10
+	16、HW P30Pro
+	17、HW P30
+	18、HW 畅享9Plus
+	19、HW 畅享10Plus
+	20、HW 麦芒7
+	21、红MI 6A
+	22、红MI Note4X
+	23、红MI Note4
+	24、荣YAO 9X
+	25、荣YAO 10
+	26、荣YAO 20i版本1
+	27、荣YAO 20i版本2
+	28、荣YAO 20S
+	29、荣YAO 20青春
+	30、荣YAO 30_5G
+	31、荣YAO V10
+	32、荣YAO V20
+	33、荣YAO X10
+	34、小MI 10
+	35、小MI CC9Pro
+	36、小MI Max2
+[2021-07-03    Ver1.0.210703]
+	新增5款机型图纸：
+	1、红MI K30Pro_5G
+	2、HW 畅享9E
+	3、荣YAO 20i版本2
+	4、HW Mate40Pro
+	5、HW Mate30Pro_4G
+	修复11款网络错误机型图纸：
+	1、HW Nova5iPro
+	2、HW Nova4E
+	3、iphxne7_高通
+	4、iphxne8_Intel
+	5、iphxne8Plus_Intel
+	6、iphxne8Plus_高通
+	7、iphxne6S
+	8、iphxne6SPlus
+	9、iphxneXS
+	10、iphxneXS Max
+	11、iphxneXR
+[2021-06-25    	Ver1.0.210625]
+	新增1款机型图纸：
+	1、VIV X20A
+[2021-06-19    Ver1.0.210619]
+	新增6款机型图纸：
+	1、HW Mate30_5G
+	2、HW Mate30Pro_5G
+	3、荣YAO V40
+	4、小MI 11
+	5、小MI CC9Pro
+	6、SX F9000折叠
+[2021-05-29    Ver1.0.210529]
+	新增3款机型图纸：
+	1、HW 畅享10Plus
+	2、荣YAO 30_5G
+	3、HW P40
+[2021-05-22    Ver1.0.210522]
+	新增5款机型图纸：
+	1、VIV X50
+	2、VIV X50Pro
+	3、VIV Y75
+	4、HW Magic2
+	5、小MI 10青春
+[2021-04-30    Ver1.0.210429]
+		新增图纸44个如下：
+		iphxne11Pro尾插
+		iphxne11Pro尾插AB
+		iphxne11Pro Max尾插
+		iphxne11Pro Max尾插AB
+		iphxne12Pro Max主板走线AB
+		iphxneXS Max主板走线
+		iphxneXS Max主板走线AB
+		iphxne12Pro主板走线
+		iphxne12Pro主板走线AB
+		iphxne12主板走线
+		iphxne12主板走线AB
+		iphxne12Mini主板走线AB
+		iphxne8_Intel主板走线AB
+		iphxne11主板走线AB
+		iphxne8Plus_Intel主板走线AB
+		iphxneSE(2020)主板走线AB
+		iphxneXR主板走线AB
+		iPxd2020(10.2)_WIFI版主板走线AB
+		HW MateRS主板走线
+		HW MateRS主板走线AB
+		HW Nova6SE主板走线
+		HW Nova6SE主板走线AB
+		HW Nova8主板走线
+		HW Nova8主板走线AB
+		HW Mate20主板走线
+		HW Mate20主板走线AB
+		HW Nova6_5G版主板走线
+		HW Nova6_5G版主板走线AB
+		HW Nova7主板走线
+		HW Nova7主板走线AB
+		HW Nova7Pro主板走线
+		HW Nova7Pro主板走线AB
+		荣YAO X10主板走线
+		荣YAO X10主板走线AB
+		荣YAO 20青春主板走线
+		荣YAO 20青春主板走线AB
+		荣YAO 9X主板走线
+		荣YAO 9X主板走线AB
+		小MI 10主板走线
+		小MI 10主板走线AB
+		VIV X30主板
+		VIV X30主板AB
+		VIV X23主板
+		VIV X23主板AB
+[2021-04-17    Ver1.0.210417]
+	1、新增HW Nova5iPro主板走线（含AB面合并）
+	2、新增HW Nova5Z主板走线（含AB面合并）
+	3、新增荣YAO 20S主板走线（含AB面合并）
+[2021-04-10    Ver1.0.210410]
+	1、 新增iphxne11Pro主板走线（含AB面合并）
+	2、 新增iphxne11Pro Max主板走线（含AB面合并）
+	3、 新增iphxneX_高通主板走线（含AB面合并）
+	4、 新增iphxneX_Intel主板走线（含AB面合并）
+	5、 新增VIV X27主板（含AB面合并）
+	6、 新增VIV Xplay5主板（含AB面合并）
+[2021-04-02    Ver1.0.210402]
+	1、新增 HW P30主板走线
+	2、新增荣YAO 20i版本1主板走线
+	3、新增HW Nova5Pro主板
+	4、新增HW Mate30主板
+	5、新增ipxd 2020主板
+[2021-03-16    Ver1.0.210313]
+	1、新增iphxne12Mini主板；
+	2、新增iphxne12Pro Max主板走线；
+	3、新增iphxneSE(2020)主板走线。
+[2021-02-01    Ver1.0.210122]
+	1、更新 iphxne8Plus_Intel主板 数据(包括点位图、中间层、走线、及覆铜)；
+	2、更新 iphxne8_Intel主板        数据(包括点位图、中间层、走线、及覆铜)。
+[2021-01-22    Ver1.0.210122]
+	维修导图新增文档17个
+[2021-01-11    Ver1.0.210111]
+	维修导图新增文档18个
+[2021-01-07    Ver1.0.210107]
+	最新维修导图115个
+[2020-12-31    Ver1.0.201231]
+	新增主板点位图
+	01、iphxne12Pro主板
+	02、iphxne12Pro Max主板
+	03、HW Nova4E主板
+	04、OPP A5主板
+	05、OPP R9S主板
+	06、OPP A57主板
+	07、OPP A33主板
+	08、OPP R9Plus主板
+[2020-12-11    Ver1.0.201211]
+	新增主板点位图
+	01、红MI Note4主板
+	02、HW Mate10主板
+	03、HW Nova3主板
+	04、HW Nova4主板
+	05、OPP R9主板
+	新增配件点位图
+	01、iphxne11Pro Max红外线
+	02、iphxne11红外线
+	03、iphxne11前置摄像头
+	04、iphxneXS Max红外线
+	05、iphxneXS Max前置摄像头
+	06、iphxneXS Max点阵投影
+	07、iphxneXS Max音量排线
+	08、iphxneXS红外线
+	09、iphxneXS前置摄像头
+	10、iphxneXR红外线
+	11、iphxneXR前置摄像头
+	12、iphxneX_高通红外线
+	13、iphxneX_高通前置摄像头
+	14、iphxneX_高通音量排线
+	15、iphxneX_高通开机排线
+	16、iphxne11主板

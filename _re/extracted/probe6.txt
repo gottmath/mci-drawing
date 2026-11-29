@@ -1,0 +1,52 @@
+entries where low(hash)==name len: 63558
+0x00a00001 hash=0x3f227222 len=34 name='ा屡f̀䤀䅄桔\uedde㿚ᩨᡑ\uf000곯얒ᝁ䌷孂₩ꂄ䭫蜧ₐ㤸સ他ㄕ됡띃ႄℂꌁ\ueb4b拢傗'
+0x00a00003 hash=0x093e3f22 len=34 name='屡f̀䤀䅄桔\uedde㿚ᩨᡑ\uf000곯얒ᝁ䌷孂₩ꂄ䭫蜧ₐ㤸સ他ㄕ됡띃ႄℂꌁ\ueb4b拢傗ተ'
+0x00a00018 hash=0x0018511a len=26 name='\ueff0銬䇅㜗䉃\ua95b萠殠❋邇㠠령혊ᕎℱ䎴蒷Ȑġ䮣\ue2eb面灐ℒꋠ瘈'
+0x00a0001a hash=0xeff00018 len=24 name='銬䇅㜗䉃\ua95b萠殠❋邇㠠령혊ᕎℱ䎴蒷Ȑġ䮣\ue2eb面灐ℒꋠ'
+0x00a00022 hash=0x42433717 len=23 name='\ua95b萠殠❋邇㠠령혊ᕎℱ䎴蒷Ȑġ䮣\ue2eb面灐ℒꋠ瘈㜐튧'
+0x00a00028 hash=0x6ba08420 len=32 name='❋邇㠠령혊ᕎℱ䎴蒷Ȑġ䮣\ue2eb面灐ℒꋠ瘈㜐튧Ꜫ҂垊믏觞眩瞏：䞼\uef29私ෞ'
+0x00a00034 hash=0x154ed60a len=10 name='ℱ䎴蒷Ȑġ䮣\ue2eb面灐ℒ'
+0x00a0003e hash=0x01210210 len=16 name='䮣\ue2eb面灐ℒꋠ瘈㜐튧Ꜫ҂垊믏觞眩瞏'
+0x00a0004a hash=0xa2e02112 len=18 name='瘈㜐튧Ꜫ҂垊믏觞眩瞏：䞼\uef29私ෞ\uf3f7箻\uef77'
+0x00a0004e hash=0x37107608 len= 8 name='튧Ꜫ҂垊믏觞眩瞏'
+0x00a0006b hash=0xbbf3f70d len=13 name='睻黯쟟닉됌㜚᭧雗痺偪ዜ베踌'
+0x00a00084 hash=0x0cbca012 len=18 name='抎歆䇜᧥\ue6fb\ue862ꊂزទ땁Ꮨᐃ鴗䢺⠈裏蝘邩'
+0x00a00099 hash=0xd8b54117 len=23 name='᜔̓몝ࡈ켨墈ꦇ䦐炳㖚膇灐갞쳃倘ꌋ䦑␈ﬡ\ue0b0匄䨾\uf7ca'
+0x00a0009d hash=0x17140313 len=19 name='몝ࡈ켨墈ꦇ䦐炳㖚膇灐갞쳃倘ꌋ䦑␈ﬡ\ue0b0匄'
+0x00a0009e hash=0x9d171403 len= 3 name='䢺⠈裏'
+0x00a0009f hash=0xba9d1714 len=20 name='ࡈ켨墈ꦇ䦐炳㖚膇灐갞쳃倘ꌋ䦑␈ﬡ\ue0b0匄䨾\uf7ca'
+0x00a000a0 hash=0x48ba9d17 len=23 name='⠈裏蝘邩덉驰蜵傁Ṱ쎬ᣌ\u0b50醣ࡉℤ냻Ӡ㹓쩊ퟷ나䭿풒'
+0x00a000a4 hash=0x88cf2808 len= 8 name='蝘邩덉驰蜵傁Ṱ쎬'
+0x00a000b5 hash=0xccc3ac1e len=30 name='倘ꌋ䦑␈ﬡ\ue0b0匄䨾\uf7ca飗羰鉋ᇔꄄ滞ஷ傡毨媵樝놐ᤆ耛쎏ꛐ㿀춚䟦잏譳'
+0x00a000b9 hash=0xa30b5018 len=24 name='䦑␈ﬡ\ue0b0匄䨾\uf7ca飗羰鉋ᇔꄄ滞ஷ傡毨媵樝놐ᤆ耛쎏ꛐ㿀'
+0x00a000bb hash=0x4991a30b len=11 name='␈ﬡ\ue0b0匄䨾\uf7ca飗羰鉋ᇔꄄ'
+0x00a000bf hash=0xfb212408 len= 8 name='\ue0b0匄䨾\uf7ca飗羰鉋ᇔ'
+0x00a000c5 hash=0x4a3e5304 len= 4 name='\uf7ca飗羰鉋'
+0x00a000d2 hash=0xdea10411 len=17 name='띮ꄋ\ue850땫ᵚ遪ڱᬙ辀탃삦騿\ue6cd轇珇₋ך'
+0x00a000d3 hash=0x6edea104 len= 4 name='ஷ傡毨媵'
+0x00a000d8 hash=0xe850a10b len=11 name='땫ᵚ遪ڱᬙ辀탃삦騿\ue6cd轇'
+0x00a000e3 hash=0x801b1906 len= 6 name='쎏ꛐ㿀춚䟦잏'
+0x00a000f7 hash=0x6ff28d05 len= 5 name='୴ཡ\ud7ad緫륲'
+0x00a0010d hash=0xdd175403 len= 3 name='顒磚ﾞ'
+0x00a0012e hash=0x17548908 len= 8 name='䫝磘︼뎹\uf3b3톪ﱨ2'
+0x00a00131 hash=0xd84add17 len=23 name='㱸맾뎳ꫳ棑㋼甀昝䰥\uf56dﵺ\ueedd\ueeee⦗樢⋖姚왖茆셁덦馽⌢'
+0x00a00133 hash=0x3c78d84a len=74 name='맾뎳ꫳ棑㋼甀昝䰥\uf56dﵺ\ueedd\ueeee⦗樢⋖姚왖茆셁덦馽⌢\ue883∞垓䓂ﱑ녮幘遪\ue611귚匇籯즓˴覃꽨ᥜಛᰉ퓷ጀ恉ハ裐㘤눫㫱\ue7b1쐈蘰谱ౡᡣﻃ䱏궙⩀芕\ue3e3뉣滛糊獳쨃\u058c솂夠饌䉩傡쎀䏃'
+0x00a00143 hash=0x4c25661d len=29 name='\uf56dﵺ\ueedd\ueeee⦗樢⋖姚왖茆셁덦馽⌢\ue883∞垓䓂ﱑ녮幘遪\ue611귚匇籯즓˴覃'
+0x00a00145 hash=0xf56d4c25 len=37 name='ﵺ\ueedd\ueeee⦗樢⋖姚왖茆셁덦馽⌢\ue883∞垓䓂ﱑ녮幘遪\ue611귚匇籯즓˴覃꽨ᥜಛᰉ퓷ጀ恉ハ裐'
+0x00a00151 hash=0x22d66a22 len=34 name='姚왖茆셁덦馽⌢\ue883∞垓䓂ﱑ녮幘遪\ue611귚匇籯즓˴覃꽨ᥜಛᰉ퓷ጀ恉ハ裐㘤눫㫱'
+0x00a00159 hash=0xc1418306 len= 6 name='덦馽⌢\ue883∞垓'
+0x00a00161 hash=0xe8832322 len=34 name='∞垓䓂ﱑ녮幘遪\ue611귚匇籯즓˴覃꽨ᥜಛᰉ퓷ጀ恉ハ裐㘤눫㫱\ue7b1쐈蘰谱ౡᡣﻃ䱏'
+0x00a00165 hash=0x5793221e len=30 name='䓂ﱑ녮幘遪\ue611귚匇籯즓˴覃꽨ᥜಛᰉ퓷ጀ恉ハ裐㘤눫㫱\ue7b1쐈蘰谱ౡᡣ'
+0x00a00173 hash=0xaddae611 len=17 name='匇籯즓˴覃꽨ᥜಛᰉ퓷ጀ恉ハ裐㘤눫㫱'
+0x00a00177 hash=0x7c6f5307 len= 7 name='즓˴覃꽨ᥜಛᰉ'
+
+--- dump backwards around first sample region 0xa35d80-0xa35e10 ---
+00a35d80  c3 d7 00 6c 00 6f 00 67 00 69 00 6e 00 5f 00 64  ...l.o.g.i.n._.d
+00a35d90  00 69 00 61 00 6c 00 6f 00 67 00 11 0b dc 88 64  .i.a.l.o.g.....d
+00a35da0  00 6d 00 69 00 63 00 72 00 6f 00 73 00 63 00 6f  .m.i.c.r.o.s.c.o
+00a35db0  00 70 00 79 00 5f 00 77 00 69 00 64 00 67 00 65  .p.y._.w.i.d.g.e
+00a35dc0  00 74 00 0d 00 fe d7 75 00 66 00 75 00 6e 00 5f  .t.....u.f.u.n._
+00a35dd0  00 61 00 72 00 65 00 61 00 5f 00 70 00 61 00 67  .a.r.e.a._.p.a.g
+00a35de0  00 65 00 0b 06 0d 1a 24 00 62 00 6f 00 64 00 79  .e.....$.b.o.d.y
+00a35df0  00 5f 00 77 00 69 00 64 00 67 00 65 00 74 00 08  ._.w.i.d.g.e.t..
+00a35e00  06 65 d9 ed 00 74 00 6f 00 70 00 5f 00 66 00 6f  .e...t.o.p._.f.o

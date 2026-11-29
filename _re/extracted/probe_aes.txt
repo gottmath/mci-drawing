@@ -1,0 +1,12 @@
+candidate keys: 739
+hits: 0
+
+--- repeating-XOR derived-key check on all jars ---
+BUS2MM4.jar key4 0bf85b79 decoded16 50 4b 03 04 eb bf 1b d6 1d 65 2f fe 86 75 08 86
+CD012MM4.jar key4 061e063d decoded16 50 4b 03 04 2d 83 e1 bb dc dd 7f b9 70 96 b8 82
+MBC2MM4.jar key4 82d31981 decoded16 50 4b 03 04 c6 07 f0 a6 87 4f 58 23 98 44 5f f9
+carHelp2MM4.jar key4 db56e3a6 decoded16 50 4b 03 04 51 c5 d4 b3 9d 56 da 0d 5c 88 23 d6
+hdmq2MM4.jar key4 75e4a4e5 decoded16 50 4b 03 04 95 a3 05 27 0c a1 2a de 56 c4 99 eb
+lang2MM4.jar key4 9bb475aa decoded16 50 4b 03 04 10 c6 49 34 a1 24 ed 61 5a 33 61 46
+mp2MM4.jar key4 835cb1c2 decoded16 50 4b 03 04 aa 23 c1 2e 72 c2 67 e7 6d b9 de d6
+pinR.jar key4 e8af809a decoded16 50 4b 03 04 da 3d 71 7f 1d 10 d0 0a 21 9b e8 7c

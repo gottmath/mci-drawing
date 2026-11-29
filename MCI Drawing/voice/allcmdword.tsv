@@ -1,0 +1,346 @@
+语义标签	命令词	英文	俄文	命令词类型
+1	小艾小艾	Hello, Aisha	Привет, Аиша	唤醒词
+2	连接电源	Connect power	Подключите питание	命令词
+3	断开电源	Disconnect power	Отключите питание	命令词
+4	连接风枪	Connect hot air rework station	Подключите термовоздушной станции	命令词
+5	断开风枪	Disconnect hot air rework station	Отключите термовоздушной станции	命令词
+6	连接焊台	Connect soldering station	Подключите паяльную станцию	命令词
+7	断开焊台	Disconnect soldering station	Отключите паяльную станцию	命令词
+8	芝麻开门	Open sesame	Откройся, сезам	命令词
+9	芝麻风枪	Sesame hot air rework station	Сезам термовоздушной станции	命令词
+10	芝麻焊台	Sesame soldering station	Сезам паяльная станция	命令词
+11	芝麻电源	Sesame power 	Сезам питание	命令词
+12	连接吸烟仪	Connect fume extractor	Подключить вытяжку дыма	命令词
+13	断开吸烟仪	Disconnect fume extractor	Отключить вытяжку дыма	命令词
+14	音量增大	Volume up	Громкость вверх	命令词
+15	增大音量	Increase volume	Увеличить громкость	命令词
+16	音量减小	Volume down	Громкость вниз	命令词
+17	减小音量	Decrease volume	Уменьшить громкость	命令词
+18	音量一	Volume one	Громкость первый	命令词
+19	音量二	Volume two	Громкость второй	命令词
+20	音量三	Volume three	Громкость третий	命令词
+21	音量四	Volume four	Громкость четвертый	命令词
+22	音量五	Volume five	Громкость пятый	命令词
+23	音量六	Volume six	Громкость шестой	命令词
+24	音量七	Volume seven	Громкость седьмой	命令词
+25	休眠两分钟	Standby two minutes	Сон две минуты	命令词
+26	休眠五分钟	Standby five minutes	Сон пять минут	命令词
+27	间隔一分钟	One minute spacing	Интервал в одну минуту	命令词
+28	间隔两分钟	Two minutes spacing	Разница в две минуты	命令词
+29	间隔三分钟	Three minutes spacing	Разницей в три минуты	命令词
+30	间隔四分钟	Four minutes spacing	Разница в четыре минуты	命令词
+31	间隔五分钟	Five minutes spacing	Разница в пять минут	命令词
+32	打开按键音	Key tone ON	Звук клавиш  ВКЛ	命令词
+33	关闭按键音	Key tone OFF	Звук клавиш ВЫКЛ	命令词
+34	打开语音播报	Voice broadcast ON	Включить голосовую трансляцию	命令词
+35	关闭语音播报	Voice broadcast OFF	Отключить голосовое вещание	命令词
+36	清除所有设备	Clear all devices	Стереть все устройства	命令词
+37	断开本设备	Disconnect this device	Отключить это устройство	命令词
+51	系统设置	System settings	Настройки системы	命令词
+52	深色模式	Dark mode	Темный режим	命令词
+53	浅色模式	Light mode	Светлый режим	命令词
+54	打开声音	Sound ON	Звук ВКЛ	命令词
+55	关闭声音	Sound OFF	Звук ВЫКЛ	命令词
+56	切换中文	Switch to Chinese	Переключить на китайский язык	命令词
+57	切换英文	Switch to English	Переключить на английский язык	命令词
+58	切换俄文	Switch to Russian	Переключить на русский язык	命令词
+59	检查更新	Check update	Проверить обновление	命令词
+60	下载更新	Download update	Загрузить обновление	命令词
+61	确定	Confirm	Подтвердить	命令词
+62	取消	Cancel	Отменить	命令词
+63	还原出厂	Reset	Сбросить	命令词
+64	M一通道	M one channel	M один канал	命令词
+65	M二通道	M two channel	M два канал	命令词
+66	M三通道	M three channel	M три канал	命令词
+67	保存	Save	Cохранять	命令词
+68	曲线界面	Curve interface	Кривая интерфейс	命令词
+69	数字界面	Digital interface	Цифровой интерфейс	命令词
+70	解除锁定	Unlock	Разблокировать	命令词
+71	打开网络	Network ON	Сеть ВКЛ	命令词
+72	关闭网络	Network OFF	Сеть ВЫКЛ	命令词
+73	主界面	Home	Главная	命令词
+74	下一项	Next	Далее	命令词
+80	极速模式	Top speed mode	Турбо режим	命令词
+81	标准模式	Standard mode	Стандартный режим	命令词
+82	柔和模式	Soft mode	Мягкий режим	命令词
+83	强制加热	Force heating 	Принудительный нагрев	命令词
+84	连续加热	Continuous heating	Постоянный нагрев	命令词
+85	冷风模式	Cold air mode	Режим холодного воздуха	命令词
+86	连续冷风	Continuous cold air	Постоянный холодный ветер	命令词
+87	停止加热	Stop heating	Остановить отопление	命令词
+88	分段拆焊	Segment Dismantle	Распайка сегментов	命令词
+89	曲线拆焊	Curve Dismantle	Распайка кривая 	命令词
+90	休眠风速	Standby wind speed	Сон скорость ветра	命令词
+91	切换用户一	Switch to user one	Переключение на пользователя один	命令词
+92	切换用户二	Switch to user two	Переключение на пользователя два	命令词
+93	切换用户三	Switch to user three	Переключение на пользователя три	命令词
+94	拆卸C批优	Remove Central Processing Unit	Удаление центрального процессора	命令词
+95	安装C批优	Install Central Processing Unit	Установка центрального процессора	命令词
+96	拆安卓字库	Remove Android Hard Disk	Удаление жесткого диска Android	命令词
+97	爱凤除胶	iPhone glue cleaning	Очистка клея iPhone	命令词
+98	拆主板座子	Remove main board socket	Снимите разъем основной платы	命令词
+100	左边通道	Left channel	Левый канал	命令词
+101	右边通道	Right channel	Правый канал	命令词
+102	温度补偿	Temperature compensation	Температурная компенсация	命令词
+103	打开补偿	Compensation ON	Компенсация ВКЛ	命令词
+104	关闭补偿	Compensation OFF	Компенсация ВЫКЛ	命令词
+105	休眠温度	Standby temperature	Сон температура	命令词
+106	打开休眠	Standby ON	Сон ВКЛ	命令词
+107	关闭休眠	Standby OFF	Сон ВЫКЛ	命令词
+108	休眠十秒	Standby ten seconds	Сон десять секунд	命令词
+109	休眠三十秒	Standby thirty seconds	Сон тридцать секунд	命令词
+110	休眠一分钟	Standby one minute	Сон одна минута	命令词
+111	五分钟	Five minutes	Пять минут	命令词
+112	十分钟	Ten minutes	Десять минут	命令词
+113	三十分钟	Thirty minutes	Тридцать минут	命令词
+114	六十分钟	Sixty minutes	Шестьдесят минут	命令词
+115	打开休眠延迟	Standby delay ON	Сон задержка ВКЛ	命令词
+116	关闭休眠延迟	Standby delay OFF	Сон задержка ВЫКЛ	命令词
+117	华氏度	Fahrenheit	Фаренгейт	命令词
+118	摄氏度	Celsius	Цельсия	命令词
+119	打开屏保	Screen saver ON	Заставка экрана ВКЛ	命令词
+120	关闭屏保	Screen saver OFF	Заставка экрана ВЫКЛ	命令词
+121	打开检测	Detection ON	Обнаружение ВКЛ	命令词
+122	关闭检测	Detection OFF	Обнаружение ВЫКЛ	命令词
+123	打开安全保护	Security ON	Безопасность ВКЛ	命令词
+124	关闭安全保护	Security OFF	Безопасность ВЫКЛ	命令词
+125	还原温度	Reset temperature	Сбросить температуру	命令词
+126	还原语言	Reset language	Сбросить язык	命令词
+130	打开DC输出	DC output ON	Выход постоянного тока ВКЛ	命令词
+131	启动DC输出	Start DC output	Запуск выхода постоянного тока	命令词
+132	打开一键开机	One key boot ON	Одна клавиша загрузки ВКЛ	命令词
+133	启动一键开机	Start one key boot	Запуск одной клавиши загрузки	命令词
+134	预览界面	Preview interface	Предварительный просмотр	命令词
+135	快充界面	Fast charge interface	Быстрая зарядка	命令词
+136	打开短路修复	Short circuit ON	Короткое замыкание ВКЛ	命令词
+137	启动短路修复	Start short circuit	Начать короткое замыкание	命令词
+138	恒流模式	Constant current mode	Режим постоянного тока	命令词
+139	恒压模式	Constant voltage mode	Режим постоянного напряжения	命令词
+140	C口曲线	C port curve	Кривая порта C	命令词
+141	A口曲线	A port curve	Кривая порта A	命令词
+142	量程三百毫安	Range three hundred milli ampere	Диапазон триста миллиампер	命令词
+143	量程二安	Range two ampere	Диапазон два ампера	命令词
+144	量程三安	Range three ampere	Диапазон три ампера	命令词
+145	量程五安	Range five ampere	Диапазон пять ампер	命令词
+146	量程八安	Range eight ampere	Диапазон восемь ампер	命令词
+147	电流清零	Current clear	Текущая очистка	命令词
+148	指针界面	Pointer interface	Интерфейс указателя	命令词
+149	关闭输出	Output OFF	Выход ВЫКЛ	命令词
+151	八十度	Eighty degree	Восемьдесят градусов	命令词
+152	八十五度	Eighty five degree	Восемьдесят пять градусов	命令词
+153	九十度	Ninety degree	Девяносто градусов	命令词
+154	九十五度	Ninety five degree	Девяносто пять градусов	命令词
+155	一百度	One hundred degree	Сто градусов	命令词
+156	一百零五度	One hundred and five degree	Сто пять градусов	命令词
+157	一百一十度	One hundred and ten degree	Сто десять градусов	命令词
+158	一百一十五度	One hundred and fifteen degree	Сто пятнадцать градусов	命令词
+159	一百二十度	One hundred and twenty degree	Сто двадцать градусов	命令词
+160	一百二十五度	One hundred and twenty five degree	Сто двадцать пять градусов	命令词
+161	一百三十度	One hundred and thirty degree	Сто тридцать градусов	命令词
+162	一百三十五度	One hundred and thirty five degree	Сто тридцать пять градусов	命令词
+163	一百四十度	One hundred and fourty degree	Сто сорок градусов	命令词
+164	一百四十五度	One hundred and fourty five degree	Сто сорок пять градусов	命令词
+165	一百五十度	One hundred and fifty degree	Сто пятьдесят градусов	命令词
+166	一百五十五度	One hundred and fifty five degree	Сто пятьдесят пять градусов	命令词
+167	一百六十度	One hundred and sixty degree	Сто шестьдесят градусов	命令词
+168	一百六十五度	One hundred and sixty five degree	Сто шестьдесят пять градусов	命令词
+169	一百七十度	One hundred and seventy degree	Сто семьдесят градусов	命令词
+170	一百七十五度	One hundred and seventy five degree	Сто семьдесят пять градусов	命令词
+171	一百八十度	One hundred and eighty degree	Сто восемьдесят градусов	命令词
+172	一百八十五度	One hundred and eighty five degree	Сто восемьдесят пять градусов	命令词
+173	一百九十度	One hundred and ninety degree	Сто девяносто градусов	命令词
+174	一百九十五度	One hundred and ninety five degree	Сто девяносто пять градусов	命令词
+175	两百度	Two hundred degree	Двести градусов	命令词
+176	二百零五度	Two hundred and five degree	Двести пять градусов	命令词
+177	二百一十度	Two hundred and ten degree	Двести десять градусов	命令词
+178	二百一十五度	Two hundred and fifteen degree	Двести пятнадцать градусов	命令词
+179	二百二十度	Two hundred and twenty degree	Двести двадцать градусов	命令词
+180	二百二十五度	Two hundred and twenty five degree	Двести двадцать пять градусов	命令词
+181	二百三十度	Two hundred and thirty degree	Двести тридцать градусов	命令词
+182	二百三十五度	Two hundred and thirty five degree	Двести тридцать пять градусов	命令词
+183	二百四十度	Two hundred and fourty degree	Двести сорок градусов	命令词
+184	二百四十五度	Two hundred and fourty five degree	Двести сорок пять градусов	命令词
+185	二百五十度	Two hundred and fifty degree	Двести пятьдесят градусов	命令词
+186	二百五十五度	Two hundred and fifty five degree	Двести пятьдесят пять градусов	命令词
+187	二百六十度	Two hundred and sixty degree	Двести шестьдесят градусов	命令词
+188	二百六十五度	Two hundred and sixty five degree	Двести шестьдесят пять градусов	命令词
+189	二百七十度	Two hundred and seventy degree	Двести семьдесят градусов	命令词
+190	二百七十五度	Two hundred and seventy five degree	Двести семьдесят пять градусов	命令词
+191	二百八十度	Two hundred and eighty degree	Двести восемьдесят градусов	命令词
+192	二百八十五度	Two hundred and eighty five degree	Двести восемьдесят пять градусов	命令词
+193	二百九十度	Two hundred and ninety degree	Двести девяносто градусов	命令词
+194	二百九十五度	Two hundred and ninety five degree	Двести девяносто пять градусов	命令词
+195	三百度	Three hundred degree	Триста градусов	命令词
+196	三百零五度	Three hundred and five degree	Триста пять градусов	命令词
+197	三百一十度	Three hundred and ten degree	Триста десять градусов	命令词
+198	三百一十五度	Three hundred and fifteen degree	Триста пятнадцать градусов	命令词
+199	三百二十度	Three hundred and twenty degree	Триста двадцать градусов	命令词
+200	三百二十五度	Three hundred and twenty five degree	Триста двадцать пять градусов	命令词
+201	三百三十度	Three hundred and thirty degree	Триста тридцать градусов	命令词
+202	三百三十五度	Three hundred and thirty five degree	Триста тридцать пять градусов	命令词
+203	三百四十度	Three hundred and fourty degree	Триста сорок градус	命令词
+204	三百四十五度	Three hundred and fourty five degree	Триста сорок пять градус	命令词
+205	三百五十度	Three hundred and fifty degree	Триста пятьдесят градус	命令词
+206	三百五十五度	Three hundred and fifty five degree	Триста пятьдесят пять градус	命令词
+207	三百六十度	Three hundred and sixty degree	Триста шестьдесят градус	命令词
+208	三百六十五度	Three hundred and sixty five degree	Триста шестьдесят пять градус	命令词
+209	三百七十度	Three hundred and seventy degree	Триста семьдесят градус	命令词
+210	三百七十五度	Three hundred and seventy five degree	Триста семьдесят пять градус	命令词
+211	三百八十度	Three hundred and eighty degree	Триста восемьдесят градус	命令词
+212	三百八十五度	Three hundred and eighty five degree	Триста восемьдесят пять градус	命令词
+213	三百九十度	Three hundred and ninety degree	Триста девяносто градус	命令词
+214	三百九十五度	Three hundred and ninety five degree	Триста девяносто пять градус	命令词
+215	四百度	Four hundred degree	Четыреста градус	命令词
+216	四百零五度	Four hundred and five degree	Четыреста пять градус	命令词
+217	四百一十度	Four hundred and ten degree	Четыреста десять градус	命令词
+218	四百一十五度	Four hundred and fifteen degree	Четыреста пятнадцать градус	命令词
+219	四百二十度	Four hundred and twenty degree	Четыреста двадцать градус	命令词
+220	四百二十五度	Four hundred and twenty five degree	Четыреста двадцать пять градус	命令词
+221	四百三十度	Four hundred and thirty degree	Четыреста тридцать градус	命令词
+222	四百三十五度	Four hundred and thirty five degree	Четыреста тридцать пять градус	命令词
+223	四百四十度	Four hundred and fourty degree	Четыреста сорок градус	命令词
+224	四百四十五度	Four hundred and fourty five degree	Четыреста сорок пять градус	命令词
+225	四百五十度	Four hundred and fifty degree	Четыреста пятьдесят градус	命令词
+351	提高一度	Add one degree	Добавьте один градус	命令词
+352	提高两度	Add two degree	Добавьте два градуса	命令词
+353	提高五度	Add five degree	Добавьте пять градусов	命令词
+354	提高十度	Add ten degree	Добавьте десять градусов	命令词
+355	提高二十度	Add twenty degree	Добавьте двадцать градусов	命令词
+356	提高五十度	Add fifty degree	Добавьте пятьдесят градусов	命令词
+357	降低一度	Minus one degree	Минус один градус	命令词
+358	降低两度	Minus two degree	Минус два градуса	命令词
+359	降低五度	Minus five degree	Минус пяти градусов	命令词
+360	降低十度	Minus ten degree	Минус десяти градусов	命令词
+361	降低二十度	Minus twenty degree	Минус двадцать градусов	命令词
+362	降低五十度	Minus fifty degree	Минус пятьдесят градусов	命令词
+401	风速十五	Wind speed fifteen	Скорость ветра пятнадцать	命令词
+402	风速二十	Wind speed twenty	Скорость ветра двадцать	命令词
+403	风速二十五	Wind speed twenty five	Скорость ветра двадцать пять.	命令词
+404	风速三十	Wind speed thirty	Скорость ветра тридцать	命令词
+405	风速三十五	Wind speed thirty five	Скорость ветра тридцать пять.	命令词
+406	风速四十	Wind speed fourty	Скорость ветра сорок	命令词
+407	风速四十五	Wind speed fourty five	Скорость ветра сорок пять.	命令词
+408	风速五十	Wind speed fifty	Скорость ветра пятьдесят	命令词
+409	风速五十五	Wind speed fifty five	Скорость ветра пятьдесят пять.	命令词
+410	风速六十	Wind speed sixty	Скорость ветра шестьдесят	命令词
+411	风速六十五	Wind speed sixty five	Скорость ветра шестьдесят пять.	命令词
+412	风速七十	Wind speed seventy	Скорость ветра семьдесят	命令词
+413	风速七十五	Wind speed seventy five	Скорость ветра семьдесят пять.	命令词
+414	风速八十	Wind speed eighty	Скорость ветра восемьдесят	命令词
+415	风速八十五	Wind speed eighty five	Скорость ветра восемьдесят пять	命令词
+416	风速九十	Wind speed ninety	Скорость ветра девяносто	命令词
+417	风速九十五	Wind speed ninety five	Скорость ветра девяносто пять.	命令词
+418	风速一百	Wind speed one hundred	Скорость ветра сто	命令词
+419	风速一百零五	Wind speed one hundred and five	Скорость ветра сто пять	命令词
+420	风速一百一十	Wind speed one hundred and ten	Скорость ветра сто десять	命令词
+421	风速一百一十五	Wind speed one hundred and fifteen	Скорость ветра сто пятнадцать	命令词
+422	风速一百二十	Wind speed one hundred and twenty	Скорость ветра сто двадцать	命令词
+423	风速一百二十五	Wind speed one hundred and twenty five	Скорость ветра сто двадцать пять	命令词
+424	风速一百三十	Wind speed one hundred and thirty	Скорость ветра сто тридцать	命令词
+425	风速一百三十五	Wind speed one hundred and thirty five	Скорость ветра сто тридцать пять.	命令词
+426	风速一百四十	Wind speed one hundred and fourty	Скорость ветра сто сорок	命令词
+427	风速一百四十五	Wind speed one hundred and fourty five	Скорость ветра сто сорок пять.	命令词
+428	风速一百五十	Wind speed one hundred and fifty	Скорость ветра сто пятьдесят	命令词
+429	风速十	Wind speed ten	Скорость ветра десять	命令词
+501	风速加一	Wind speed add one	Скорость ветра плюс один	命令词
+502	风速加二	Wind speed add two	Скорость ветра плюс два	命令词
+503	风速加五	Wind speed add five	Скорость ветра плюс пять.	命令词
+504	风速加十	Wind speed add ten	Скорость ветра плюс десять	命令词
+505	风速减一	Wind speed minus one	Скорость ветра минус один	命令词
+506	风速减二	Wind speed minus two	Скорость ветра минус два	命令词
+507	风速减五	Wind speed minus five	Скорость ветра минус пять	命令词
+508	风速减十	Wind speed minus ten	Скорость ветра минус десять	命令词
+700	四点二伏	Four point two volt	Четыре целых две десятых вольта	命令词
+701	四点五伏	Four point five volt	Четыре целых пять десятых вольта	命令词
+702	一伏	One volt	Один вольт	命令词
+703	二伏	Two volt	Два вольта	命令词
+704	三伏	Three volt	Три вольта	命令词
+705	四伏	Four volt	Четыре вольта	命令词
+706	五伏	Five volt	Пять вольт	命令词
+707	六伏	Six volt	Шесть вольт	命令词
+708	七伏	Seven volt	Семь вольт	命令词
+709	八伏	Eight volt	Восемь вольт	命令词
+710	九伏	Nine volt	Девять вольт	命令词
+711	十伏	Ten volt	Десять вольт	命令词
+712	十一伏	Eleven volt	Одиннадцать вольт	命令词
+713	十二伏	Twelve volt	Двенадцать вольт	命令词
+714	十三伏	Thirteen volt	Тринадцать вольт	命令词
+715	十四伏	Fourteen volt	Четырнадцать вольт	命令词
+716	十五伏	Fifteen volt	Пятнадцать вольт	命令词
+717	十六伏	Sixteen volt	Шестнадцать вольт	命令词
+718	十七伏	Seventeen volt	Семнадцать вольт	命令词
+719	十八伏	Eighteen volt	Восемнадцать вольт	命令词
+720	十九伏	Nineteen volt	Девятнадцать вольт	命令词
+721	二十伏	Twenty volt	Двадцать вольт	命令词
+722	二十一伏	Twenty one volt	Двадцать один вольт	命令词
+723	二十二伏	Twenty two volt	Двадцать два вольта	命令词
+724	二十三伏	Twenty three volt	Двадцать три вольта	命令词
+725	二十四伏	Twenty four volt	Двадцать четыре вольта	命令词
+726	二十五伏	Twenty five volt	Двадцать пять вольт	命令词
+727	二十六伏	Twenty six volt	Двадцать шесть вольт	命令词
+728	二十七伏	Twenty seven volt	Двадцать семь вольт	命令词
+729	二十八伏	Twenty eight volt	Двадцать восемь вольт	命令词
+730	二十九伏	Twenty nine volt	Двадцать девять вольт	命令词
+731	三十伏	Thirty volt	Тридцать вольт	命令词
+732	三十一伏	Thirty one volt	Тридцать один вольт	命令词
+733	三十二伏	Thirty two volt	Тридцать два вольта	命令词
+850	四点一安	Four point one ampere	Четыре целых одна десятая ампера	命令词
+851	两安	Two ampere	Два ампера	命令词
+852	一安	One ampere	Один ампер	命令词
+853	二安	Two ampere	Два ампера	命令词
+854	三安	Three ampere	Три ампера	命令词
+855	四安	Four ampere	Четыре ампера	命令词
+856	五安	Five ampere	Пять ампер	命令词
+857	六安	Six ampere	Шесть ампер	命令词
+858	七安	Seven ampere	Семь ампер	命令词
+859	八安	Eight ampere	Восемь ампер	命令词
+900	加零点一伏	Add zero point one volt	Добавьте ноль целых одна десятая вольта	命令词
+901	加零点二伏	Add zero point two volt	Добавьте ноль целых две десятых вольта	命令词
+902	加零点五伏	Add zero point five volt	Добавьте ноль целых пять десятых вольта	命令词
+903	减零点一伏	Minus zero point one volt	Минус ноль целых одна десятая вольта	命令词
+904	减零点二伏	Minus zero point two volt	Минус ноль целых две десятые вольта	命令词
+905	减零点五伏	Minus zero point five volt	Минус ноль целых пять десятых вольта	命令词
+906	加零点一安	Add zero point one ampere	Добавьте ноль целых одна десятая ампера	命令词
+907	加零点二安	Add zero point two ampere	Добавьте ноль целых две десятых ампера	命令词
+908	加零点五安	Add zero point five ampere	Добавьте ноль целых пять десятых ампера	命令词
+909	减零点一安	Minus zero point one ampere	Минус ноль целых одна десятая ампера	命令词
+910	减零点二安	Minus zero point two ampere	Минус ноль целых две десятых ампера	命令词
+911	减零点五安	Minus zero point five ampere	Минус ноль целых пять десятых ампера	命令词
+950	工作十秒	Working ten seconds	Работает десять секунд	命令词
+951	工作三十秒	Working thirty seconds	Работает тридцать секунд	命令词
+952	工作一分钟	Working one minute	Работает одну минуту	命令词
+1000	测量界面	Detection interface	Интерфейс измерения	命令词
+1001	量程五十毫安	Range fifty milli ampere	Диапазон пятьдесят миллиампер	命令词
+1002	量程二点五安	Range two point five ampere	Диапазон два с половиной ампера	命令词
+1003	曲线低速	Curve low speed	Кривая, низкая скорость	命令词
+1004	曲线中速	Curve medium speed	Кривая средней скорости	命令词
+1005	曲线高速	Curve high speed	Кривая, высокая скорость	命令词
+1100	亮度十	Brightness ten	Яркость десять	命令词
+1101	亮度二十	Brightness twenty	яркость двадцать	命令词
+1102	亮度三十	Brightness thirty	Яркость тридцать	命令词
+1103	亮度四十	Brightness fourty	яркость сорок	命令词
+1104	亮度五十	Brightness fifty	Яркость пятьдесят	命令词
+1105	亮度六十	Brightness sixty	Яркость шестьдесят	命令词
+1106	亮度七十	Brightness seventy	Яркость семьдесят	命令词
+1107	亮度八十	Brightness eighty	Яркость восемьдесят	命令词
+1108	亮度九十	Brightness ninety	Яркость девяносто	命令词
+1109	亮度一百	Brightness one hundred	Яркость сто	命令词
+1110	亮度加一	Brightness add one	Яркость плюс один	命令词
+1111	亮度加二	Brightness add two	Яркость плюс два	命令词
+1112	亮度加五	Brightness add five	Яркость плюс пять	命令词
+1113	亮度加十	Brightness add ten	Яркость плюс десять	命令词
+1114	打开联动	Interconnection ON	Взаимосвязь ВКЛ	命令词
+1115	关闭联动	Interconnection OFF	Взаимосвязь ВЫКЛ	命令词
+	中文命令词
+	1、一般为4-6个字，4个字最佳，过短容误识高，过长不便用户呼叫和记忆；
+	2、命令词中相邻汉字的声韵母区分度越大越好；
+	3、符合用户的语言习惯，是常用的说法，内容具体直接；
+	4、应避免使用日常用语，如：“吃饭啦”;
+	5、生僻字和零声母字应尽量避免，如“语音识别”中“语音”两个字均为零声母字;
+	6、命令词中的字最好不要有语气词，如“啊”、“呢”等;
+	7、应避免使用叠词，如：“你好你好”;
+	8、中文命令词中只能由纯汉字组成,不允许有空格,逗号等其他字符;
+	9、命令词中的数字需要以汉字表示，如“调高一度”、“二十六度”
+	10、若您还未确定命令词，建议您从平台的“命令词推荐”中选择。
+命令词推荐【https://document.chipintelli.com/%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/%E5%91%BD%E4%BB%A4%E8%AF%8D%E6%8E%A8%E8%8D%90/】
+唤醒词推荐【https://document.chipintelli.com/%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91/%E5%94%A4%E9%86%92%E8%AF%8D%E6%8E%A8%E8%8D%90/】

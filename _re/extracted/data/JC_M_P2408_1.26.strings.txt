@@ -1,0 +1,568 @@
+JC_M_P2408
+version1.26
+(FAFGF"F
+HF1F*FCF
+QA2F+F
+JF9F F
+FPFYFBF
+*F3F8FAF
+8. EFO
+JC_ADC_CHECK
+JC_OK_ADC
+ JC_HIGH_SWITCH
+JC_SMAL_SWITCH
+JC_TEST_V1
+JC_TEST_V2
+JC_LIMIT_I1
+JC_LIMIT_I2
+JC_CHECK_COM
+JC_BATT_V1
+JC_BATT_V2
+JC_ADC_LINE_V
+ JC_LINE_LIMIT
+JC_ADC_HIGH_AD
+ JC_ADC_HIGH_W
+JC_ADC_SMAL_AD
+ JC_ADC_SMAL_W
+JC_ADC_BATT_V
+JC_ADC_DC_V_W
+ JC_ADC_DC_V_R
+%s %f %s
+ AX_PAV_SOFT_V1.00
+AX_PAV_HARD_V1.00
+EXTEND_SOFT_V1.00
+EXTEND_HARD_V1.00
+%02d:%02d:%02d
+`h-#i"
+00:00:00
+!#%')+-/13579;=?ACEG
+XS Max
+12/12Pro
+12mini
+13mini
+iPxd Air3
+iPxd mini5
+iPxd 5
+iPxdPro9.7
+iPadPro3 12.9
+iPxd Air4
+4"lIkH 0
+H#Q".!
+#x"AF8F
+)yjF0F
+iyjF0F
+)xjF0F
+ixjF0F
+ixjF0F
+      
+ Auto-Cycle
+Perf-Test
+Discharge
+Charge
+Long press to function
+Charge-T
+DISCH-I
+DISCH-T
+Rest-T
+C-Rest-T
+D-Rest-T
+Test capa
+(Charge)
+(Discharge)
+(Rest)
+Model:
+Current
+Origin
+MAX-CAP:
+SET-CAP:
+CycleCnt:
+Atate-T:
+Whether state is saved(Y/N)
+Does state is continue(Y/N)
+Whether run in backstage(Y/N)
+ZIHhiF
+?%1.2fA
+9@%1.2fV
+0%% - %d%%
+eHAjeH
+_H@j_I
+[IHbZIHj
+EIHhiF
+`IHhiF
+?%1.2fA
+ %1.2fV
+0%% - %d%%
+dH@jeI
+F\IHb[IHj
+AIHhiF
+ %02d:%02d:%02d
+ 4.200
+gIHiwI
+\IHhiF
+FIHiFI
+=IHhiF
+ %1.2fA
+%1.2fV
+ 0%% - %d%%
+ %02d:%02d:%02d
+;F2F)F F
+ "1I1H
+,I@9Hp
+'H@8Ax%Hh8
+zqHC{I
+zqHChI
+zqHCRI
+ 33c@b
+%02u:%02u
+ %02u:%02u:%02u
+qHHAdGH
+vCFJFQFXF
+CFJFQFXF
+CFJFQFXF
+CFJFQFXF
+0h D0`
+ZFIFPF
+@nBhPF
+HnZFQF
+InJhQF
+0h8D0`
+2F9F@F
+"F1F(F
+ a*F9F
+ 8p(hD
+vCFJF!F(F
+#F*F1F8F
+NCMCLC0
+"F)F0F
+!0h@|W
++FBFIF
+#F*FAFHF
+L"hQnKh
+H!h,0Ha8F
+bhJ`ah
+#F*F1F8F
+.hCFJF!F(F
+jFQF0F
+G;FBFiFHF
+;FBF)F0F
+"F)F0F
++F"F9F0F
+#F*F1F8F
+e#FBFIFPF
+8h"F1F@n
+#F*F1F8F
+(h!F@nBh0F
+2F)F8F
+2F!F8F
+v#F*FIF@F
+#F*F1F8F
+"F)F0F
+#F*F1F8F
+JF)FPF[
+*F!F@F
+TCFJFQFXF
+SF1F@F
+*F!F0F
+VMWO(h@|W
+#ZF9F8F
+*F1F8F
+2F9F(F
+2F9F(F
+h!!BjhF
+h"!BjhF
+ `1F(F
+a a h(
+F0hAh(F
+G(D `8F
+8hAh0F
+,D x0C pp
+$2F9F(F
+jF)F0F
+aI8h@|Q
+IJiB`HapG
+h3F:F(F
+R|4H;FP
+0h"F@|W
+hGiBjz
+!??YYYY
+I h@|Q
+G hjF)F
+YR|2H;FP
+A%0.3fV
+B%0.2fV
+yD%0.1fV
+`hAh0F
+A00%0.1f
+B0%0.1f
+yD%0.1f
+A%0.3f
+B%0.2f
+yD%0.1f
+ (IHv+H
+&"(!\H
+H"(!ZH
+j"(!XH
+J"(!0H
+l"(!.H
+A%0.3fV
+B%0.2fV
+yD%0.1fV
+%0.3fA
+%0.2fA
+%0.1fA
+%0.3fW
+%0.2fW
+%0.1fW
+A%.3fA
+"F9F3H
+A%.3fA
+,"Z!MH
+o"]!<H
+o"d!"H
+,"Z!:H
+o"_!,H
+%02d:%02d:%02d
+ ^#s";!
+ %0.1fV
+"FiF(F
+lF!F(F
+FxiHa~a
+h!`@h``
+'+H/aoc
+2F!F(F
+G2F)F F
+ #*F!F0F
+*F!F8F
+LoF x@
+CF"FIF(F
+:FIF(F
+:FAF F
+ ``<`(h0D(`
+#EP"F9F(F
+ulB.F#FO
+@mIFpC
+2FAFHF
+F*F!FPF
+1F@F+F"F
+#)F(F"i
+zpDC F
+ZF!FhF
+CF2FIF F
+2hB@2`m
+BF)F8F#h
+h(F!FBF
+&0RF9FHF
+#xRF9FHF
+&0RF9FHF
+3FRF9FHF
+3FYFGhPF
+hSFYFGh
+:FAF F
+!Gh[FPF
+:FAF F
+a`bh!i
+%@FLFY
+*F1F F
+*F1F F
+F;F"F1F(F
+7N7O0h
+8a0hzi
+%F DNF
+F#F:F!F0F
+P i`bah(
+&FDihF
+"F)FhF
+"F)FhF
+ pG  pG
+p@ c`c
+ahA`e`
+JFQF(F
+;F"F)F0F
+EFYF@F
+```jak
+`i`af`
+KFRF)F
+F2F)F F
+2F)F F
+F hH@ `
+IUUUUU
+ 00:00:00
+PD-20W
+USB3.0
+USB3.0
+ P2408S
+00:00:00
+JC_M_P2408S_version1.26
+JC_M_P2408_version1.26
+ K#d"-!
+ K#d"-!
+2F;F@FIF
+"%K F1F
+SF!F8F
+0123456789abcdef
+0123456789ABCDEF
+#12345>>>>>>6p
+ 4.200
+ 4.200
+ %0.3f
+#=33S@
+L@ffffff
+:333?o
+y@fff@L
+ 333333
+!ApAxI
+"F)F8F
+#FBF1F(F
+pc!Api!
+qz!Aqx!
+rt!Ar3!
+s2!As0!
+t0!At4!
+u1!Au6!
+v0!Av2!
+w4!Aw1!
+(IH`'H@x&I
+ JC_image_end
+ image_ack
+ JCXX_open
+ JC_identity
+JC_User
+JC_version
+ JC_M_P2408S_version1.26
+JC_M_P2408_version1.26
+JC_reset
+JC_image
+ image_start
+image_restart
+JC_Read_Set
+JC_Set:
+JC_Out_Open:
+JC_Out_Close:
+ JC_LANGUAGE:CH
+ JC_LANGUAGE:EN
+ JC_OK
+ JC_OK
+ JC_Set:DC%0.3f,BATT%0.3f,DCCV,BATTCV
+@JC_FAIL
+ JC_OK
+%s %d %s
+ jcid_update_mode
+ JC_LANGUAGE:EN
+JC_LANGUAGE:CH
+00:00:00
+g pG4 
+@'a"`G
+@'ab`G
+H@Z@iF
+$3F*FQFHF
+ JCID_P2408S
+JCID_P2408
+5J1H@h
+ JCID_P2408S_
+JCID_P2408_
+ Over Alarm
+ English
+ Over Alarm
+Language
+Sounds
+Current reset
+Restore
+Cleared
+Restored
+DC-V Adjust
+Quick-V Set
+ Over Alarm
+Alert-I set
+I-Range Show
+Dial-display
+Curve-display
+Quick-V Set
+Voltage-Set
+ Over Alarm
+Alert-I set
+I-Range Show
+Dial-display
+Curve-display
+One-Key Boot
+ Over Alarm
+SC-REP
+Interval
+      
+ Over Alarm
+Model:
+MAX-CAP:
+SET-CAP:
+CycleCnt:
+Connected
+Charge complete
+Please check battery
+Batt-QC
+ Over Alarm
+Preview
+ Over Alarm
+DC-out
+SC-REP
+Batt-QC
+Preview
+BA-CAL
+\")F%H
+6")F#H
+`4JRh3KZ`
+#CC`Ch#
+sC`ChT
+cC`ChT
+SC`ChT
+p b j 
+ ` b j)
+P b j 
+P b j)
+ABkQaAk
+`@ !iHb
+a`iAaI
+ Ui+iUilk$
+`2F)F F
+` i(D a
+`p!F8F
+1FBi F
+sHiC`Hi@h@
+F`i@h 
+`(i0D(a
+(i0D(a
+ i@i!i
+  !F(F
+UUUUUP
+UUUUUP
+UUUUP?
+`` 00000000 ``
+00  ``@
+``````
+8`0pp?
+p``````p
+```````````
+``>``s@
+KmKm|B
+AmAmpB
+`l`ldB
+bkbkXB
+!k!kLB
+!h!h4B
+wcwctA
+_c_chA
+cbcb8A
+*b*b,A
+X[X[H@
+'Y'Y0@
+MRMR|?
+wQwQL?
+sQsQ@?
+eQeQ4?
+EQEQ(?
+F5g5-f
+-e-E-E-E-E-
+___i777L;;;EXXXG[[[KaaaNfffOjjjOnnnQkkkPhhhOfffOaaaM\\\KWWWHVVVH^^^KmmmNZZZS[[[mfff
+444p)))t111x777z;;;|@@@
+UUUR)))
+JJJ1WWW
+{-cmkMkMk-k-c
+ p    
+L @(|E
+ >~"D"
+HBHBOB?B
+UUUUU@
+iiiHiii
+iii7iii
+iiihiiiwiiiwiii1iii
+iii8iiiwiiiwiiiwiiiwiiiwiiiwiiiwiiiwiiiwiiiwiiiwiiiwiiiwiii[iii
+iiiwiiiwiiiliii.iii
+iiiyiii
+iii2iii
+iiiiiii
+iiixiii
+iii-iii
+iiieiii
+iiiyiii
+iiixiii
+iii'iii3iii
+iiiWiii3iii
+iiixiii
+iii-iii
+iiixiii
+iiiKiii
+iiiZiii
+iii-iii
+iiixiii
+iii-iii
+iiixiii
+iiixiii
+iii<iii
+iiiHiii
+iii$iii
+iii`iii
+iii-iii
+iiixiii
+iiiXiii
+iii-iii
+iiixiii
+iii<iii
+iiixiii
+iii<iii
+iiixiii
+iiiKiii
+iiixiii
+iiiTiii
+iiiAiii
+iii iii
+ `    p
+p     p
+      
+p@@@@@p
+`     p
+       
+@pHHp@
+` 0(0 p
+``00000``
+0p00000x
+``````
+0000000
+xx0000
+000000000
+``````
+xx00``
+00000000000
+```````
+8TPpx<
+0 ``````` 0
+@```````@
+   @@@
+000```
+~```~````~
+~````~````
+``````````
+`````````~
+p```````````p
+@@@   
+```````````
+```lvfffvl
+<f```f<
+6nfffn6
+<ff~`f<
+``````
+6nfffn6
+```lvfffff
+```````
+`````````
+```flxxllf
+``````````
+w`f`f`f`f`f`
+lvfffff
+<fffff<
+lvfffvl```
+6nfffn6
+x``````
+`````0
+fffffn6
+lll8880
+8`````
+`````8
+@@@@@@@@@@@@
+ppppppp  

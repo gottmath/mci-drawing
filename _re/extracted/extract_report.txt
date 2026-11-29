@@ -1,0 +1,63 @@
+=== 1) LOG DECOMPRESSION ===
+  jcf\jcPcbCN.log: zlib -> jcPcbCN.txt (296026 bytes, wbits=15,off=0)
+  jcf\jcPcbCNcar.log: zlib -> jcPcbCNcar.txt (27658 bytes, wbits=15,off=0)
+  jcf\jcPcbEN.log: zlib -> jcPcbEN.txt (316598 bytes, wbits=15,off=0)
+  jcf\jcPcbENcar.log: zlib -> jcPcbENcar.txt (30966 bytes, wbits=15,off=0)
+  jcf\jcPcbTR.log: zlib -> jcPcbTR.txt (310305 bytes, wbits=15,off=0)
+  jcf\jcPcbTRcar.log: zlib -> jcPcbTRcar.txt (28059 bytes, wbits=15,off=0)
+  lan\Chinese_SimplifiedSoft.log: custom 78 02 header -> Chinese_SimplifiedSoft.txt (37713 bytes text)
+  lan\jcPcbCN.log: zlib -> jcPcbCN.txt (188669 bytes, wbits=15,off=0)
+=== 3) JAR EXTRACTION ===
+  BUS2MM4.jar: FAILED File is not a zip file
+  carHelp2MM4.jar: FAILED File is not a zip file
+  CD012MM4.jar: FAILED File is not a zip file
+  hdmq2MM4.jar: FAILED File is not a zip file
+  lang2MM4.jar: FAILED File is not a zip file
+  MBC2MM4.jar: FAILED File is not a zip file
+  mp2MM4.jar: FAILED File is not a zip file
+  pinR.jar: FAILED File is not a zip file
+=== 4) DATA DECODING ===
+  localVer.dat header: 8c 4d 19 11 2b 00 00 00 7b 0a 20 20
+  localVer chunk 0: 43 bytes -> '{\n    "userId": "hfihtdxx@tyzziz.qzz.io"\n}\n'
+  localVer chunk 1: 8 bytes -> '23:44:30'
+  localVer chunk 2: 20 bytes -> '\x0f\x00\x00\x00carHelp2MM4.jar\x0e'
+  JCID_D11_offical_standard.json: 1167 bytes copied (plain JSON)
+  device_temporary_config.xml: 35756 bytes, head=6d 37 74 31 51 41 42 6d 6e 78 63 61 35 66 67 5a 71 6a 39 50 38 6f 4a 56 61 6b 39 66 6d 70 57 6e 63 58 5a 68 67 2f 5a 58 38 70 77 66 41 51 54 45
+    base64 decode -> 26816 bytes, head=9b bb 75 40 00 66 9f 17 1a e5 f8 19 aa 3f 4f f2 82 55 6a 4f 5f 9a 95 a7 71 76 61 83 f6 57 f2 9c 1f 01 04 c4 48 f6 74 cc af 69 02 fc 6f 54 07 8e
+--- Binary blob analysis ---
+  serverFile2MM4.jcvf: 619607B entropy=7.997 head=d2 5d 12 9e 32 92 bc e5 hits=['zlib@71942', 'gzip@127710', 'json-brace@319'] | inner-decompress 156B (wbits=-15,off=2593)
+  FaultRemark.jmps: 475165B entropy=7.998 head=de d1 5e 12 b2 f1 6d ae hits=['zlib@43389', 'gzip@253899', 'json-brace@188'] | inner-decompress 67B (wbits=-15,off=1777)
+  PSpecs0.jmps: 39144B entropy=7.994 head=93 8f 7a 43 59 ba f5 a2 hits=['json-brace@192'] | inner-decompress 109B (wbits=-15,off=1091)
+  PSpecs1.jmps: 124374B entropy=7.997 head=a0 db e3 d0 84 8e 93 06 hits=['json-brace@64'] | inner-decompress 456B (wbits=-15,off=1584)
+  PSpecs2.jmps: 25770B entropy=7.994 head=80 df ce c1 02 e5 3e ff hits=['zlib@16326', 'gzip@1707', 'json-brace@50'] | inner-decompress 186B (wbits=-15,off=2538)
+  PSpecs3.jmps: 48748B entropy=7.996 head=f1 85 2a 8c 35 b8 8d c8 hits=['zlib@15898', 'gzip@8960', 'json-brace@369'] | inner-decompress 80B (wbits=-15,off=135)
+  PSpecs4.jmps: 457586B entropy=7.997 head=52 5c 01 c4 24 bc 3d 8c hits=['zlib@119474', 'gzip@402505', 'json-brace@229'] | inner-decompress 111B (wbits=-15,off=2450)
+  PSpecs5.jmps: 5583B entropy=7.962 head=ed 8e fc 30 c4 0a c0 e0 hits=['gzip@2802', 'json-brace@453']
+  PSpecs6.jmps: 3185B entropy=7.938 head=7d cd 5c 90 8c 6f 15 c0 hits=['json-brace@308'] | inner-decompress 70B (wbits=-15,off=2691)
+  FaultTickets.jmsg: 1402B entropy=7.860 head=6e 91 cd 11 54 9c f3 a2 hits=['json-brace@243']
+  IDS_iphxne18_Duo_Fault_Diagram.jmpf: 19853817B entropy=7.997 head=0a 02 7b b1 3e e3 b0 47 hits=['zlib@97707', 'gzip@281309', 'json-brace@2', 'jpeg@4233952']
+  IDS_iphxne18_Duo_TYPE.jmpf: 55599B entropy=7.995 head=f9 d7 23 d6 68 85 c7 37 hits=['zlib@28687', 'gzip@7492', 'json-brace@72'] | inner-decompress 85B (wbits=-15,off=2089)
+  JCID_CD01.bin: 237824B entropy=6.859 head=4a 43 49 44 ff ff ff ff hits=['zlib@203802', 'json-brace@9194', 'jpeg@164387'] | inner-decompress 191B (wbits=-15,off=77)
+  JCID_iBooter.bin: 332032B entropy=6.848 head=4a 43 49 44 ff ff ff ff hits=['gzip@290339', 'json-brace@401'] | inner-decompress 140B (wbits=-15,off=101)
+  JCID_iBootMac.bin: 213248B entropy=6.847 head=4a 43 49 44 ff ff ff ff hits=['json-brace@1194'] | inner-decompress 141B (wbits=-15,off=100)
+  JC_M_V1SE.bin: 962816B entropy=6.762 head=4a 43 49 44 00 ff ff ff hits=['zlib@8857', 'gzip@739945', 'json-brace@2227', 'jpeg@826226'] | inner-decompress 68B (wbits=-15,off=3380)
+  rbox.bin: 47360B entropy=7.088 head=4a 43 49 44 ff ff ff ff hits=['json-brace@4580'] | inner-decompress 149B (wbits=-15,off=1557)
+  JC_M_P2408_1.26.bin: 426240B entropy=6.877 head=4a 43 49 44 ff ff ff ff hits=['json-brace@4298', 'jpeg@230249'] | inner-decompress 217B (wbits=-15,off=67)
+  JC_M_P2408_1.27.bin: 354560B entropy=6.959 head=4a 43 49 44 ff ff ff ff hits=['zlib@168397', 'json-brace@4282', 'jpeg@248390'] | inner-decompress 141B (wbits=-15,off=100)
+--- XLSX decoding (zipfile/XML) ---
+  allcmdword.xlsx: 344 rows -> allcmdword.tsv
+  allcmdword_sort.xlsx: 334 rows -> allcmdword_sort.tsv
+  BS08.xlsx: 21 rows -> BS08.tsv
+  ES02.xlsx: 27 rows -> ES02.tsv
+  ES03.xlsx: 27 rows -> ES03.tsv
+  H310D.xlsx: 167 rows -> H310D.tsv
+  H312.xlsx: 167 rows -> H312.tsv
+  H314.xlsx: 169 rows -> H314.tsv
+  H414D.xlsx: 168 rows -> H414D.tsv
+  HT316.xlsx: 166 rows -> HT316.tsv
+  P3208.xlsx: 106 rows -> P3208.tsv
+  PM02.xlsx: 29 rows -> PM02.tsv
+  T320.xlsx: 139 rows -> T320.tsv
+  T400.xlsx: 141 rows -> T400.tsv
+  T413.xlsx: 139 rows -> T413.tsv
+  T420DS.xlsx: 141 rows -> T420DS.tsv

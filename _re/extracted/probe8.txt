@@ -1,0 +1,8 @@
+UTF-16BE .qml: 0 hits, first []
+UTF-16BE .json: 0 hits, first []
+UTF-16BE .js: 0 hits, first []
+UTF-16BE .png: 330 hits, first ['0x8d97e1', '0x8d9821', '0xa35ea4', '0xa35ec0', '0xa35ee6', '0xa35f12', '0xa35f36', '0xa35f64', '0xa35f8c', '0xa35fb8', '0xa35fe0', '0xa36010']
+UTF-16BE .svg: 100 hits, first ['0xa37b34', '0xa37b6e', '0xa37bd4', '0xa37c12', '0xa37c9e', '0xa37cde', '0xa37d5e', '0xa37e0e', '0xa37e4c', '0xa37eb0', '0xa37f1c', '0xa3800a']
+UTF-16BE .qrc: 0 hits, first []
+
+longest walks: []

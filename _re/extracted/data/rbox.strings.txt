@@ -1,0 +1,154 @@
+JCID_RFFE
+(FAFGF"F
+HF1F*FCF
+FPFYFBF
+QA2F+F
+'bi=F9F
+OFKFc(
+?433333
+ Exit EBS
+End of iBoot
+0]JF)F
+ {JC_USART_open:
+2F;F@FIF
+"%K F1F
+[F!F8F
+0123456789abcdef
+0123456789ABCDEF
+#12345>>>>>>6x
+1FBk F
+ 1.8 curr = %.3f, 3.3 curr = %.3f
+8IH`7H@x6I
+%1H@x0I
+%+H@x*I
+%IH`$H@x#I
+#:FWIWH
+#:FOIPH
+ JC_Hello
+{R:%s}
+jcxxstid
+JC_identity
+JC_User
+JC_version
+JCID_RFFE_version1.15
+JC_reset
+syscfg -v
+JCID_RFFE
+JC_OFF
+jc_bus_usart
+ jc_bus_iic
+jc_bus_rffe
+{ADDR:
+ {RES:%s}
+ JC_LANGUAGE:EN
+ jcid_update_mode
+JC_LANGUAGE:EN
+ JC_LANGUAGE:CH
+Connect to JC Draw
+ing and upgrade in
+the IBUS interface
+@'a"`G
+@'ab`G
+BFIF#H
+H@Z@iF
+  IHq 
+ JC_USART_end}
+ {SCAN:
+Device[%x] -> 
+ Reg[%x] = %2x  
+RF1FHF
+RF1FHF
+123456789ABCDEF
+ {CMD:2}
+JCID_RFFE
+6L3H@h
+2L.H@h
+BFIF%H
+BFIF+H
+JCID_RFFE_
+/"4!=H
+?"P!:H
+?"P!1H
+?"P!-H
+ JCID_RFFE_version1.15
+\")F%H
+6")F#H
+`-JRh,KZ`
+#CC`Ch#
+sC`ChT
+cC`ChT
+SC`ChT
+"F1F@F
+ ;F"F1F
+#F2F)F8F
+;F2F)F F
+ ;F2F)F
+ #FJFYF
+ #FJFQF
+KF2FYF
+H``;F2F)F F
+H``;F2F)F F
+ ;F2F)F
+ t4`w`v
+FSFJFAF
+SFJFAF
+;F*F1F F
+;FJF!F(F
+;F2F)F F
+%KFRF!F0F
+;F*F!F0F
+CF"FQF(F
+;F"FIF(F
++FBF9F0F
+k`z A] F
+{ A] F
+F| A] F
+KFBF9F(F
+v A] F
+w A] F
+  sx A] F
+ry A] F
+`k(DHD
+2F)F F
+'DCFJF
+ZF@! F
+ hBxI! F
+*FJ! F
+G hBxI! F
+#*F ! F&i
+;F2F)F F
+F(! Fei
+ hBy)! F
+F;F2F!F(F
+#2F)F Fgi
+)FBk F
+)FBj F
+;F2F)F
+#:F1F@F
+FD`t4%cfc
+! )F F
+Fph8Dp`p
+)FBh F
+)F Frh
+  !F(F
+->RFFE
+->UART
+'eI+Q4
+RQ*JEJ
+MI6eId
+Js Vsd
+)94<D9
+%Q2LIX
+JK-S35S
+Ya4HYR
+-)%QRS
+UUVfffffffffh
+332"""""""""(
+0.91.21.83.3
+123456789ABCDEF
+OKV NEXT
+Modelc
+Lang:a1
+iPhone14
+  RFFE1
+3Englishd

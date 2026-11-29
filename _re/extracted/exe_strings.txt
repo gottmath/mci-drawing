@@ -1,0 +1,129 @@
+﻿== AES 7
+   QAESEncryption
+   QAESEncryption
+   illegal encryption method for revision 5/6, assuming AESV3
+   AES key init failed (keylen=%d)
+   "a<UAES
+   |BkAES
+   .?AVQAESEncryption@@
+== decrypt 1
+   missing file identifier, may not be able to do decryption
+== Decrypt 2
+   Decryption failed
+   CryptDecrypt
+== key 95
+   Parent plot of keyAxis is not the same as that of valueAxis.
+   keyAxis and valueAxis must be orthogonal to each other.
+   invalid key or value axis
+   invalid key axis
+   passed keyAxis or valueAxis doesn't have this QCustomPlot as parent
+   keys and values have different sizes:
+   channel fill target key axis invalid
+   Carkey_
+   jcidkey
+   https://drawing.jcidtech.com/api/v1/user/feedback/solved/list?keyword=%1&page=%2&size=%3&platform=1
+   https://drawing.jcidtech.com/api/v1/user/feedback/solved/list?keyword=%1&page=%2&size=%3&platform=0
+   Failed to import key
+== Key 68
+   "crashReporterKey" : "f38183db44f1c6f2a7585b787dd34fc5bc3434d5",
+   void __cdecl QCPAbstractPlottable::rescaleKeyAxis(bool) const
+   double __cdecl QCPAbstractPlottable1D<class QCPGraphData>::dataMainKey(int) const
+   double __cdecl QCPAbstractPlottable1D<class QCPGraphData>::dataSortKey(int) const
+   crashReporterKey
+   Key hdr kind!=NEW
+   API Key
+   replace strKeyWord:
+   open strKeyWord:
+   : strKey:
+   : strKey:
+   graphKey
+== jar 107
+   %1/%2/MBC2MM4.jar
+   %1/%2/%3.jar
+   hdmq2MM4.jar
+   %1/%2/JCBDC2MM4.jar
+   carHelp2MM4.jar
+   %1/%2/CD012MM4.jar
+   CD012MM4.jar
+   %1/%2/BUS2MM4.jar
+   pinR.jar
+   pinRcar.jar
+   car2MM4.jar
+   lang2MM4.jar
+== Jar 4
+   LangCar2MM4Jar
+   Car2MM4Jar
+   CaJarw~
+   o^.XBJar
+== MM4 34
+   %1/%2/MBC2MM4.jar
+   localVer2MM4
+   hdmq2MM4.jar
+   hdmq2MM4
+   mp2MM4
+   %1/%2/JCBDC2MM4.jar
+   carHelp2MM4.jar
+   %1/%2/CD012MM4.jar
+   CD012MM4.jar
+   %1/%2/BUS2MM4.jar
+   serverFile2MM4.jcvf
+   car2MM4.jar
+== pinR 4
+   %1/%2/pinRFile.json
+   pinR.jar
+   pinRcar.jar
+   pinRMTime
+== lang2 3
+   lang2MM4.jar
+   lang2MM4Url
+   lang2MM4
+== serverFile 4
+   serverFile2MM4.jcvf
+   serverFile2MM4
+   md5_serverFilejcvf2MM4
+   md5_serverFilejcvf
+== passwd 0
+== password 12
+   passwordLineEdit
+   passwordLabel
+   https://drawing.jcidtech.com/api/v1/auth/password/reset
+   https://drawing.jcidtech.com/api/v1/user/password/modify
+   https://drawing.jcidtech.com/api/v1/auth/login?username=%1&password=%2&platform=%3
+   :/imgs/body_widget/modify_password_btn_bg_icon%1.png
+   nsaludospodemosmejorarpositionbusinesshomepagesecuritylanguagestandardcampaignfeaturescategoryexternalchildrenreservedresearchexchangefavoritetemplatemilitaryindustryservicesmateri
+   Copyright javascriptconditionseverything<p class="technologybackground<a class="management&copy; 201javaScriptcharactersbreadcrumbthemselveshorizontalgovernmentCaliforniaactivities
+   encryption dictionary missing owner password
+   encryption password key too short (%zu)
+   encryption dictionary missing user password
+   password
+== secret 4
+   gustomentemariofirmacostofichaplatahogarartesleyesaquelmuseobasespocosmitadcielochicomiedoganarsantoetapadebesplayaredessietecortecoreadudasdeseoviejodeseaaguas&quot;domaincommonst
+   <!--American protectedNovember </style><furnitureInternet  onblur="suspendedrecipientbased on Moreover,abolishedcollectedwere madeemotionalemergencynarrativeadvocatespx;bordercommi
+   stratesecretar
+   ideographicsecretcircle
+== Secret 3
+     consultationcommunity ofthe nationalit should beparticipants align="leftthe greatestselection ofsupernaturaldependent onis mentionedallowing thewas inventedaccompanyinghis person
+   <&nbsp;&nbsp;&nbsp;"><a href="http://style="float:left;concerned with the=http%3A%2F%2Fwww.in popular culturetype="text/css" />it is possible to Harvard Universitytylesheet" href="
+   TopSecret
+== JCID 80
+   JCID_RFFE
+   JCID_V1SE
+   JCID_IBOOTSUR
+   JCID_IBOOTMAC
+   JCID_IBOOTER
+   JCID_P3208
+   JCID_CP03
+   JCID_P2408
+   JCID_IBOOTMAC(%1)
+   JCID_iBooter
+   JCID_IBOOTER(%1)
+   JCID_P3208(%1)
+== zlib 7
+   zlib inflateInit2 error: %s
+   zlib inflate error: %s
+   zlib inflateEnd error: %s
+   zlib error: %s
+   ignoring zlib error: %s
+   zlib error: inflateEnd: %s
+   zlib error: inflateInit2 failed
+== QZip 0

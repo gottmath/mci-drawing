@@ -1,0 +1,85 @@
+=== allcmdword.tsv (346 rows) ===
+  语义标签	命令词	英文	俄文	命令词类型
+  1	小艾小艾	Hello, Aisha	Привет, Аиша	唤醒词
+  2	连接电源	Connect power	Подключите питание	命令词
+  3	断开电源	Disconnect power	Отключите питание	命令词
+  4	连接风枪	Connect hot air rework station	Подключите термовоздушной станции	命令词
+  5	断开风枪	Disconnect hot air rework station	Отключите термовоздушной станции	命令词
+  6	连接焊台	Connect soldering station	Подключите паяльную станцию	命令词
+  7	断开焊台	Disconnect soldering station	Отключите паяльную станцию	命令词
+  8	芝麻开门	Open sesame	Откройся, сезам	命令词
+  9	芝麻风枪	Sesame hot air rework station	Сезам термовоздушной станции	命令词
+  10	芝麻焊台	Sesame soldering station	Сезам паяльная станция	命令词
+  11	芝麻电源	Sesame power 	Сезам питание	命令词
+  12	连接吸烟仪	Connect fume extractor	Подключить вытяжку дыма	命令词
+  13	断开吸烟仪	Disconnect fume extractor	Отключить вытяжку дыма	命令词
+  14	音量增大	Volume up	Громкость вверх	命令词
+
+=== allcmdword_sort.tsv (336 rows) ===
+  语义标签	命令词	命令词类型	命令词	命令词类型		筛选1	筛选2	筛选3	筛选4
+  1	小艾小艾	唤醒词	HELLO-AISHA	唤醒词	hello-aisha					BS08
+  2	连接电源	命令词	CONNECT-POWER	命令词	connect-power		电源
+  3	断开电源	命令词	DISCONNECT-POWER	命令词	disconnect-power		电源
+  4	连接风枪	命令词	CONNECT-HOT-AIR-GUN	命令词	connect-hot-air-gun	风枪
+  5	断开风枪	命令词	DISCONNECT-HOT-AIR-GUN	命令词	disconnect-hot-air-gun	风枪
+  6	连接焊台	命令词	CONNECT-SOLDERING-STATION	命令词	connect-soldering-station			焊台
+  7	断开焊台	命令词	DISCONNECT-SOLDERING-STATION	命令词	disconnect-soldering-station			焊台
+  8	芝麻开门	命令词	OPEN-SESAME	命令词	open-sesame	风枪	电源	焊台
+  9	芝麻风枪	命令词	SESAME-AIR	命令词	sesame-air
+  10	芝麻焊台	命令词	SESAME-SOLDER	命令词	sesame-solder
+  11	芝麻电源	命令词	SESAME-POWER	命令词	sesame-power
+  51	系统设置	命令词	SYSTEM-SETTINGS	命令词	system-settings	风枪	电源	焊台
+  52	深色模式	命令词	DARK-MODE	命令词	dark-mode	风枪		焊台
+  53	浅色模式	命令词	LIGHT-MODE	命令词	light-mode	风枪	电源	焊台
+
+=== T420DS.tsv (141 rows) ===
+  	连接焊台	Connect soldering station	Подключите паяльную станцию
+  	断开焊台	Disconnect soldering station	Отключите паяльную станцию
+  	小艾小艾	Hello, Aisha	Привет, Аиша
+  	系统设置	System settings	Настройки системы
+  	深色模式	Dark mode	Темный режим
+  	浅色模式	Light mode	Светлый режим
+  	打开声音	Sound ON	Звук ВКЛ
+  	关闭声音	Sound OFF	Звук ВЫКЛ
+  	切换中文	Switch to Chinese	Переключить на китайский язык
+  	切换英文	Switch to English	Переключить на английский язык
+  	切换俄文	Switch to Russian	Переключить на русский язык
+  	检查更新	Check update	Проверить обновление
+  	下载更新	Download update	Загрузить обновление
+  	确定	Confirm	Подтвердить
+  	取消	Cancel	Отменить
+
+=== BS08.tsv (21 rows) ===
+  	小艾小艾	Hello, Aisha	Привет, Аиша
+  	音量一	Volume one	Громкость первый
+  	音量二	Volume two	Громкость второй
+  	音量三	Volume three	Громкость третий
+  	音量四	Volume four	Громкость четвертый
+  	音量五	Volume five	Громкость пятый
+  	音量六	Volume six	Громкость шестой
+  	音量七	Volume seven	Громкость седьмой
+  	休眠两分钟	Standby two minutes	Сон две минуты
+  	休眠五分钟	Standby five minutes	Сон пять минут
+  	间隔一分钟	One minute spacing	Интервал в одну минуту
+  	间隔两分钟	Two minutes spacing	Разница в две минуты
+  	间隔三分钟	Three minutes spacing	Разницей в три минуты
+  	间隔四分钟	Four minutes spacing	Разница в четыре минуты
+  	间隔五分钟	Five minutes spacing	Разница в пять минут
+
+=== H312.tsv (167 rows) ===
+  	连接风枪	Connect hot air rework station	Подключите термовоздушной станции
+  	断开风枪	Disconnect hot air rework station	Отключите термовоздушной станции
+  	小艾小艾	Hello, Aisha	Привет, Аиша
+  	系统设置	System settings	Настройки системы
+  	打开声音	Sound ON	Звук ВКЛ
+  	关闭声音	Sound OFF	Звук ВЫКЛ
+  	切换中文	Switch to Chinese	Переключить на китайский язык
+  	切换英文	Switch to English	Переключить на английский язык
+  	切换俄文	Switch to Russian	Переключить на русский язык
+  	检查更新	Check update	Проверить обновление
+  	下载更新	Download update	Загрузить обновление
+  	确定	Confirm	Подтвердить
+  	取消	Cancel	Отменить
+  	还原出厂	Reset	Сбросить
+  	M一通道	M one channel	M один канал
+

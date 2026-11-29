@@ -1,0 +1,10 @@
+﻿  401  qt_resources\jpeg
+  331  qt_resources\png
+   90  qt_resources\svg
+   53  .
+   51  qt_resources
+   41  data
+   17  voice
+   11  qt_resources\zlib
+    7  logs
+TOTAL 1002

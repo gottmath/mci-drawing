@@ -1,0 +1,9 @@
+start
+PrintWindow flag=0 result=False size=160x28
+PrintWindow flag=1 result=False size=160x28
+PrintWindow flag=2 result=False size=160x28
+PrintWindow flag=3 result=False size=160x28
+target tid=11228 pid=5864 myTid=9544
+attach=False
+setfg=True foregroundNow=2163666 expected=2163666 match=True
+done

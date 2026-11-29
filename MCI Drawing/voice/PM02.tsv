@@ -1,0 +1,29 @@
+	主界面	Home	Главная
+	系统设置	System settings	Настройки системы
+	打开DC输出	DC output ON	Выход постоянного тока ВКЛ
+	打开一键开机	One key boot ON	Одна клавиша загрузки ВКЛ
+	测量界面	Detection interface	Интерфейс измерения
+	曲线界面	Curve interface	Кривая интерфейс
+	数字界面	Digital interface	Цифровой интерфейс
+	深色模式	Dark mode	Темный режим
+	浅色模式	Light mode	Светлый режим
+	切换中文	Switch to Chinese	Переключить на китайский язык
+	切换英文	Switch to English	Переключить на английский язык
+	打开声音	Sound ON	Звук ВКЛ
+	关闭声音	Sound OFF	Звук ВЫКЛ
+	打开网络	Network ON	Сеть ВКЛ
+	关闭网络	Network OFF	Сеть ВЫКЛ
+	检查更新	Check update	Проверить обновление
+	下载更新	Download update	Загрузить обновление
+	确定	Confirm	Подтвердить
+	取消	Cancel	Отменить
+	量程五十毫安	Range fifty milli ampere	Диапазон пятьдесят миллиампер
+	量程二点五安	Range two point five ampere	Диапазон два с половиной ампера
+	量程五安	Range five ampere	Диапазон пять ампер
+	曲线低速	Curve low speed	Кривая, низкая скорость
+	曲线中速	Curve medium speed	Кривая средней скорости
+	曲线高速	Curve high speed	Кривая, высокая скорость
+	关闭输出	Output OFF	Выход ВЫКЛ
+	启动DC输出	Start DC output	Запуск выхода постоянного тока
+	启动一键开机	Start one key boot	Запуск одной клавиши загрузки
+	电流清零	Current clear	Текущая очистка

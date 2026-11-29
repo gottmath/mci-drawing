@@ -1,0 +1,10 @@
+﻿=== HWND 0xE60438 ===
+[ControlType.Pane] name="JCI Drawing" aid="" class="Qt662QWindowOwnDCIcon" fw="Win32" rect=(x=0 y=0 w=1 h=1) en=True off=False
+=== HWND 0x6A02E8 ===
+[ControlType.Window] name="" aid="" class="Chrome_WidgetWin_0" fw="Win32" rect=(x=78 y=78 w=1440 h=759) en=True off=False
+=== HWND 0x2B01C4 ===
+[ControlType.Window] name="" aid="" class="Qt662ScreenChangeObserverWindow" fw="Win32" rect=(x=234 y=234 w=1440 h=759) en=True off=False
+=== HWND 0x210496 ===
+[ControlType.Window] name="" aid="" class="Intermediate GL Window" fw="Win32" rect=(x=0 y=0 w=136 h=100) en=True off=False
+=== HWND 0x2103D2 ===
+

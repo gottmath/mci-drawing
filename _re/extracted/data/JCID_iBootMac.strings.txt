@@ -1,0 +1,366 @@
+JCID_iBootMac
+JCID_iBootMac_version1.13
+QA2F+F
+(FAFGF"F
+HF1F*FCF
+JF9F F
+FPFYFBF
+F(F!F2F
+C#CLyB
+H`pG8J(2
+i#CLj#C
+ aea i@
+ a.`8F
+IA`pG#
+vCFJFQFXF
+CFJFQFXF
+CFJFQFXF
+CFJFQFXF
+0h D0`
+ZFIFPF
+@nBhPF
+HnZFQF
+InJhQF
+0h8D0`
+2F9F@F
+"F1F(F
+ pGAapG
+apGAapG3
+ a*F9F
+ 8p(hD
+vCFJF!F(F
+#F*F1F8F
+GCFCECDC
+\FNFYF@F
+VSF"F9F@F
+NCMCLC0
+"F)F0F
+!0h@|W
++FBFIF
+#F*FAFHF
+ECFCGCACDC
+CF:F1F(F
+L"hQnKh
+H!h,0Ha8F
+bhJ`ah
+#F*F1F8F
+.hCFJF!F(F
+jFQF0F
+F*F1F8F
+"F)F0F
++F"F9F0F
+#F*F1F8F
+e#FBFIFPF
+8h"F1F@n
+#F*F1F8F
+(h!F@nBh0F
+2F)F8F
+2F!F8F
+"F)F0F
+#F*F1F8F
+*F!F@F
+TCFJFQFXF
+SF1F@F
+*F!F0F
+VMWO(h@|W
+#ZF9F8F
+*F1F8F
+2F9F(F
+2F9F(F
+h!!BjhF
+h"!BjhF
+ `1F(F
+F0hAh(F
+G(D `8F
+8hAh0F
+,D x0C pp
+$2F9F(F
+jF)F0F
+aI8h@|Q
+IJiB`HapG
+F h*FA|
+%ea h 
+%ea h 
+aA`AhA
+h3F:F(F
+R|4H;FP
+0h"F@|W
+hGiBjz
+!??YYYY
+I h@|Q
+G hjF)F
+YR|2H;FP
+zD0.0000
+zD0.000 v
+0.000 w
+zD333333
+?%5.3fA
+%05.1fmA
+`hAh0F
+`HhH`Hh@
+PH`Hh@
+hMMJOJN
+ JCID_iBootMac
+ JCID_iBootMac_
+P `(x@
+A`pGP\
+"FiF(F
+lF!F(F
+FxiHa~a
+h!`@h``
+'+H/aoc
+2F!F(F
+G2F)F F
+ #*F!F0F
+*F!F8F
+LoF x@
+CF"FIF(F
+:FIF(F
+:FAF F
+ ``<`(h0D(`
+#EP"F9F(F
+ulB.F#FO
+@mIFpC
+2FAFHF
+F*F!FPF
+1F@F+F"F
+zpDC F
+ZF!FhF
+CF2FIF F
+CF1FXF
+2hB@2`m
+ 0ZF)F
+h(F!FBF
+ 0ZF)F
+ xBF1FW
+#xBF1FHF
+ 0BF1FHF
+BF1FHF
+3FYFGhPF
+hSFYFGh
+:FAF F
+!Gh[FPF
+:FAF F
+%@FLFY
+*F1F F
+*F1F F
+7N7O0h
+8a0hzi
+P i`bah(
+&FDihF
+"F)FhF
+"F)FhF
+ pG  pG
+p@ c`c
+ahA`e`
+JFQF(F
+;F"F)F0F
+EFYF@F
+```jak
+KFRF)F
+*F1F F
+F hH@ `
+IUUUUU
+ %02d:%02d:%02d
+0.0000
+\N\M0x
+ %02d:%02d:%02d
+0.000 w
+0.000 v
+fNfO0x
+2F;F@FIF
+"%K F1F
+SF!F8F
+0123456789abcdef
+0123456789ABCDEF
+x pp5p
+iBootMac
+V01.03
+V01.00
+jcxxstid
+JC_identity
+JC_version
+JC_cv_upload_open
+ JC_cv_upload_close
+JCID_iBootMac_version1.13
+JC_Read_Set
+JC_base_val:
+ JC_data_get_open
+ JC_data_get_close
+JC_cur_fac_cal_open
+ JC_cur_fac_cal_close
+JC_cur_fac_cal_val:
+JC_User
+JC_reset
+ i(D a
+1F0F"i
+0p0x pt`
+0p0x p
+KFu"AF
+c"A#2!
+c"p#a!
+~#BFQ!
+c":#+!
+c"o#`!
+v.#BF !0F
+c#BFU!0F
+KFV"QF
+WFg#ZF@!
+&"9F4H
+F8N(x8O
+English
+*M*N(x
+zD%5.3f
+*LiF F
+ jcid_update_mode
+beb%b5p
+F*F1F F
+!FEC F
+apGHapG
+ NFWF[F8
+ {host:{T:52085},out:{{S:%d,V:%0.3f,I:%0.3f,m2:%d,m3:%d}}
+A M(x@
+LBQB@B
+ %02d:%02d:%02d
+`(b2F9F F
+)F " F
+JCID_iBootMac
+A)M*H)n
+N "h60F
+e@f$0F
+I"Fh10F
+(p44p(
+888,8,9t>
+0`(0p$0`$0
+p0pp0`p0z
+ `    p
+p     p
+      
+p@@@@@p
+`     p
+       
+@pHHp@
+` 0(0 p
+@@@@@@
+@@     @@
+   @@@@@
+ `     p
+@@@@@@
+       
+PP    
+@@@@@   
+         
+@@@@@@
+PP  @@
+@@@@@@@@@@@
+@@@@0@@@@
+@@@@@@@@
+  @@@@@@@  
+@@       @@
+   @@@
+~@@@|@@@@@
+@@@@@@@@@@
+@@@@@@@@@~
+Q@Q@J@J@J@D@D@
+`@@@@@@@@@@@`
+@@@   
+`           `
+@@@XdDDDDx
+8D@@@D8
+4LDDDD<
+8DD|@D8
+@@@@@@
+4LDDDL4
+@@@XdDDDDD
+@@@@@@@
+@@@@@@@@@
+@@@DHPpHHD
+@@@@@@@@@@
+f@D@D@D@D@D@
+XdDDDDD
+8DDDDD8
+XdDDDdX@@@
+4LDDDL4
+P`@@@@@
+@@@@@`
+DDDDDD<
+ @@@@@
+@@@@@ 
+@@@@@@@@@@@@
+@     
+     @
+```````
+8TPpx<
+0 ``````` 0
+@```````@
+   @@@
+000```
+~```~````~
+~````~````
+``````````
+`````````~
+p```````````p
+@@@   
+```````````
+```lvfffvl
+<f```f<
+6nfffn6
+<ff~`f<
+``````
+6nfffn6
+```lvfffff
+```````
+`````````
+```flxxllf
+``````````
+w`f`f`f`f`f`
+lvfffff
+<fffff<
+lvfffvl```
+6nfffn6
+x``````
+`````0
+fffffn6
+lll8880
+8`````
+`````8
+@@@@@@@@@@@@
+!)1:BJR[cks{
+ $(-159=AEIMQUY]aeimquy}
+    !!!!""""####$$$$%%%%&&&&''''(((())))*****++++,,,,----....////0000111122223333444455556666777788889999::::;;;;<<<<====>>>>???
+@@@@@@
+h(((((
+0HH00HHH
+@@@@@@
+@@@@@@
+@@@@@@
+@@@@@@
+PP    
+@@@@@@
+@@@@@@
+@@@@@@
+@@@@@@
+PP  @@
+PP  @@
+?LUUUUU
+'f?FO-
+@@@@@@@@@AAAAA@@@@@@@@@@@@@@@@@@
+          
+{host:{T:52085},out:{{S:0,V:0.000,I:0.000},{S:0,V:0.000,I:0.000},{S:0,V:0.000,I:0.000},{S:%d,V:%0.3f,I:%0.3f}}
+PD PPS
+PD FIX
+Load(OK)
+Input(OK)
+Realtime Current:
+TYPE-C
+Charge Mode
+Charge Voltage
+Please use the buttons to select the screen display language
+Switch Curve
+Direct Conn
+Protocol Recognition
+Switch Pointer
+Charge Power
+Default Language Select
+Realtime Current
+@@@22)

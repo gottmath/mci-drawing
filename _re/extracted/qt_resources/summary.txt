@@ -1,0 +1,19 @@
+﻿total names 442
+[('png', 324), ('svg', 100), ('(none)', 14), ('ico', 1), ('jpg', 1), ('gif', 1), ('bin', 1)]
+--- qml/json/js/bin names ---
+0x00a36690	0df165a7	searchbox_dropdown_icon_hover_light.png
+0x00a367d0	0003ecc7	searchbox_dropdown_icon_hover.png
+0x00a36dc8	02fe37a7	server_select_bg_icon.png
+0x00a36eac	0284b2e7	tabbtn_close_icon_hover.png
+0x00a37036	02d3a407	change_name_icon_light_hover.png
+0x00a370e4	06fa2e87	tabbtn_allclose_icon_hover.png
+0x00a37366	06358aa7	change_name_icon_hover.png
+0x00a3759c	0809d367	server_select_bg_icon_light.png
+0x00a39848	007be747	switchover_icon.png
+0x00a39f04	0b5cf067	btnUpdate_hover.png
+0x00a3a322	07479fc7	modify_name_hover.svg
+0x00a3aa58	05f02527	tree_open_icon_hover.png
+0x00a3ab0c	090692c7	tree_close_icon_hover.png
+0x00a3ab74	061df667	tree_open_icon_hover_light.png
+0x00a3ad4e	0ff81987	tree_close_icon_hover_light.png
+0x00a3ea14	0d3f025e	text_data.bin

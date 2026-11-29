@@ -1,0 +1,1527 @@
+JC_M_V1SE
+JC_M_V1SE_version8.20
+@%a bPF
+fLh!fH
+ "!FdH
+bHaI 0 1 "
+]I^H@1 "@0
+` `0SM
+d d0@x
+G:L@H!n
+.M "h5(F,I
+I*Fh10F
+JC_M_V1SE
+!F "(F
+P`d2F9F(F
+jFx!F 
+upgrade...
+ socket:-)
+stty -F /dev/ttyS1 speed 230400
+syscfg encode /root/JC_M_V1SE.bin
+ls -la /tmp/encode
+encode
+root     root     
+jd!HC!k
+jd!HC!k
+`i(D`ap
+@"-I0H
+sendfile 
+ jcid_update_mode
+ jcxxstid
+JC_identity
+JC_version
+ack_jcxx
+JC_boot
+JC_M_V1SE_version1.0
+00180000
+update_jcxx
+JC_end
+ fail_jcxx
+end_jcxx
+jcid_wifi_update
+jcid_usbd_update
+;F*F1F F
+pGpGpG
+`BhB`BhB`BhB
+bB`Bh"
+@2B`BhB
+@2B`Bh+K
+@B`Bh*K
+B`A`iK
+BdAdpGaH
+F?H;LO
+ aea i@
+ a.`8F
+ e.`8F
+apGAapG
+`pG;JQh!
+CQ`pGp
+.JQh2K
+?!YCSh
+%Rhu]#
+A`pG@h
+Bh9F F
+* (Jbg(J
+00000000000 
+}H40Ch
+JCID_V1SE
+JCID_V1SE_
+JF9F F
+ %./0123456789adegpru
+?456789:;<=
+ !"#$%&'()*+,-./0123
+@@@@@@@@@AAAAA@@@@@@@@@@@@@@@@@@
+          
+JC_M_V1SE
+JC_M_V1SE_version8.20
+#F*F1FJH
+F"HDq"H
+"4I F)
+"0I F)
+",I F)
+"(I F)
+"#I F)
+!#*F@!
+p!#"F@!
+ `>F&`
+s"F( 1
+"9F( 1
+"9F( 1
+sF"9F( 1
+sP"9F( 1
+"9F( 1
+s9F( 1
+sP"9F( 1
+sd"9F( 1
+ SET:%d,CAP:%d,SN:%s
+F:FIF(F
+ SET:%d,CAP:%d,SN:%s
+p !&H'
+ _BATT_
+F4!hF'
+ "appid":"
+"data":
+SN:123
+"!F5 0
+"!F5 0
+"!F3 0
+s*F!F3 0
+"!F5 0
+"!F5 0
+"!F5 0
+"!F5 0
+sd"!F4 0
+FqHb0'
+RFgIb1gH'
+$ )F0F
+F)FPF'
+F)FPF'
+Fay F+
+F"yay(F#h
+ $(,048
+ "%I@ 
+ ""I@ 
+ "1F(F
+'3?KWcoooooooooooo
+&2>JVb
+ ")F@ 
+("-I+H#
+("(I(9(H#
+("!Ib1$H#
+s_"( ,
+sBF( +
+sK"( ,
+sd") +
+jMb5,]
+bMb5,]
+BMb5,]
+;Mb5,]
+ 12 ori_color success
+ "iF@ 
+ "iF@ 
+"1F5 *
+sd"1F4 *
+ "iF@ 
+ "iF@ 
+ "iF@ 
+ "iF@ 
+F$!hF!
+ "iF@ 
+*F!F0F
+ `q F7
+#CC`Ch#
+sC`ChT
+cC`ChT
+SC`ChT
+pGAbpG
+p b j 
+ ` b j)
+P b j 
+P b j)
+ "iF@ 
+ "iF@ 
+ "iF@ 
+ "iF@ 
+s"F9F) (
+sd"9F, (
+"9FXF(
+"9FXF(
+s("9FXF(
+s<"9FXF(
+s\"9FXF(
+"9FXF(
+s("9FXF(
+s<"9FXF'
+s9FXF'
+sd"9FXF'
+F*FLIMH
+ "@I@ 
+F*F6I(97H
+ "*I@ 
+sd"!F'
+RFHIb1LH
+ "0I@ 
+ "iF@ 
+#12345>>>>>>6x
+1FBk F
+H@xc($
+qHq"F1F
+wH@ye(
+lH@xc(%
+dH@yu(
+RHBx!F'H
+ jcxxstid
+JC_identity
+JC_User
+JC_version
+JC_reset
+JC_reboot
+syscfg -v
+JC_M_V1SE
+JC DFU
+Fac Write:
+Fac Check:
+Connection interrupted
+ Prox connect
+Prox disconnect
+Prox Write:
+ Camera connect
+Camera disconnect
+ Not support
+ Support
+ {"Board_Type":"Ori12 2and1","Mode": "Brand screen mode"}
+{"Board_Type":"Ori12 2and1"},"Mode": "Original screen mode"}
+ Remain:%d
+ {"Board_Type":"Ori12 ori","Mode":"Original screen mode"}
+{"Board_Type":"Ori13/14 2and1","Mode": "Original screen mode"}
+{"Board_Type":"Ori12 brand","Mode": "Brand screen mode"}
+{"Board_Type":" "},"Mode": "Other screen mode"}
+ jcid_update_mode
+jcid_usbd_update
+ root@127.0.0.1's password:
+*F9F0F
+*F9F0F
+@'a"`G
+@'ab`G
+*F9F0F
+*F9F0F
+json_msg
+\(J!2STB
+JB2STB
+JCID_V1SE
+UIHpSH
+AIHp?H
+/IHp-H
+6L3H@h
+2L.H@h
+`pax x
+JCID_V1SE_
+L(4%\T
+1;?Kdt
+p@"#I H
+ JC_MIPI_
+0 qIHp
+ kIHpjIN 
+#*F!F  
+`-JRh,KZ`
+F:F)F0F
+29W USB-C
+p-H@x,I
+*H@x)I
+x!IIx@
+#>JC!D 
+2H@x1I
+Hp+F'J
+)FBk F
+)FBj F
+;F2F)F
+#:F1F@F
+FD`t4%cfc
+! )F F
+Fph8Dp`p
+)FBh F
+)F Frh
+  !F(F
+r65PiRdh
+ P8(!iu
+FXRd029508MFPRRF9C+1e7071272000134001f072596263
+SUNWODA
+LISHEN
+Nanjing
+"Please connect bus and click "Det
+To get accurate position of j
+mponents, p}
+  to JC Drawing
+Open the bitmap,
+[ Bus] i
+schematic area
+dy saved 10 record
+earliest
+ will be del
+d if7 
+SOM is nU5
+etwork
+ successfull5
+Blank:
+Result
+Exit from
+Normal
+Cancel
+%&'_T+
+!FXV02732VT2PFGHIL+19065259000137
+046617263Z
+d!ZBJd
+HWEBCP
+ !"#$%&'()*+,-./0123456789:;<=>?Ufw
+&xHFpH
+jcxxkeji.
+("((!LBWH"T
+)IFeE+pU8PR8FlbO4R+khBshAEiJ/MFhSRt3H741K
+73SYdAUZlrtED1yRid2f0jFjptZuRqzw42iXYka0ZTa+KSaSdjFbgHD8h
+F8Y907654R8JG 6V3M8CCB5BBUNMMY
+871T8YJK GVAD8444
+MLB:F3X9"
+0 DBML1PDA
+G8V83837PUMJH 8V2689GBAC6CS
+5D8395GVLXJT 0L0.
+ZG2C84070 H2BJVN4B
+2WRUSMPYM
+86CYMEJP K276830
+[930 1JPJNFGFR
+"+{"appid":"12", "data": 
+93143JA1HKXNAV97YBA9 HCP
+93469ZU2HXY7AQ
+935208DRJ0WYAH
+81512D86
+MA1845B21 JTSS
+3Y820204FNJ08X
+54C00VHF0VAX88WC13 BCMRMCM
+05DHXRTA6!
+70LLPJ3QLD
+471AVKDK0 L6A38BSC
+85160HTHD
+Q0B846D
+G991240NRT
+1L93ES1D9O
+3103NPJW FG
+342E13
+Y88BBELC
+36CFAW
+47K828825
+]LtX~ry
+02671V7JN1 FCAK06PB1E9U2&
+02818ZJ2N2 YN4T
+C7H02950 E87MWN
+JKhhKJJI
+MIOOIM
+CAMERA;2
+*F3F8FAF
+8. EFO
+JF9F F
+QA2F+F
+(FAFGF"F
+HF1F*FCF
+JF1F F
+FPFYFBF
+'bi=F9F
+OFKFc(
+:F'F:?
+" 0!7"
+WriteiPhone: 
+FCF:F1F(FE
+FBF9F0F
+FJF)F F
+KFBF9F0F
+KFBF9F0F
+]K2F9F
+OK2F9F
+ CheckM8.ipa
+ CheckM8
+Details
+Face ID
+TrueTone
+ Face ID Details
+ FaceID:
+                       
+                       
+Normal             
+Abnormal            
+Dot code:
+Result:
+ Original code
+Judge by self
+Non original code
+IR.camera:
+Floodlight:
+Components Test
+ Model:
+Face ID:
+True Tone:
+Normal  
+Abnormal
+Phone screen off/on twice...
+ True Tone Details
+ True Tone:
+                     
+                     
+Normal                  
+Abnormal                
+Ambient L:
+Result:
+Original code
+Judge by self
+Cover code:
+Gx)F8F
+ Fac GetActSta
+ Fac Act
+Fac GetActRes
+Fac Check:
+ },{216}
+Check  is complete!
+Check  failed!
+ Fac Read
+Remove redundant modules!
+F&F@!hF
+iPhone 
+%s(%s)
+       
+ Remain:%1d
+ {"appid":"%d", "data":
+ CycleClear
+  Cycle   
+Copy 4item
+Write4item
+BackupData
+Write Data
+ Activate 
+   Read   
+ Write SN 
+Health100%
+  Health 
+ Exit 
+ Restore  
+ Select
+( pG) 
+F)F F-
+ Write Firmware
+ Backup  FW
+Standard FW(Fast )
+ Super   FW(Fast )
+Standard FW(Depth)
+ Super   FW(Depth)
+#""STB
+#BF!F0F&
+ Firmware Select
+!      
+$ 1F(F
+No battery detected
+{No batt detected}end
+Batt does not match
+Write failed
+Write successfully
+Not find FPC
+Activate the success
+Activation failed
+{Batt is not supported}end
+{Failed to read all}end
+File error!
+MsgBox:FpcOnlySpVnReg
+MsgBox:DevNotSpVnFpc_V1SE
+"FULL": "
+"TIMES": "
+"DESIGN": "
+"ID": "
+"SN": "
+"FACTORYNUM": "
+This model doesn't need to be repaired!
+ Restore
+          Select models
+       
+                             
+!     
+Under development, please connect JCRepair operation first!
+      
+  Activate 
+Unactivate
+          
+%d(%d%%)
+%0.3fA
+%0.2fV
+                               5SE-7P
+!     
+Pls connect 5SE-7P to JCRepair to operate!
+                                   
+!         
+This model doesn't need to be repaired!
+?ACEGIKMOQ
+IKMOQSrUWY[
+XS Max
+11 ProMax
+12/12 Pro
+12 mini
+12 ProMax
+13 mini
+13 Pro
+13PM/14PL
+14 Pro
+14 ProMax
+iPxd Air3
+iPxd mini5
+iPxd 5
+iPxdPro9.7
+iPadPro3 12.9
+iPxd Air4
+15 Plus
+15 Pro
+15 ProMax
+;F2F)F F
+;F2F)F F
+[%d]{%s}
+9;=?ACEG
+IKMOQSUWY[]_aceg
+VXZ\^hkpsvyn
+ No battery detected
+Readed successful
+Clear success
+Clear failed
+Battery clearing...
+Battery is Reading...
+Please backup chip data
+Backing up chip data
+Data has been written
+The battery not support
+Data write failed
+Battery is writting...
+Writted successful
+Battery write failed!
+Battery do not match
+The battery not support write
+ "Write" exits automatically
+Activate the success
+Activation failed!
+Deactivate successfully
+Deactivate failed!
+Data is being modified...
+Data modification completed
+Data modification failed!
+Please activate
+Abnormal battery reading
+ reading...
+ Activation of...
+Battery write completed
+No repair cable detected
+lease backup Batt data
+Support original battery
+Don't have to activate
+This model does not support
+Battery have been detected
+ Please select
+ <%s>file Backup OK
+<%s>file Backup fail
+<%s>file writing OK
+<%s>file write fail
+Whether to write<%s>?
+Chip data%03d Backed up
+9;=?ACEG
+IKMOQSUWY[]_aceg
+TVXZ\fhnqtwl
+Whether to write data%03d
+Writing backup data%03d
+<%s>file backed up %d%%
+<%s>file Writing %d%%
+<%s> Restoring...%d%%
+<%s> Restore success
+<%s> Restore failed!
+;F2F)F F
+;F2F)F F
+ h(D `
+A#2F@!
+A#2FB!
+A#2FD!
+#2FF!'H
+ _FACE_
+ Model conversion failed!
+JC_FACE
+ %04d.bin
+ I`C Checking
+I`C Breakage
+ I`C Normal
+Burning
+Burn failed
+Burn success
+Check failed
+Check success
+Burn End
+iOS13,
+l$(4,08<@lD
+XS Max
+XS/XSM
+11 Pro
+11Pro/M
+12/Pro
+12 mini
+12 Pro Max
+12PM/13/mini
+13P/ProMax
+14/Plus
+14P/ProMax
+R.12P/PM
+R.13/14
+"9F0F%
+#'J9F0F%
+      
+iPhoxe
+ {"msg":"Module not connected"}
+$,K4JIHGFEDCBA@?>=
+No FPC detected
+The module is connected!
+Remove redundant modules!
+No FPC detected!
+Pls trust the V1S computer!
+Pls test&read the phone info!
+Kernel booting...
+Chip Communication Abnormal!
+Not JC FPC!
+FPC binding failed!
+FPC binding successful!
+Pls the phone to Normal Mode!
+Phone and FPC do not match!
+Unbundling
+Unbundling failure!
+Unbundling is complete
+FPC test completed
+Testing
+Pls. click Cloud Burn
+Cloud fail or phone bound !
+Pls.connect phone first!
+ Ensure
+Cancel
+ReadData
+BurnData
+Unbind
+  Exit  
+ ;F2F)F
++F:FIF
++F:FIF
+ 02_FACE
+IHpHx/
+  Exit 
+Unbind Now
+  Please connect the iPhone to V1SE,and then click "Unbind Now"
+ CheckM8
+XR-14PM,iOS
+15-16.1.2
+ b8 2d 28 23 f1 15
+hexdump  -C  /etc/mac
+rm /etc/mac
+$ H@x@
+ No such file or directory
+cat /etc/toolsversion
+ 17251
+ls -l /usr/bin/idevicecrashreport 
+ Chip and FPC do not
+match,this chip only
+supports X/XS/XR
+/XSMAX model.
+supports 11/11Pro
+model.
+X/XS/XR/XSMAX
+11/11Pro
+JC_FLOOD_ILL_A0_V
+ M34128FCS6
+ M34128FCS6-
+%s%04d
+AT24C08
+AT24C08-
+2F)F F
+ *IHp&H
+                           
+!             
+Copy file is complete!
+Copy file...
+ Face Cmp Err!
+Face Cmp OK!
+ D I@9
+ ls %s%s
+No such file or directory
+head -c 128 %s%s  | grep "<html>"
+<html>
+rm /tmp/encode
+cp %s%s /tmp/encode
+ ls %s%s
+No such file or directory
+ rm /root/JC_batt_Res_V*.tar.gz
+head -c 128 %s%s  | grep "<html>"
+<html>
+#"F)FHF
+# "< 9
+Close Tips
+;F2F)F F
+Original
+Activation Repair
+ Connect Phone 
+ORIG FaceID   
+Fast Charge   
+ACTV voltage
+Network       
+Activate
+      
+%s(%d)
+ Activate
+Unactivate
+          
+Cloud Burn
+ Model:
+*H"F1F
+  Activated, write the dot matrix data to the external cable.
+ FACE Test
+Model:
+4 x{(A
+ Fac Detect
+ Fac Read
+ Low Battery!
+ IIC Breakage
+Reading failed!
+Chip data is empty and cannot be saved
+ Fac write:
+ Unable to bind
+MC_V3.10
+ Burning failed!
+ Verification failed!
+Burning is complete
+MsgBox:RecMcV1.1
+Burning is complete %s
+Fac Write:
+ Data reception failed,please try again!
+ MsgBox:FpcOnlySpVnReg
+ %016llX
+JC_FACE_
+JC_KEY_FLI_V
+JC_FACE_MA_V
+  Activation failed, please try chip or FPC solution repair!
+Ex)F H
+;F2F)F F
+ JC_FACE_ACT_HARD_V1.00   
+JC_FACE_ACT_HARD_V2.00   
+JC_FACE_ACT_HARD_V3.00   
+                                  
+!      
+                              Unable to bind,more than 5times!
+ %04d.bin
+Burning will overwrite 
+the original data.Do youwant to continue burn?
+  Read 
+Activation
+CloudBackup
+Cloud Burn
+Ensure
+Cancel
+0"iF8F
+ Face Cmp Err!
+ Face Cmp OK!
+   p`p
+'2F)F F
+$ )F0F
+ay#J F
+ MC_V3.10
+iy J(F
+ 94y82np0o4YrG5Od
+F3FJFQFhF
+94y82np0o4YrG5Od
+/tmp/faceDownFile_
+/tmp/encode
+%s%s.bin
+rm %s*.bin 
+rm %s %s 
+cat %s 
+syscfg encode %s 
+No such file or directory
+94y82np0o4YrG5Od
+%s                
+94y82np0o4YrG5Od
+ responseData
+curl --get --data-urlencode 'srnm=%s' %s/api/v1/file/bin/list 
+message
+response success
+C_FACE_SL_V2.00_XI
+ C_FACE_SL_V2.00_X
+JC_FACE_
+V3.00_XI
+V3.00_X0
+V1.00_X3
+`Q`)I&H
+ {"msg":"OK"
+%s,"response":"%d"
+PJPKNI
+LJLKHI
+ Activation successful
+Activation failed
+ Activating...
+@{"msg":"OK"
+%s,"response":"%s"
+ %s,"faceId":"%s"
+@%s,"voltage":"%dmv"
+FJJJK F)F
+FCJCK F)F
+"@K F)F
+ {"msg":"OK"
+ %s,"model":"%s"
+%s,"Board ID":"%d"
+%s,"act":"%d"
+%s,"fusing":"%d"
+%s,"iic":"%d"
+ %s,"isJC":"%d"
+%s,"power":"%d"
+%s,"verify":"%d"
+5BUey2p0oJd61y08
+ responseData
+usageCount
+h;F"FH
+%s"serialNo":"%s",
+%s"ecid":"%s",
+%s"userId":" ",
+%s"deviceId":"%s",
+%s"deviceModel":"V1SE_PD V1.1",
+%s"deviceModel":"V1SE_NP V1.1",
+ %s"faceId":"%s",
+%s"activationStatus":"success",
+%s"activationStatus":"fail",
+@%s"voltage":"%dmv",
+%s"phoneModel":"%s"
+5BUey2p0oJd61y08
+ message
+response success
+RFAFHF
+RFAFHF
+Fx1FRH
+ {"msg":"%s"}
+ %s,{216}{"model":"%s"},{216}
+"%(+.147
+XS/XR/XSMAX
+IPAD A12
+14/Plus
+14Pro/Max
+15/Plus
+15Pro/Max
+12 Series
+ 15 Series
+13/15 Series
+13/15 
+p)FHF 
+ createTime
+ %02d  %19s
+F"F9F0F
+"F1F@F3
+2F!FGH
+94y82np0o4YrG5Od
+echo -n %s > /tmp/_face_upload_%s.bin 
+cat /tmp/_face_upload_%s.bin 
+ syscfg decode /tmp/_face_upload_%s.bin 
+mv /tmp/decode /tmp/face_upload_%s.bin 
+%02X%02X%02X000%02X%02X%02X%02X
+ 94y82np0o4YrG5Od
+ 94y82np0o4YrG5Od
+IfCl..
+ inst..
+pfcl..
+ inst..
+94y82np0o4YrG5Od
+ No such file
+Not Find Crash Reports!
+ /tmp/myReports/
+cat /tmp/myReports/%s | grep "panicString" 
+diagdata00
+diagdata01
+diagdata02
+diagdata03
+diagdata04
+diagdata05
+/@0000
+<string>
+FrontIRCameraModuleSerialNumString
+ FrontIRStructuredLightProjectorSerialNumString
+<data>
+rosaline-serial-num
+ambient-light-sensor-serial-num
+coverglass-serial-number
+ cat %s | grep -A 8 '%s'
+diagstart
+rm -rf /tmp/myReports >> /dev/NULL &
+mkdir /tmp/myReports >> /dev/NULL &
+rm /tmp/diagdata* >> /dev/NULL &
+idevicecrashreport -k -e /tmp/myReports >> /dev/NULL &
+syscfg diagstart 
+ diagdata00
+ls /tmp 
+diagstop
+syscfg diagstop 
+diagdataface
+syscfg encode /tmp/diagdataface && cat /tmp/encode 
+ls /tmp/myReports/panic* | tail -n 1 
+ /tmp/myReports/
+cat /tmp/myReports/%s | grep "panicString" 
+;F2F)F F
+IIzArpGnF
+KF"F9F0F
+2FiF(F
+:F1F(F
+date +"%%Y-%%m-%%d,%%H:%%M:%%S" 
+sendfile %d %d
+No such file or directory
+ 94y82np0oBatt5Od
+fileName
+fileName
+/tmp/phone.txt
+ rm %s
+ideviceinfo  -k  MarketingName  >%s 2>&1 &
+ cat %s
+No device found
+ iPhone 15
+ iPhone X
+iPhone XS/XR/XSMax
+iPhone 11
+iPhone 12
+iPhone 11Pro
+iPad A12
+iPhone 13
+iPhone 14/Plus
+iPhone 14Pro/Max
+iPhone 15/Plus
+iPhone 15Pro/Max
+  ``` "
+ProductVersion:
+Jan 11 2024
+"aI"1cH
+,"^IB1dH
+"EI"1MH
+,"8IB1AH
+,"5IB1>H{0
+U1580 U1400 U1401 U1601 J2118
+U3800 U2300 U3700 U4500
+U1801 U2101 U4601
+J4300 J6400
+U1202 U1501 U1502 U1700
+U2000 U4000 U4020
+U1801 U3703 U3701 U4001 U2301
+U2700 U5600 U5660 U6110 J6400
+U2700 U6110 J6400
+J1111 J2019
+J3100 J4200 U4050
+U3301 J4503
+U3301 J4200 U5000 
+syscfg
+2F)F F
+A{CzCsCyCrCxCqAp
+#F:F1F
+#F:F1F(F
+3F*F!F
+jcxxkj@socket:-)
+V1SE_FW_V3.0
+ /mnt/%s
+Testing U disk!
+No such file or directory
+ls /dev/sda*
+U disk test timeout!
+Pls insert the U disk!
+U disk drive detected!
+mounting...!
+mount /dev/%s /mnt
+Mount timeout!
+ failed:
+Unable to mount U disk!
+Mount is failure!
+ls /mnt/%s
+The query mount timed out!
+Mount is succeed!
+cat %s/toolsversion
+Checking a file timed out!
+It is the latest version,no
+ need to upgrade!
+               
+ File check completed!
+U disk file error!
+To upgrade...
+The upgrade takes about 2 mins
+Please be patient.
+mtd -q write %s/v1sefw3.0rc9  /dev/mtd3
+To upgrade the timeout!
+                         
+                   
+F;F2F)F F
+3F*F!F
+@jcxxkj@socket:-)
+reboot 
+ starting command prompt
+ iicOK
+syscfg iic 
+ Kernel boot failure
+Please exit and try again!
+The kernel has started
+Pls insert U disk to upgrade
+Upgrade is complete!
+Restarting Knenel...
+ umount /dev/%s
+No such file or directory
+                         
+                   
+Data is being recovered...
+Restart to complete!
+ rm /tmp/netok
+:x+F1F F
+*x#F1F8F
+:x+F1F F
+ xPD p x
+$0*FIF0F
+G#F*F1F@F
+%0"F0F
+G+F"F1FPF
+ZFIFPF
+(h `)y(h
+``)y(h
+F!F(F.
+      
+iPhone
+%0"F9F0F
+GCF*F!F0F
+$0*FHF
+F"F)FHF
+2F)F8F
+ Health
+           Efficiency
+           
+ Cycle
+           Cycletimes
+          
+ Chip model
+Chip capacity
+Current file
+ iPh12 3rd Screen
+iPh12 
+iPh12 ori.Screen
+iPh12 
+iPh12 2And1 board
+iPh12 
+iP12-14 2And1
+iP12-14 
+iP13-14 2And1
+iP13-14 
+Screen
+Display(MtSN)
+TP(GaussSN)
+TP(MtSN)
+TP(LCM)
+GaussSN
+GaussSN
+12 Vibrator
+Vibrator
+Vibrator code
+Repair orig color
+Crash report
+Results
+Analysis INFO
+Restore
+Reading
+Writing
+;F2F)F F
+Ensure
+Cancel
+ Entern_boot
+Fingerprint
+NSrN code
+Reading
+Writing
+Repair Battery
+Cycles
+Restore
+Repair fingerprint
+Restore
+ Quit Boot Success
+Restore
+Restore
+x`"!F(F
+ {"pack":"%d", "msg":"%s"}
+Online...
+Quit Online
+Screen
+12 Vibrator
+Vibrator
+ JCunlock
+94y82np0o4YrG5Od
+FWP14028ZS8Q948DN
+#'J9F0F
+`"nIpH
+Face Permission Err!
+Face Permission OK!
+ rm %s;touch %s
+syscfg
+ideviceinfo | grep  ProductVersion >>%s &
+syscfg diagc AppleH%dCamIn >>%s &
+idevicediagnostics ioregentry product >>%s &
+%02XBB
+ %s%02X
+ %s%02X
+%s%02X
+%s%02X
+ %s%02X
+ %s%02X
+ waiting for connection
+iproxy -s 127.0.0.1 2222 22& 
+iproxy -s 127.0.0.1 2223 44& 
+root@127.0.0.1's password:
+connect to host 127.0.0.1 port 2222: Connection refused
+ jcxxkj@socket
+alpine
+connect to host 127.0.0.1 port 2223: Connection refused
+alpine
+P"%IhF
+ V3.00
+          
+COMPASS  
+ FLOOD  
+         
+ Prox 
+         
+ JC_FLOOD_ILL_A0_V
+ Module not connected
+Remove redundant modules!
+ Receive FPC Test
+ Bind model 
+Bind ECID 
+Result 
+ USB model 
+FxH3F*Fx
+Prox Detect
+ {"model":"%s","make":"%s","IIC":"%d","Vesion":"%s"}
+Chip and Receive FPC model do not match
+Prox Reset
+IIC Breakage
+Not JCID FPC
+Reset fail!
+Reset OK!
+Prox Read
+Read failed
+ Prox Write:
+ Receive FPC Test
+         
+             
+IIC Normal  
+IIC Abnormal
+."!Fb 
+ state:
+Cloud 
+jailbreak
+Ensure
+Cancel
+Unbind
+1FOH 0
+ ERROR: Could not connect to lockdownd
+ No device found
+app_licens_tool -a &
+;SerialNumber: 
+%016llX
+iPhone
+6s Plus
+6 Plus
+7 Plus
+8 Plus
+XS Max
+11 Pro Max
+11 Pro
+12 mini
+12 Pro Max
+12 Pro
+13 mini
+13 Pro Max
+13 Pro
+14 mini
+14 Pro Max
+14 Pro
+14 Plus
+15 Pro Max
+15 Pro
+15 Plus
+SE (2nd generation)
+SE (3rd generation)
+%DOazO
+`z`#*F9F
+`z`#*F9F
+`z!#*F9F
+`z!#*F9F
+'4KXq~
+9876543210/.-,+*)('&%$O
+Not connected
+Connected
+Reading data...
+Read underlying file 
+%s%03d
+Whether to write default data
+ Whether to write data-
+%s%03d%s
+Writing data...
+Writed OK,Verifying data...
+Data verified correct
+Data verification error
+Write data completion
+Data write failed
+Writing true tone...
+Read data completed.
+Reading data failed.
+Does not support writing.
+data error.
+Please read the data
+Read Fingerprint SN 
+Does not support writing
+No non-original screen yet!
+Read the data first!
+MtSN Error,unable to write
+SX data,LG screen is not sup!
+TP(MtSN)Error,unable to write
+;F2F)F
+*Fd!0F
+*Fd!0F
+*Fd!0F
+Signed successfully
+#RFIFhF
+*yQFHF
++yQFHF
+#:F1F(F
+[F*F!F8F
+F:F)F0F
+F2F)F F
+ 8`9F0F
+AF0F#i"h
+CFJF9FPF
+CFJF9FXF
+$+71CFJF9F F
+CFJF9F F
+CFJF9F F
+CFJF9F F
+BF9F F
+FIF8Fjh
+FIF8Fjh
+h@\08d!
+9F(F"i
+%F)F0F
+`%`&q a`a F
+F!F(F$
+#!F(F$
+"!F(F$
+0)T(F,
+FhAF8F
+CF*FQF
+[FJFQF
+(]RFIF
+0][FJF)F
+KFBFQF8F
+KFBFQF8F
+CF:F1F(F
+%016llX
+ !#Hb0
+^I!1fH
+@",IB1@H
+ ")I!10H!0
+!"&I-H
+ syscfg print NSrN 
+ <key>CycleCount</key>
+ iPhone 6-6P
+iPhone 7-8P
+iPhone 6S-6SP
+iPhone 5S-SE
+ },{216}{"model":"%s"},{216}
+{"msg":"OK"
+ %s,"model":"%s"
+ %s,"Board ID":"%d"
+ %s,"result":"%d"
+ %s,"NTC":"%d_%d"
+ %s,"Fuse":"%d"
+ %s,"isJC":"%d"
+ %s,"act":"%d"
+%s,"fusing":"%d"
+%s,"SN":"%s"
+%s,"SN":"null"
+ %s,"S":"%d"
+%s,"A":"%d"
+%s,"D":"%d"
+%s,"B":"%d"}
+#F:FIF
+#F:FIF
+<integer>
+{"Face":"%d","Batt":"%d","Prox":"%d"}
+pcH@zp
+ x(p(x
+(7II;C
+ AxByBpCzCqC{CrAs
+               
+ Abnormal
+ Abnormal
+Normal
+ unactivated
+          
+%016llX
+             
+unactivated %s
+ %s %s
+ IIC Abnormal
+Empty data
+         
+             
+Normal  
+Abnormal
+No.%04d
+         
+             
+Normal  
+Abnormal
+Battery FPC cable has limited capacity to the min 82%
+          
+%016llX
+               
+ Abnormal
+!#%')+-/1357AE9;=G?IKO
+UWSQMYC[]
+_begimosuwqy{}
+ %04u.bin
+o!#9%')+-/135AE7;=G?IKO
+UWSQMYC[]
+_begikmrtvpxz|
+ Module not connected!
+The module is connected!
+reading... 
+Read the end!
+Reading failed!
+Burning is complete
+Burning failed!
+Verification failed!
+I2C Breakage
+Burning...
+Checking...
+Please connect the module!
+Remove redundant modules!
+Please read data first
+Model conversion failed!
+Verification failed!!!
+Data is empty.Save failed!
+Data exception.Save failed!
+Low Battery
+Test Normal
+Please Test
+Chip fuses,Anode fails!
+The Chip fuses!
+May be not Good welding!
+The FPC function is normal!
+New JCID Face FPC
+Chip damage or IIC Breakage!
+Has the MOS tube been shorted.
+Fuses,Please replace the IC!
+Data does not match model
+Measurable glow after repair
+ In a network connection
+Please authorize the iPhone
+Please connect your phone
+Querying...
+Query successful
+The query failed
+Downloading...
+Response failed
+Download failed
+The request timed out
+No backup data
+Unknown exception
+Backup failed
+Backup...
+Backup successful
+Unsupported models
+Phone model mismatch
+activation board is not conn
+Non-original Face ID cable!
+Board does not have PD power
+Already activated!
+Failed, please try again!
+Activation successful!
+No more activations!
+Activating...
+Binding failed,5 times!
+13/14 is not supported yet
+No fused,no need to repair
+IIC abnormal.Can't activate!
+ overcurrent(%u)
+ %04u.bin Saved
+!#%')+-/13579;=?3
+No FPC detected
+The module is connected!
+Remove redundant modules!
+No FPC detected!
+Pls test&read the phone info!
+ Chip Communication Abnormal!
+JC FPC was not detected
+FPC binding failed!
+FPC binding successful!
+Pls the phone to Normal Mode!
+Phone and FPC do not match!
+Unbundling failure!
+Unbundling is complete
+FPC test completed
+Pls unbinded or jailbreak!
+Cloud data acquisition...
+Have cloud data
+No cloud data
+Unconnected network
+Jailbreak data query...
+Have jailbreak data
+No jailbroken data
+Can bind data
+Cannot bind data
+F=FFFO
+F=FFFO
+             
+undetected
+ Click Trust
+DFU Mode
+Recovery Mode
+Unsupported
+by0:#y0;
+ %d-%d%d-%d%d
+d"n!F 
+X-Vibrator
+(Buckle into the base as shown)
+Other vibrators are inserted into the base as shown in 7P.
+7P-Vibrator
+ JCID Battery
+Battery Info
+Model   : 
+MCU_chip: 
+Des_CAP : 
+Act_CAP : 
+Full_CAP: 
+CycleCnt: 
+Temp    : 
+Current : 
+Voltage : 
+Limit V: 
+Mane SN : 
+Prod SN : 
+Factory : 
+Date    : 
+iPhxne%s
+No battery detected
+          
+Forged 
+Original 
+%siPhxne
+ %d-%d%d-%d%d
+2FAF(F
+2FAF(F
+2FAF(F
+2FAF(F
+2FAF(F
+2FAF F
+Reading
+Writing
+TP Fix Display
+15 Reading
+15 Writing
+2F!FhF
+Notice:Only after exiting can you pull out the U disk
+Upgrade
+ Firmware upgrade
+ ls %s%s
+No such file or directory
+Checking the network...
+jcid_wifi_update
+sd"!F, 
+"appid":"
+ "data":
+"iF(F!
+Activation
+ "SN": "
+d `CK!
+d `C?!
+Reading
+Writing
+;F2F)F F
+ iPhxne %-6s 
+iPhxne %-3s 
+ %sStandard FW
+%sSuper FW
+`RhZ`0
+ JC_batt_Res_V1.0/
+/tmp/encode
+Device ID
+ %s(%d/%d/%d)
+English
+ %d/%d/%d
+current version:
+latest version:
+2F;F@FIF
+"%K F1F
+3F#"(F
+SF!F8F
+0123456789abcdef
+0123456789ABCDEF
+*F!FhF
+  %H@i
+No such file or directory
+cp %s %s
+/tmp/encode
+94y82np0o4YrG5Od
+rm /tmp/%s %s 
+cat %s 
+syscfg encode %s 
+No such file or directory
+94y82np0o4YrG5Od
+ responseData
+2FYFPF
+No such file or directory
+userId
+SFSDGVNJOQBNMZ19
+3FJFAF
+94y82np0o4YrG5Od
+94y82np0o4YrG5Od
+curl --get --data-urlencode 'srnm=%s' %s/api/v1/file/bin/list 
+ message
+response success
+responseData
+ ls %s%s
+No such file or directory
+rm -r %s%s
+tar -xzf %s%s -C %s &
+ {"msg":"Connection interrupted"}
+ {"msg":"Module not connected"}
+48;FBF I
+ {"msg":"Module not connected"}
+ 94y82np0o4YrG5Od
+{"msg":"Test OK","datas":"%s"}
+ {"msg":"Data parsing failure"}
+{"msg":"%d"}
+ wlen 
+app_licens_tool -a
+ Scan the QR code for instructions.
+ head -c 128 %s%s  | grep "<html>"
+<html>
+e$4H(8
+9"0I0H
+ 12 MIPI success
+12 MIPI fail
+  True tone writing success
+  Writing failed,probably select the wrong screen mode
+  True tone writing failed

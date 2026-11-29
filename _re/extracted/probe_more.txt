@@ -1,0 +1,78 @@
+=== JCID_D11_offical_standard.json ===
+{
+	"child":[
+		{
+			"child":[
+				{
+					"child":[
+						{
+							"file": "iPhoneX_J5800.zip",
+							"id": "iPhoneX J5800",
+							"name_cn":"iPhoneX触摸小板",
+							"name_en":"iPhoneX J5800"
+						}
+					],
+							
+					"id": "iPhoneX Series",
+					"name_cn":"iPhoneX系列",
+					"name_en":"iPhoneX Series"
+				}
+			],
+					
+			"id": "iPhone Series",
+			"name_cn":"iPhone系列",
+			"name_en":"iPhone Series"
+		},
+		{
+			"child":[
+				{
+					"child":[
+						{
+							"file": "Hulu_J2.zip",
+							"id": "Hulu_J2",
+							"name_cn":"Hulu_J2",
+							"name_en":"Hulu_J2"
+						},
+						{
+							"file": "Hulu_J3.zip",
+							"id": "Hulu_J3",
+							"name_cn":"Hulu_J3",
+							"name_en":"Hulu_J3"
+						},
+						{
+							"file": "Hulu_U1.zip",
+							"id": "Hulu_U1",
+							"name_cn":"Hulu_U1",
+							"name_en":"Hulu_U1"
+						}
+					],
+							
+					"id": "Hulu Series",
+					"name_cn":"葫芦IC",
+					"name_en":"Hulu IC"
+				}
+			],
+			
+			"id": "Customized Series",
+			"name_cn":"用户定制",
+			"name_en":"Customized by users"
+		}
+	],
+	
+	"id": "root",
+	"name_cn":"root",
+	"name_en":"root"
+}
+
+=== localVer chunks ===
+localVer_chunk0.txt '{\n    "userId": "hfihtdxx@tyzziz.qzz.io"\n}\n'
+localVer_chunk1.txt '23:44:30'
+localVer_chunk2.txt '\x0f\x00\x00\x00carHelp2MM4.jar\x0e'
+
+=== device_temporary_config decoded analysis ===
+len 26816 head 9b bb 75 40 00 66 9f 17 1a e5 f8 19 aa 3f 4f f2 82 55 6a 4f 5f 9a 95 a7 71 76 61 83 f6 57 f2 9c 1f 01 04 c4 48 f6 74 cc af 69 02 fc 6f 54 07 8e 44 03 d2 70 97 37 cf 46 4c 93 9d 90 bd ec a5 ef
+zlib wbits 15 fail Error -3 while decompressing data: incorrect heade
+zlib wbits -15 fail Error -3 while decompressing data: invalid distanc
+zlib wbits 31 fail Error -3 while decompressing data: incorrect heade
+zlib wbits 47 fail Error -3 while decompressing data: incorrect heade
+strings: []

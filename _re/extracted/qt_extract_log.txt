@@ -1,0 +1,61 @@
+﻿Source: C:\Program Files (x86)\JCI Drawing\JCI Drawing.exe (51931136 bytes)
+Scanning QResource name tables ...
+Recovered 442 unique resource names from 1 table(s)
+  main table: 0xa35cf0 .. 0xa3ea34 (442 entries)
+  examples: ['imgs', 'JCI_CAR.ico', 'contents_widget', 'AiXun', 'dialog', 'message_box', 'login_dialog', 'microscopy_widget']
+Raw blobs: 331 PNG, 401 JPEG, 90 SVG, 11 zlib streams
+  saved 331 .png files into png/
+  saved 401 .jpg files into jpeg/
+  saved 90 .svg files into svg/
+  saved 11 .bin files into zlib/
+  14 extensionless resource names saved
+  struct table @ 0xc504b4, stride 24, 20 entries saved
+  struct table @ 0xc50694, stride 24, 20 entries saved
+  struct table @ 0xc50874, stride 24, 20 entries saved
+  struct table @ 0xc519c4, stride 24, 20 entries saved
+  struct table @ 0xc543d4, stride 24, 20 entries saved
+  struct table @ 0xc55174, stride 24, 20 entries saved
+  struct table @ 0xc569a4, stride 24, 20 entries saved
+  struct table @ 0xc59df4, stride 24, 20 entries saved
+  struct table @ 0xc5cb64, stride 24, 20 entries saved
+  struct table @ 0xc5f4b4, stride 24, 20 entries saved
+  struct table @ 0xc6a1b4, stride 24, 20 entries saved
+  struct table @ 0xc6bd14, stride 24, 20 entries saved
+  struct table @ 0xc6c9e4, stride 24, 20 entries saved
+  struct table @ 0xc76264, stride 24, 20 entries saved
+  struct table @ 0xc78464, stride 24, 20 entries saved
+  struct table @ 0xc78644, stride 24, 20 entries saved
+  struct table @ 0xc78824, stride 24, 20 entries saved
+  struct table @ 0xc78a04, stride 24, 20 entries saved
+  struct table @ 0xc7a694, stride 24, 20 entries saved
+  struct table @ 0xc7a874, stride 24, 20 entries saved
+  struct table @ 0xc7aa54, stride 24, 20 entries saved
+  struct table @ 0xc7ac34, stride 24, 20 entries saved
+  struct table @ 0xd2dafc, stride 24, 20 entries saved
+  struct table @ 0xd2e02c, stride 24, 20 entries saved
+  struct table @ 0xd2e20c, stride 24, 20 entries saved
+  struct table @ 0xd2e3ec, stride 24, 20 entries saved
+  struct table @ 0xd2e764, stride 24, 20 entries saved
+  struct table @ 0xd2e944, stride 24, 20 entries saved
+  struct table @ 0xdc69b4, stride 24, 20 entries saved
+  struct table @ 0xdc6b94, stride 24, 20 entries saved
+  struct table @ 0xdc6e44, stride 24, 20 entries saved
+  struct table @ 0xdc7024, stride 24, 20 entries saved
+  struct table @ 0xdc7220, stride 24, 20 entries saved
+  struct table @ 0xdc7400, stride 24, 20 entries saved
+  struct table @ 0xdc76e0, stride 24, 20 entries saved
+  struct table @ 0xdc78c0, stride 24, 20 entries saved
+  struct table @ 0xdc7ba0, stride 24, 20 entries saved
+  struct table @ 0xdc7d80, stride 24, 20 entries saved
+  struct table @ 0xdc8060, stride 24, 20 entries saved
+  struct table @ 0xdc8240, stride 24, 20 entries saved
+  struct table @ 0xdc8520, stride 24, 20 entries saved
+  struct table @ 0xdc8700, stride 24, 20 entries saved
+  struct table @ 0xdc8f50, stride 24, 20 entries saved
+  struct table @ 0xdc9130, stride 24, 20 entries saved
+  struct table @ 0xdc945c, stride 24, 20 entries saved
+  struct table @ 0xdc963c, stride 24, 20 entries saved
+  struct table @ 0xdc9e5c, stride 24, 20 entries saved
+  struct table @ 0xdca03c, stride 24, 20 entries saved
+Struct tables found: 48
+TOTAL FILES WRITTEN: 833

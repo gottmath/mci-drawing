@@ -1,0 +1,6 @@
+candidate last entry 0xa3ae54 (10727044, 'arror_border_icon.png')
+candidate last entry 0xa3ae84 (10727114, 'dottedline_border_icon_light.png')
+chained backwards entries: 0 start 0xa3aed5 end 0xa3aed5
+ ...
+before start: 6e 00 5f 00 6c 00 69 00 67 00 68 00 74 00 2e 00 70 00 6e 00 67 00 00 00 00 00 00 00 00 00 00 00
+after end  : 02 00 00 00 02 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 02 00 00 00 0c 00 00 00 03 00 00 00 00 00 00 00 00 00 00 00 0e 00 01 00 00 00 01 00 00 00 00 00 00 01 9a 62 c0 0c 23 00 00 00 4e 00 02 00 00 00 68 00 00 01 56 00 00 00 00 00

@@ -1,0 +1,106 @@
+	小艾小艾	Hello, Aisha	Привет, Аиша
+	连接电源	Connect power	Подключите питание
+	断开电源	Disconnect power	Отключите питание
+	系统设置	System settings	Настройки системы
+	浅色模式	Light mode	Светлый режим
+	打开声音	Sound ON	Звук ВКЛ
+	关闭声音	Sound OFF	Звук ВЫКЛ
+	切换中文	Switch to Chinese	Переключить на китайский язык
+	切换俄文	Switch to Russian	Переключить на русский язык
+	检查更新	Check update	Проверить обновление
+	下载更新	Download update	Загрузить обновление
+	确定	Confirm	Подтвердить
+	取消	Cancel	Отменить
+	还原出厂	Reset	Сбросить
+	M一通道	M one channel	M один канал
+	M二通道	M two channel	M два канал
+	M三通道	M three channel	M три канал
+	保存	Save	Cохранять
+	曲线界面	Curve interface	Кривая интерфейс
+	数字界面	Digital interface	Цифровой интерфейс
+	解除锁定	Unlock	Разблокировать
+	打开网络	Network ON	Сеть ВКЛ
+	关闭网络	Network OFF	Сеть ВЫКЛ
+	主界面	Home	Главная
+	下一项	Next	Далее
+	打开安全保护	Security ON	Безопасность ВКЛ
+	关闭安全保护	Security OFF	Безопасность ВЫКЛ
+	打开DC输出	DC output ON	Выход постоянного тока ВКЛ
+	启动DC输出	Start DC output	Запуск выхода постоянного тока
+	打开一键开机	One key boot ON	Одна клавиша загрузки ВКЛ
+	启动一键开机	Start one key boot	Запуск одной клавиши загрузки
+	预览界面	Preview interface	Предварительный просмотр
+	快充界面	Fast charge interface	Быстрая зарядка
+	打开短路修复	Short circuit ON	Короткое замыкание ВКЛ
+	启动短路修复	Start short circuit	Начать короткое замыкание
+	恒流模式	Constant current mode	Режим постоянного тока
+	恒压模式	Constant voltage mode	Режим постоянного напряжения
+	C口曲线	C port curve	Кривая порта C
+	A口曲线	A port curve	Кривая порта A
+	量程三百毫安	Range three hundred milli ampere	Диапазон триста миллиампер
+	量程二安	Range two ampere	Диапазон два ампера
+	量程三安	Range three ampere	Диапазон три ампера
+	量程五安	Range five ampere	Диапазон пять ампер
+	量程八安	Range eight ampere	Диапазон восемь ампер
+	电流清零	Current clear	Текущая очистка
+	指针界面	Pointer interface	Интерфейс указателя
+	关闭输出	Output OFF	Выход ВЫКЛ
+	四点二伏	Four point two volt	Четыре целых две десятых вольта
+	四点五伏	Four point five volt	Четыре целых пять десятых вольта
+	一伏	One volt	Один вольт
+	二伏	Two volt	Два вольта
+	三伏	Three volt	Три вольта
+	四伏	Four volt	Четыре вольта
+	五伏	Five volt	Пять вольт
+	六伏	Six volt	Шесть вольт
+	七伏	Seven volt	Семь вольт
+	八伏	Eight volt	Восемь вольт
+	九伏	Nine volt	Девять вольт
+	十伏	Ten volt	Десять вольт
+	十一伏	Eleven volt	Одиннадцать вольт
+	十二伏	Twelve volt	Двенадцать вольт
+	十三伏	Thirteen volt	Тринадцать вольт
+	十四伏	Fourteen volt	Четырнадцать вольт
+	十五伏	Fifteen volt	Пятнадцать вольт
+	十六伏	Sixteen volt	Шестнадцать вольт
+	十七伏	Seventeen volt	Семнадцать вольт
+	十八伏	Eighteen volt	Восемнадцать вольт
+	十九伏	Nineteen volt	Девятнадцать вольт
+	二十伏	Twenty volt	Двадцать вольт
+	二十一伏	Twenty one volt	Двадцать один вольт
+	二十二伏	Twenty two volt	Двадцать два вольта
+	二十三伏	Twenty three volt	Двадцать три вольта
+	二十四伏	Twenty four volt	Двадцать четыре вольта
+	二十五伏	Twenty five volt	Двадцать пять вольт
+	二十六伏	Twenty six volt	Двадцать шесть вольт
+	二十七伏	Twenty seven volt	Двадцать семь вольт
+	二十八伏	Twenty eight volt	Двадцать восемь вольт
+	二十九伏	Twenty nine volt	Двадцать девять вольт
+	三十伏	Thirty volt	Тридцать вольт
+	三十一伏	Thirty one volt	Тридцать один вольт
+	三十二伏	Thirty two volt	Тридцать два вольта
+	四点一安	Four point one ampere	Четыре целых одна десятая ампера
+	两安	Two ampere	Два ампера
+	一安	One ampere	Один ампер
+	二安	Two ampere	Два ампера
+	三安	Three ampere	Три ампера
+	四安	Four ampere	Четыре ампера
+	五安	Five ampere	Пять ампер
+	六安	Six ampere	Шесть ампер
+	七安	Seven ampere	Семь ампер
+	八安	Eight ampere	Восемь ампер
+	加零点一伏	Add zero point one volt	Добавьте ноль целых одна десятая вольта
+	加零点二伏	Add zero point two volt	Добавьте ноль целых две десятых вольта
+	加零点五伏	Add zero point five volt	Добавьте ноль целых пять десятых вольта
+	减零点一伏	Minus zero point one volt	Минус ноль целых одна десятая вольта
+	减零点二伏	Minus zero point two volt	Минус ноль целых две десятые вольта
+	减零点五伏	Minus zero point five volt	Минус ноль целых пять десятых вольта
+	加零点一安	Add zero point one ampere	Добавьте ноль целых одна десятая ампера
+	加零点二安	Add zero point two ampere	Добавьте ноль целых две десятых ампера
+	加零点五安	Add zero point five ampere	Добавьте ноль целых пять десятых ампера
+	减零点一安	Minus zero point one ampere	Минус ноль целых одна десятая ампера
+	减零点二安	Minus zero point two ampere	Минус ноль целых две десятых ампера
+	减零点五安	Minus zero point five ampere	Минус ноль целых пять десятых ампера
+	工作十秒	Working ten seconds	Работает десять секунд
+	工作三十秒	Working thirty seconds	Работает тридцать секунд
+	工作一分钟	Working one minute	Работает одну минуту

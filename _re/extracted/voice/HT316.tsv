@@ -1,0 +1,166 @@
+	连接风枪	Connect hot air rework station	Подключите термовоздушной станции
+	断开风枪	Disconnect hot air rework station	Отключите термовоздушной станции
+	小艾小艾	Hello, Aisha	Привет, Аиша
+	系统设置	System settings	Настройки системы
+	深色模式	Dark mode	Темный режим
+	浅色模式	Light mode	Светлый режим
+	打开声音	Sound ON	Звук ВКЛ
+	关闭声音	Sound OFF	Звук ВЫКЛ
+	切换中文	Switch to Chinese	Переключить на китайский язык
+	切换英文	Switch to English	Переключить на английский язык
+	切换俄文	Switch to Russian	Переключить на русский язык
+	检查更新	Check update	Проверить обновление
+	下载更新	Download update	Загрузить обновление
+	确定	Confirm	Подтвердить
+	取消	Cancel	Отменить
+	还原出厂	Reset	Сбросить
+	M一通道	M one channel	M один канал
+	M二通道	M two channel	M два канал
+	M三通道	M three channel	M три канал
+	保存	Save	Cохранять
+	曲线界面	Curve interface	Кривая интерфейс
+	数字界面	Digital interface	Цифровой интерфейс
+	解除锁定	Unlock	Разблокировать
+	打开网络	Network ON	Сеть ВКЛ
+	关闭网络	Network OFF	Сеть ВЫКЛ
+	主界面	Home	Главная
+	下一项	Next	Далее
+	极速模式	Top speed mode	Турбо режим
+	标准模式	Standard mode	Стандартный режим
+	柔和模式	Soft mode	Мягкий режим
+	强制加热	Force heating 	Принудительный нагрев
+	连续加热	Continuous heating	Постоянный нагрев
+	冷风模式	Cold air mode	Режим холодного воздуха
+	连续冷风	Continuous cold air	Постоянный холодный ветер
+	停止加热	Stop heating	Остановить отопление
+	分段拆焊	Segment Dismantle	Распайка сегментов
+	曲线拆焊	Curve Dismantle	Распайка кривая 
+	休眠风速	Standby wind speed	Сон скорость ветра
+	拆卸C批优	Remove Central Processing Unit	Удаление центрального процессора
+	安装C批优	Install Central Processing Unit	Установка центрального процессора
+	拆安卓字库	Remove Android Hard Disk	Удаление жесткого диска Android
+	爱凤除胶	iPhone glue cleaning	Очистка клея iPhone
+	拆主板座子	Remove main board socket	Снимите разъем основной платы
+	八十度	Eighty degree	Восемьдесят градусов
+	八十五度	Eighty five degree	Восемьдесят пять градусов
+	九十度	Ninety degree	Девяносто градусов
+	九十五度	Ninety five degree	Девяносто пять градусов
+	一百度	One hundred degree	Сто градусов
+	一百零五度	One hundred and five degree	Сто пять градусов
+	一百一十度	One hundred and ten degree	Сто десять градусов
+	一百一十五度	One hundred and fifteen degree	Сто пятнадцать градусов
+	一百二十度	One hundred and twenty degree	Сто двадцать градусов
+	一百二十五度	One hundred and twenty five degree	Сто двадцать пять градусов
+	一百三十度	One hundred and thirty degree	Сто тридцать градусов
+	一百三十五度	One hundred and thirty five degree	Сто тридцать пять градусов
+	一百四十度	One hundred and fourty degree	Сто сорок градусов
+	一百四十五度	One hundred and fourty five degree	Сто сорок пять градусов
+	一百五十度	One hundred and fifty degree	Сто пятьдесят градусов
+	一百五十五度	One hundred and fifty five degree	Сто пятьдесят пять градусов
+	一百六十度	One hundred and sixty degree	Сто шестьдесят градусов
+	一百六十五度	One hundred and sixty five degree	Сто шестьдесят пять градусов
+	一百七十度	One hundred and seventy degree	Сто семьдесят градусов
+	一百七十五度	One hundred and seventy five degree	Сто семьдесят пять градусов
+	一百八十度	One hundred and eighty degree	Сто восемьдесят градусов
+	一百八十五度	One hundred and eighty five degree	Сто восемьдесят пять градусов
+	一百九十度	One hundred and ninety degree	Сто девяносто градусов
+	一百九十五度	One hundred and ninety five degree	Сто девяносто пять градусов
+	两百度	Two hundred degree	Двести градусов
+	二百零五度	Two hundred and five degree	Двести пять градусов
+	二百一十度	Two hundred and ten degree	Двести десять градусов
+	二百一十五度	Two hundred and fifteen degree	Двести пятнадцать градусов
+	二百二十度	Two hundred and twenty degree	Двести двадцать градусов
+	二百二十五度	Two hundred and twenty five degree	Двести двадцать пять градусов
+	二百三十度	Two hundred and thirty degree	Двести тридцать градусов
+	二百三十五度	Two hundred and thirty five degree	Двести тридцать пять градусов
+	二百四十度	Two hundred and fourty degree	Двести сорок градусов
+	二百四十五度	Two hundred and fourty five degree	Двести сорок пять градусов
+	二百五十度	Two hundred and fifty degree	Двести пятьдесят градусов
+	二百五十五度	Two hundred and fifty five degree	Двести пятьдесят пять градусов
+	二百六十度	Two hundred and sixty degree	Двести шестьдесят градусов
+	二百六十五度	Two hundred and sixty five degree	Двести шестьдесят пять градусов
+	二百七十度	Two hundred and seventy degree	Двести семьдесят градусов
+	二百七十五度	Two hundred and seventy five degree	Двести семьдесят пять градусов
+	二百八十度	Two hundred and eighty degree	Двести восемьдесят градусов
+	二百八十五度	Two hundred and eighty five degree	Двести восемьдесят пять градусов
+	二百九十度	Two hundred and ninety degree	Двести девяносто градусов
+	二百九十五度	Two hundred and ninety five degree	Двести девяносто пять градусов
+	三百度	Three hundred degree	Триста градусов
+	三百零五度	Three hundred and five degree	Триста пять градусов
+	三百一十度	Three hundred and ten degree	Триста десять градусов
+	三百一十五度	Three hundred and fifteen degree	Триста пятнадцать градусов
+	三百二十度	Three hundred and twenty degree	Триста двадцать градусов
+	三百二十五度	Three hundred and twenty five degree	Триста двадцать пять градусов
+	三百三十度	Three hundred and thirty degree	Триста тридцать градусов
+	三百三十五度	Three hundred and thirty five degree	Триста тридцать пять градусов
+	三百四十度	Three hundred and fourty degree	Триста сорок градус
+	三百四十五度	Three hundred and fourty five degree	Триста сорок пять градус
+	三百五十度	Three hundred and fifty degree	Триста пятьдесят градус
+	三百五十五度	Three hundred and fifty five degree	Триста пятьдесят пять градус
+	三百六十度	Three hundred and sixty degree	Триста шестьдесят градус
+	三百六十五度	Three hundred and sixty five degree	Триста шестьдесят пять градус
+	三百七十度	Three hundred and seventy degree	Триста семьдесят градус
+	三百七十五度	Three hundred and seventy five degree	Триста семьдесят пять градус
+	三百八十度	Three hundred and eighty degree	Триста восемьдесят градус
+	三百八十五度	Three hundred and eighty five degree	Триста восемьдесят пять градус
+	三百九十度	Three hundred and ninety degree	Триста девяносто градус
+	三百九十五度	Three hundred and ninety five degree	Триста девяносто пять градус
+	四百度	Four hundred degree	Четыреста градус
+	四百零五度	Four hundred and five degree	Четыреста пять градус
+	四百一十度	Four hundred and ten degree	Четыреста десять градус
+	四百一十五度	Four hundred and fifteen degree	Четыреста пятнадцать градус
+	四百二十度	Four hundred and twenty degree	Четыреста двадцать градус
+	四百二十五度	Four hundred and twenty five degree	Четыреста двадцать пять градус
+	四百三十度	Four hundred and thirty degree	Четыреста тридцать градус
+	四百三十五度	Four hundred and thirty five degree	Четыреста тридцать пять градус
+	四百四十度	Four hundred and fourty degree	Четыреста сорок градус
+	四百四十五度	Four hundred and fourty five degree	Четыреста сорок пять градус
+	四百五十度	Four hundred and fifty degree	Четыреста пятьдесят градус
+	提高一度	Add one degree	Добавьте один градус
+	提高两度	Add two degree	Добавьте два градуса
+	提高五度	Add five degree	Добавьте пять градусов
+	提高十度	Add ten degree	Добавьте десять градусов
+	提高二十度	Add twenty degree	Добавьте двадцать градусов
+	提高五十度	Add fifty degree	Добавьте пятьдесят градусов
+	降低一度	Minus one degree	Минус один градус
+	降低两度	Minus two degree	Минус два градуса
+	降低五度	Minus five degree	Минус пяти градусов
+	降低十度	Minus ten degree	Минус десяти градусов
+	降低二十度	Minus twenty degree	Минус двадцать градусов
+	降低五十度	Minus fifty degree	Минус пятьдесят градусов
+	风速十五	Wind speed fifteen	Скорость ветра пятнадцать
+	风速二十	Wind speed twenty	Скорость ветра двадцать
+	风速二十五	Wind speed twenty five	Скорость ветра двадцать пять.
+	风速三十	Wind speed thirty	Скорость ветра тридцать
+	风速三十五	Wind speed thirty five	Скорость ветра тридцать пять.
+	风速四十	Wind speed fourty	Скорость ветра сорок
+	风速四十五	Wind speed fourty five	Скорость ветра сорок пять.
+	风速五十	Wind speed fifty	Скорость ветра пятьдесят
+	风速五十五	Wind speed fifty five	Скорость ветра пятьдесят пять.
+	风速六十	Wind speed sixty	Скорость ветра шестьдесят
+	风速六十五	Wind speed sixty five	Скорость ветра шестьдесят пять.
+	风速七十	Wind speed seventy	Скорость ветра семьдесят
+	风速七十五	Wind speed seventy five	Скорость ветра семьдесят пять.
+	风速八十	Wind speed eighty	Скорость ветра восемьдесят
+	风速八十五	Wind speed eighty five	Скорость ветра восемьдесят пять
+	风速九十	Wind speed ninety	Скорость ветра девяносто
+	风速九十五	Wind speed ninety five	Скорость ветра девяносто пять.
+	风速一百	Wind speed one hundred	Скорость ветра сто
+	风速一百零五	Wind speed one hundred and five	Скорость ветра сто пять
+	风速一百一十	Wind speed one hundred and ten	Скорость ветра сто десять
+	风速一百一十五	Wind speed one hundred and fifteen	Скорость ветра сто пятнадцать
+	风速一百二十	Wind speed one hundred and twenty	Скорость ветра сто двадцать
+	风速一百二十五	Wind speed one hundred and twenty five	Скорость ветра сто двадцать пять
+	风速一百三十	Wind speed one hundred and thirty	Скорость ветра сто тридцать
+	风速一百三十五	Wind speed one hundred and thirty five	Скорость ветра сто тридцать пять.
+	风速一百四十	Wind speed one hundred and fourty	Скорость ветра сто сорок
+	风速一百四十五	Wind speed one hundred and fourty five	Скорость ветра сто сорок пять.
+	风速一百五十	Wind speed one hundred and fifty	Скорость ветра сто пятьдесят
+	风速加一	Wind speed add one	Скорость ветра плюс один
+	风速加二	Wind speed add two	Скорость ветра плюс два
+	风速加五	Wind speed add five	Скорость ветра плюс пять.
+	风速加十	Wind speed add ten	Скорость ветра плюс десять
+	风速减一	Wind speed minus one	Скорость ветра минус один
+	风速减二	Wind speed minus two	Скорость ветра минус два
+	风速减五	Wind speed minus five	Скорость ветра минус пять
+	风速减十	Wind speed minus ten	Скорость ветра минус десять

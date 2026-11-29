@@ -1,0 +1,29 @@
+--- single-byte XOR to PK\x03\x04 ---
+BUS2MM4.jar keys []
+CD012MM4.jar keys []
+MBC2MM4.jar keys []
+carHelp2MM4.jar keys []
+hdmq2MM4.jar keys []
+lang2MM4.jar keys []
+mp2MM4.jar keys []
+pinR.jar keys []
+
+--- repeating-key XOR assuming plaintext starts PK\x03\x04\x14\x00\x08\x00 ---
+BUS2MM4.jar key 0bf85b79f44748af -> 50 4b 03 04 14 00 08 00 1d 65 2f fe 79 ca 1b 50 7e 6f 6d 61 42 ce 4d c6 94 28 fc 1b a4 33 0b 8d
+CD012MM4.jar key 061e063d3f9def86 -> 50 4b 03 04 14 00 08 00 dc dd 7f b9 49 15 51 39 ce b0 7f 02 29 5a d2 81 26 86 d8 e5 33 74 f5 f4
+MBC2MM4.jar key 82d3198150d4e127 -> 50 4b 03 04 14 00 08 00 87 4f 58 23 4a 43 a7 5f e0 b8 42 52 72 ae b8 1a ca 7c c7 04 f7 19 55 b3
+carHelp2MM4.jar key db56e3a69e933f15 -> 50 4b 03 04 14 00 08 00 9d 56 da 0d 19 4d ff 65 dc 7e fd c4 1a 73 c3 44 5e 34 ca 3c 6b ba 42 ab
+hdmq2MM4.jar key 75e4a4e5f447a9c2 -> 50 4b 03 04 14 00 08 00 0c a1 2a de d7 67 94 cc 7c e2 46 0e 53 c2 88 23 72 bb 26 c9 90 e1 7a 26
+lang2MM4.jar key 9bb475aa9f72349e -> 50 4b 03 04 14 00 08 00 a1 24 ed 61 5e f5 20 72 1d 44 ee a7 88 a9 16 cd cb fb 99 1a 22 68 20 f5
+mp2MM4.jar key 835cb1c23d7f78ec -> 50 4b 03 04 14 00 08 00 72 c2 67 e7 d3 9a 17 f8 10 ea 2a 25 ad ca 12 ad 20 38 7c 11 82 c0 da 0b
+pinR.jar key e8af809a2692f9e5 -> 50 4b 03 04 14 00 08 00 1d 10 d0 0a ef a6 91 03 4c 01 63 cf 76 b4 1d 4e ba fc 4d d4 ec b9 44 4f
+
+--- check for embedded ZIP after offsets / XOR single byte everywhere ---
+BUS2MM4.jar xor-k hits [] CD raw []
+CD012MM4.jar xor-k hits [] CD raw []
+MBC2MM4.jar xor-k hits [] CD raw []
+carHelp2MM4.jar xor-k hits [] CD raw []
+hdmq2MM4.jar xor-k hits [] CD raw []
+lang2MM4.jar xor-k hits [] CD raw []
+mp2MM4.jar xor-k hits [] CD raw []
+pinR.jar xor-k hits [] CD raw []

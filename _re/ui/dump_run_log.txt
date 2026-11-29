@@ -1,0 +1,3 @@
+PID=5864 method=OpenProcess(QUERY_INFORMATION|VM_READ) wow64=False regions=1834 bytes=691851264 hits=40000 samples=4000
+top patterns: [('user', 21240), ('board', 20620), ('api', 12569), ('model', 9881), ('pcb', 9618), ('js', 8450), ('version', 7945), ('qml', 7908), ('http', 6835), ('folder', 5528), ('url', 4204), ('update', 3479), ('auth', 3084), ('conta', 2824), ('token', 2216), ('drawing', 1928), ('socket', 1865), ('cef', 1494), ('jci', 1101), ('json', 1082)]
+C:\Users\mateos\Desktop\mic drawing\_re\ui\memory_strings.txt

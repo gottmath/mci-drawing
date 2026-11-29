@@ -1,0 +1,571 @@
+JCID_CD01
+JCID_CD01_Version1.26
+*F3F8FAF
+8. EFO
+QA2F+F
+(FAFGF"F
+HF1F*FCF
+JF9F F
+FPFYFBF
+F(F!F2F
+'bi=F9F
+OFKFc(
+!.J80#iB
+ MINJNM
+``A'4!
+ XIXJYM
+``A%3!
+JT0ch"
+ Flash Charge
+vCFJFQFXF
+CFJFQFXF
+CFJFQFXF
+CFJFQFXF
+0h D0`
+ZFIFPF
+@nBhPF
+HnZFQF
+InJhQF
+0h8D0`
+2F9F@F
+"F1F(F
+ a*F9F
+ 8p(hD
+vCFJF!F(F
+GCFCECDC
+\FNFYF@F
+VSF"F9F@F
+NCMCLC0
+"F)F0F
+!0h@|W
++FBFIF
+#F*FAFHF
+ECFCGCACDC
+CF:F1F(F
+L"hQnKh
+H!h,0Ha8F
+bhJ`ah
+#F*F1F8F
+.hCFJF!F(F
+jFQF0F
+F*F1F8F
+;FBF)F0F
+"F)F0F
++F"F9F0F
+#F*F1F8F
+e#FBFIFPF
+8h"F1F@n
+#F*F1F8F
+(h!F@nBh0F
+2F)F8F
+2F!F8F
+"F)F0F
+#F*F1F8F
+i@hpG 
+*F!F@F
+TCFJFQFXF
+SF1F@F
+*F!F0F
+VMWO(h@|W
+#ZF9F8F
+*F1F8F
+2F9F(F
+2F9F(F
+h!!BjhF
+h"!BjhF
+ `1F(F
+F0hAh(F
+G(D `8F
+8hAh0F
+,D x0C pp
+$2F9F(F
+jF)F0F
+aI8h@|Q
+IJiB`HapG
+F h*FA|
+#2F!F8F
+<H<I=K
+JMUWY]_c
+h3F:F(F
+R|4H;FP
+0h"F@|W
+hGiBjz
+!??YYYY
+I h@|Q
+G hjF)F
+YR|2H;FP
+ PD2.0
+ PD3.0
+%,H,I-L
+``( 0pp
+ QC2.0
+FQC3.0
+FPD3.0
+79;?AE
+0@BDHJN
+`hAh0F
+ Super VOOC
+ pd 0p(x
+A#M$L)F F
+A#M$L)F F
+"FiF(F
+lF!F(F
+FxiHa~a
+h!`@h``
+'+H/aoc
+2F!F(F
+G2F)F F
+ #*F!F0F
+*F!F8F
+LoF x@
+ Warp Charge
+G6O7NO
+BF@!8F
+BF@!0F
+"F@!(F
+"F !8F
+ ``<`(h0D(`
+#EP"F9F(F
+@mIFpC
+2FAFHF
+F*F!FPF
+1F@F+F"F
+zpDC F
+ZF!FhF
+CF2FIF F
+CF1FXF
+2hB@2`m
+ 0ZF)F
+h(F!FBF
+ 0ZF)F
+ xBF1FW
+#xBF1FHF
+ 0BF1FHF
+BF1FHF
+3FYFGhPF
+hSFYFGh
+:FAF F
+!Gh[FPF
+:FAF F
+%@FLFY
+*F1F F
+*F1F F
+7N7O0h
+8a0hzi
+P i`bah(
+&FDihF
+ pG  pG
+p@ c`c
+ahA`e`
+JFQF(F
+;F"F)F0F
+EFYF@F
+```jak
+KFRF)F
+*F1F F
+F hH@ `
+`RhZ`0
+{M{N(x
+0p`h9F
+5M5N(x
+IMIN(x
+.N.O0x
+-N-O0x
+2F;F@FIF
+"%K F1F
+SF!F8F
+0123456789abcdef
+0123456789ABCDEF
+hP8PE%
+ Turbo Charge
+(id8HE
+(id8HE
+ QC3.0
+ QC2.0
+h@hpGP
+-----------
+%LLMN F
+`!F8F%b
+ CD01_
+ JC_Hello
+jcxxstid
+JC_identity
+JC_version
+JCID_CD01_Version1.26
+syscfg -v
+JC_OFF
+{ADDR:
+{R:%s}
+ JC_User
+JC_reset
+JCID_CD01
+JC_backup_app
+JC_open_sound
+JC_close_sound
+JC_bklight:
+JC_open_data_upload
+backup app success
+ jcid_update_mode
+K2F!F(F
+K2F!F(F
+G'bqh F
++F2F F
+ %02d:%02d:%02d
+0p0x pt`
+0p0x p
+A@NAO0x
+ JCID_CD01
+JCID_CD01_Version1.26
+C^L_M x
+FF{#d"_!. 
+{#d"_!. 
+$q#L"f!A 
+y#"IFP
+Lightning
+V#:FD!(F
+TYPE-C
+8M8N(x
+w"_!A 
+&/#,"$!! 
+s"$!h 
+&;Fp"!Fb 
+o"$!d 
+Lightning
+KFu"QF
+c"@#5!
+c"o#d!
+~#JFQ!
+c"9#.!
+vJF !0F
+c#JFU!0F
+$L$M x
+;F'")F
+ 4I4J5K5O
+3F'")F
+&SHTITJUK
+i#%"\!
+~#%"q!
+ONHOOON
+w"_!A 
+8L9M x
+w"_!A 
+'L'M x
+8L9M x
+w"_!A 
+<I=J=K>O
+6L7N x
+w"_!A 
+[H+F\"
+FQ")F4 
+s}"<!s 
+TYPE-C
+(ala(i@
+BdAdpG
+0a%`8F
+0e%`8F
+F HD@O
+0LCMCHC
+apGAapG
+A|N}M-
+A`MaO-
+%[N[O0x
+0@@F!F
+sLsM x
+`bAHBI
+typec_resis
+ lightning_resis
+protocol_analy
+ b&H&I
+aea5pp
+F*F1F F
+!FEC F
+ pGHxB
+F&`%`;F
+aA`AhA
+,p !GH
+,p !<H
+errorrate
+FWF"(v
+jF!F(F
+errorrate
+"hR\"*
+"hR\-*
+"hR\[*
+ h@\{(
+%1.15g
+%1.17g
+JCID_CD01
+$H"L$M
+h&H"x#N
+*Faheh
+?!JCaheh
+F2F!FPF
+D*`Jh;h@
+JCID_CD01_
+8I:M8L
+ jcid_restore_flag
+\"!F*H
+'H6"!F
+H:F DIF
+`BhB`BhB`BhB
+bB`Bh"
+@2B`BhB
+@2B`Bh
+lpGPkpG
+AA`AhR
+qA`AhS
+CA`Ah!
+aA`AhS
+QA`AhS
+dpGBcpG
+AAdpGA
+LBQB@B
+3M3N4O
+ %02d:%02d:%02d
+#2FiF(F
+lightning_resis
+hasDev
+ ID0_S
+VBUS_S
+other_S
+#0"iF F
+lightning_resis
+hasDev
+#0"iF F
+typec_resis
+hasDev
+#2FiF(F
+protocol_analysis
+zDVBUS_VOL
+ CURRENT
+ POWER
+ D+_VOL
+ D-_VOL
+ CC1_VOL
+ CC2_VOL
+ PROT_TYPE
+MAX_VOL
+MAX_CUR
+MAX_POWER
+ VBUS_ADC
+#2FiF(F
+typec_resis
+hasDev
+ CC1_S
+TX1-_S
+TX1+_S
+RX1+_S
+SBU2_S
+RX1-_S
+VBUS_S
+SBU1_S
+TX2+_S
+RX2-_S
+TX2-_S
+RX2+_S
+other_S
+`pGBi"
+CBapGBi"
+ pGBi"
+CBapGBi"
+#pHK'C
+Bh1F F
+3F11V,
+PCF12V,
+0rF15V,
+0000000000
+@5[o@`
+CnCn|3
+EQEQX3
+0`(0p$0`$0
+p0pp0`p0z
+lxlxxH
+5u5ulH
+(u(u`H
+HrHrHH
+EmEm$H
+U^U^pG
+O\O\dG
+/T/T(G
+<P<PtF
+;N;NPF
+-N-NDF
+5u5uPP
+AmAm8P
+0p0p0p0
+PPt`,`- ' #
+pPpPpPpPpP0
+AmAm|`
+ckckp`
+:g:gX`
+*g*gL`
+/f/f4`
+(W(Wt_
+/T/T\_
+&T&TP_
+OSOS _
+CnCnpl
+EQEQdl
+kmgkm&km
+km;kmYkm-km
+kMUkm1kmDkm
+kmKkm>km]km
+kM.km.km0km>km
+c,WkmIkm
+kmxkmLkmRkm
+kmPkmLkm
+;kmQkm
+ `    p
+p     p
+      
+p@@@@@p
+`     p
+       
+@pHHp@
+` 0(0 p
+ `    p
+      
+@@@@@@@
+@@@@@@
+@@     @@
+   @@@@@
+ `     p
+@@@@@@
+       
+PP    
+@@@@@   
+         
+@@@@@@
+PP  @@
+@@@@@@@@@@@
+@@@@0@@@@
+@@@@@@@@
+  @@@@@@@  
+@@       @@
+   @@@
+~@@@|@@@@@
+@@@@@@@@@@
+@@@@@@@@@~
+Q@Q@J@J@J@D@D@
+`@@@@@@@@@@@`
+@@@   
+`           `
+@@@XdDDDDx
+8D@@@D8
+4LDDDD<
+8DD|@D8
+@@@@@@
+4LDDDL4
+@@@XdDDDDD
+@@@@@@@
+@@@@@@@@@
+@@@DHPpHHD
+@@@@@@@@@@
+f@D@D@D@D@D@
+XdDDDDD
+8DDDDD8
+XdDDDdX@@@
+4LDDDL4
+P`@@@@@
+@@@@@`
+DDDDDD<
+ @@@@@
+@@@@@ 
+@@@@@@@@@@@@
+@     
+     @
+```````
+8TPpx<
+0 ``````` 0
+@```````@
+   @@@
+000```
+~```~````~
+~````~````
+``````````
+`````````~
+p```````````p
+@@@   
+```````````
+```lvfffvl
+<f```f<
+6nfffn6
+<ff~`f<
+``````
+6nfffn6
+```lvfffff
+```````
+`````````
+```flxxllf
+``````````
+w`f`f`f`f`f`
+lvfffff
+<fffff<
+lvfffvl```
+6nfffn6
+x``````
+`````0
+fffffn6
+lll8880
+8`````
+`````8
+@@@@@@@@@@@@
+!)1:BJR[cks{
+ $(-159=AEIMQUY]aeimquy}
+    !!!!""""####$$$$%%%%&&&&''''(((())))*****++++,,,,----....////0000111122223333444455556666777788889999::::;;;;<<<<====>>>>???
+@@@@@@
+h(((((
+0HH00HHH
+@@@@@@
+@@@@@@
+@@@@@@
+@@@@@@
+PP    
+@@@@@@
+@@@@@@
+@@@@@@
+@@@@@@
+PP  @@
+PP  @@
+@@@@@@@@@AAAAA@@@@@@@@@@@@@@@@@@
+          
+Whether to enable exception judgement when the JCID is not connected: 
+Checking...
+Can connect to Jingcheng drawing software to update the reference values of corresponding models.
+Data negative 0
+Data positive 0
+Identify 0
+Data negative 1
+Data positive 1
+Identify 1
+Device Name:
+Device Type:
+Hardware Version:
+Software Version:
+Device
+Charge Voltage
+Language
+Enable
+Disable
+Restore
+English
+Ref Val
+Meas Val
+Cancel
+Protocol
+Confirm
+Screen
+Protocol Recognition
+PD+QC Power
+Charge Power
+Vol,Cur
+Settings
+PD+QC Analysis
+Resistance Analysis
+Voltage Analysis
+Protocol Analysis
+Success
+BKLight
+Please link JCID for positioning circuit
+Realtime Current
+@@@22)

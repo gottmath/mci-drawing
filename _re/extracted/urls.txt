@@ -1,0 +1,120 @@
+﻿--- URLs ---
+<a:theme xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" name="Office Theme"><a:themeElements><a:clrScheme name="Office"><a:dk1><a:sysClr val="windowText" lastClr="000000"/></a:dk1><a:
+<office:document-content xmlns:css3t="http://www.w3.org/TR/css3-text/" xmlns:grddl="http://www.w3.org/2003/g/data-view#" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:xsi="http://www.w3.org/2001/XM
+<office:document-styles xmlns:css3t="http://www.w3.org/TR/css3-text/" xmlns:grddl="http://www.w3.org/2003/g/data-view#" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:dom="http://www.w3.org/2001/xml
+<w:document xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex" xmlns:cx1="http://schemas.microsoft.com/o
+https://api.jcidtech.com/
+https://api.jcidtech.com/api/v1/aixun_config_file_new_controller/query
+https://api.jcidtech.com/api/v1/aixun_option_controller/query
+https://api.jcidtech.com/api/v1/anti_counterfeit_controller/query
+https://api.jcidtech.com/api/v1/drawing_current_analysis_controller/add
+https://api.jcidtech.com/api/v1/drawing_current_analysis_controller/query_list
+https://api.jcidtech.com/api/v1/drawing_device_specs_controller/query_specs_list
+https://api.jcidtech.com/api/v1/drawing_fault_remark_controller/add
+https://api.jcidtech.com/api/v1/drawing_fault_remark_controller/delete
+https://api.jcidtech.com/api/v1/drawing_fault_remark_controller/feedback_add
+https://api.jcidtech.com/api/v1/drawing_fault_remark_controller/modify
+https://api.jcidtech.com/api/v1/drawing_fault_remark_controller/modify?remarkId=%1&accountType=%2&picMD5=%3
+https://api.jcidtech.com/api/v1/drawing_fault_remark_controller/query_list
+https://api.jcidtech.com/api/v1/drawing_function_note_controller/add
+https://api.jcidtech.com/api/v1/drawing_function_note_controller/query_byparams
+https://api.jcidtech.com/api/v1/drawing_raffle_recharge_controller/query
+https://api.jcidtech.com/api/v1/drawing_raffle_recharge_controller/recharge
+https://api.jcidtech.com/api/v1/drawing_usage_log_controller/add
+https://apis.jcidtech.com/api/v1/drawing_external_links_controller/taobaoUrl1?userId=%1&model=%2
+https://apis.jcidtech.com/api/v1/drawing_external_links_controller/taobaoUrl2?userId=%1&model=%2
+https://apis.jcidtech.com/api/v1/drawing_external_links_controller/taobaoUrl3?userId=%1&model=%2
+https://apis.jcidtech.com/api/v1/drawing_external_links_controller/taobaoUrl4?userId=%1&model=%2
+https://apis.jcidtech.com/uploads/drawingCurrentData/%1
+https://drawing.jcidtech.com%1
+https://drawing.jcidtech.com/api/v1/auth/login
+https://drawing.jcidtech.com/api/v1/auth/login?username=%1&password=%2&platform=%3
+https://drawing.jcidtech.com/api/v1/auth/password/reset
+https://drawing.jcidtech.com/api/v1/auth/register/verify/code
+https://drawing.jcidtech.com/api/v1/auth/resetpwd/verify/code
+https://drawing.jcidtech.com/api/v1/auth/signup
+https://drawing.jcidtech.com/api/v1/file/version/list
+https://drawing.jcidtech.com/api/v1/file/version?fileName=%1
+https://drawing.jcidtech.com/api/v1/file/version?fileName=JCID.exe
+https://drawing.jcidtech.com/api/v1/icar/menu?path=%1
+https://drawing.jcidtech.com/api/v1/mall/commodity/getDrawingItemAll
+https://drawing.jcidtech.com/api/v1/mall/commodity/list?category=%1
+https://drawing.jcidtech.com/api/v1/mall/order/create
+https://drawing.jcidtech.com/api/v1/trade/account/charge
+https://drawing.jcidtech.com/api/v1/trade/integral/charge
+https://drawing.jcidtech.com/api/v1/trade/records/list?recordType=car
+https://drawing.jcidtech.com/api/v1/trade/records/list?recordType=mobile
+https://drawing.jcidtech.com/api/v1/translate
+https://drawing.jcidtech.com/api/v1/universal/file/common/
+https://drawing.jcidtech.com/api/v1/universal/file/common/%1
+https://drawing.jcidtech.com/api/v1/user/agreement/modify
+https://drawing.jcidtech.com/api/v1/user/behavior/report
+https://drawing.jcidtech.com/api/v1/user/feedback/list?status=%1&platform=0
+https://drawing.jcidtech.com/api/v1/user/feedback/list?status=%1&platform=1
+https://drawing.jcidtech.com/api/v1/user/feedback/solved/list?keyword=%1&page=%2&size=%3&platform=0
+https://drawing.jcidtech.com/api/v1/user/feedback/solved/list?keyword=%1&page=%2&size=%3&platform=1
+https://drawing.jcidtech.com/api/v1/user/feedback/submit
+https://drawing.jcidtech.com/api/v1/user/nickname/modify
+https://drawing.jcidtech.com/api/v1/user/password/modify
+https://drawing.jcidtech.com/api/v1/user/pin/createPinRBatch
+https://drawing.jcidtech.com/api/v1/user/pin/createPinVBatch
+https://drawing.jcidtech.com/api/v1/user/pin/queryPinRList?createAccount=%1&accountType=%2
+https://drawing.jcidtech.com/api/v1/user/profile
+https://drawing.jcidtech.com/api/v1/user/promotion/info
+https://drawing.jcidtech.com/api/v1/user/promotion/link
+https://drawing.jcidtech.com/api/v1/user/promotion/records?index=%1&size=%2
+https://drawing.jcidtech.com/api/v1/word/bank/list
+https://drawing.jcidtech.com/api/v1/word/bank/query
+https://shop.jcdrawing.com/pc/account/login?token=%1&from=jcid
+https://updates.cdn.jcidtech.com/api/v1/drawing_updates_cdn_controller/download?filename=%1&v=
+--- strings near jcidkey / AES ---
+29207 'jcidkey'
+     contact
+     username
+     verifyCode
+     platform
+     jcidkey
+     CJcServer::pwdReset
+     https://drawing.jcidtech.com/api/v1/auth/password/reset
+     confirmPassword
+     CJcServer::agreementModify
+52670 'QAESEncryption'
+     A#D^#TdX
+     T| `lP
+     X+k7&
+     g"`?%
+     QAESEncryption
+     QAESEncryption
+     QuaGzipFile
+     QuaGzipFile
+     QuaZIODevice
+52671 'QAESEncryption'
+     T| `lP
+     X+k7&
+     g"`?%
+     QAESEncryption
+     QAESEncryption
+     QuaGzipFile
+     QuaGzipFile
+     QuaZIODevice
+     QuaZIODevice
+81358 'TopSecret'
+     Supplement
+     Thumb
+     TilingType
+     ToUnicode
+     TopSecret
+     Trans
+     TransformMethod
+     TransformParams
+     Transparency
+268063 '.?AVQAESEncryption@@'
+     .?AV<lambda_1>@?1???$registerMutableView@V?$QMap@VQString@@VQByteArray@@@@V?$QIterable@VQMetaAssociation@@@@U?$QAssociativeIterableMutableViewFunctor@V?$QMap@VQ
+     .?AVbad_alloc@std@@
+     .?AVexception@std@@
+     .?AVbad_array_new_length@std@@
+     .?AVQAESEncryption@@
+     .?AVQObject@@
+     .?AVQuaGzipFile@@
+     .?AVQIODevice@@
+     .?AVQIODeviceBase@@

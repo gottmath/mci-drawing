@@ -1,0 +1,4 @@
+﻿jci=2163666 host=22152482 rect=-32000,-32000 160x28
+foregroundAfter=327838
+pixel 5,5 = 0,0,0
+restored host foreground=22152482

@@ -1,0 +1,64 @@
+{
+	"child":[
+		{
+			"child":[
+				{
+					"child":[
+						{
+							"file": "iPhoneX_J5800.zip",
+							"id": "iPhoneX J5800",
+							"name_cn":"iPhoneX触摸小板",
+							"name_en":"iPhoneX J5800"
+						}
+					],
+							
+					"id": "iPhoneX Series",
+					"name_cn":"iPhoneX系列",
+					"name_en":"iPhoneX Series"
+				}
+			],
+					
+			"id": "iPhone Series",
+			"name_cn":"iPhone系列",
+			"name_en":"iPhone Series"
+		},
+		{
+			"child":[
+				{
+					"child":[
+						{
+							"file": "Hulu_J2.zip",
+							"id": "Hulu_J2",
+							"name_cn":"Hulu_J2",
+							"name_en":"Hulu_J2"
+						},
+						{
+							"file": "Hulu_J3.zip",
+							"id": "Hulu_J3",
+							"name_cn":"Hulu_J3",
+							"name_en":"Hulu_J3"
+						},
+						{
+							"file": "Hulu_U1.zip",
+							"id": "Hulu_U1",
+							"name_cn":"Hulu_U1",
+							"name_en":"Hulu_U1"
+						}
+					],
+							
+					"id": "Hulu Series",
+					"name_cn":"葫芦IC",
+					"name_en":"Hulu IC"
+				}
+			],
+			
+			"id": "Customized Series",
+			"name_cn":"用户定制",
+			"name_en":"Customized by users"
+		}
+	],
+	
+	"id": "root",
+	"name_cn":"root",
+	"name_en":"root"
+}

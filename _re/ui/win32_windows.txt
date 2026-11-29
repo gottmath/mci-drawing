@@ -1,0 +1,26 @@
+=== TOP-LEVEL WINDOWS (JCI PID 5864) ===
+hwnd=0x2103D2 pid=5864 class='Qt662QWindowOwnDCIcon' text='JCI Drawing' rect=(-32000,-32000)-(-31840,-31972) visible=True
+  --- children ---
+hwnd=0xE60438 pid=5864 class='Qt662QWindowOwnDCIcon' text='JCI Drawing' rect=(0,0)-(1,1) visible=False
+  --- children ---
+hwnd=0x210496 pid=5864 class='Intermediate GL Window' text='' rect=(0,0)-(136,100) visible=False
+  --- children ---
+hwnd=0xAA0340 pid=5864 class='Chrome_SystemMessageWindow' text='' rect=(0,0)-(136,39) visible=False
+  --- children ---
+hwnd=0x6A02E8 pid=5864 class='Chrome_WidgetWin_0' text='' rect=(78,78)-(1518,837) visible=False
+  --- children ---
+hwnd=0x180278 pid=5864 class='Base_PowerMessageWindow' text='' rect=(0,0)-(0,0) visible=False
+  --- children ---
+hwnd=0x2B01C4 pid=5864 class='Qt662ScreenChangeObserverWindow' text='' rect=(234,234)-(1674,993) visible=False
+  --- children ---
+hwnd=0x2D0096 pid=5864 class='MSCTFIME UI' text='MSCTFIME UI' rect=(0,0)-(0,0) visible=False
+  --- children ---
+hwnd=0x2A400C6 pid=5864 class='IME' text='Default IME' rect=(0,0)-(0,0) visible=False
+  --- children ---
+
+=== ALL VISIBLE TOP-LEVEL WINDOWS ===
+pid=11716 hwnd=0x1520522 title='Clonagem do JCI Drawing para MCI Drawing · GambiarraInfinite V4.3'
+pid=8152 hwnd=0xC0498 title='MCI Drawing 1.0.0'
+pid=5864 hwnd=0x2103D2 title='JCI Drawing'
+pid=7124 hwnd=0x10284 title='Microsoft Text Input Application'
+pid=4136 hwnd=0x10114 title='Program Manager'

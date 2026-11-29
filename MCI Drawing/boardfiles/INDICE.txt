@@ -1,0 +1,26 @@
+ACERVO DE BOARDVIEW FILES — iPhone 8 → 16 (inclui X/XS/XR, 11–16, SE2/SE3)
+==========================================================================
+
+Origem: applintrnl.app — espelho publico da arvore /schematics/iPhone/
+Coleta: crawler recursivo (../crawler.ps1), 28-Nov-2026
+Formato: .pcb (PADS / YiDianTong / boardview layer files)
+Total: 99 arquivos, 161,9 MB — nenhum arquivo HTML/corrompido (validado por cabecalho)
+
+Cobertura por modelo:
+  iPhone 8 Intel / 8 Qualcomm / 8Plus Intel / 8Plus Qualcomm
+  iPhone X Intel / X Qualcomm / XS / XSMAX / XR
+  iPhone 11 / 11Pro_ProMax
+  iPhone 12_12Pro / 12mini / 12ProMax
+  iPhone 13 / 13mini / 13Pro / 13ProMAX
+  iPhone 14_14Plus / 14Pro_ProMAX
+  iPhone 15_15Plus / 15Pro_ProMax / 15ProMax(USA)
+  iPhone 16_16Plus / 16Pro_ProMax
+  iPhone SE2 / SE3
+
+Modelos posteriores ao 16 (17/17 Pro/17 Air/Pro Max/17E, 18) e arquivos .brd
+NAO estao neste espelho. Fontes localizadas (RepairLap, Badcaps, DominikCell,
+W2R, Borneo, JCID, ZXW) exigem login, assinatura ou licencao para o binario;
+os nomes e numeros de placa (820-xxxx) desses conjuntos foram confirmados,
+mas os arquivos nao sao servidos por HTTP publico.
+
+Log completo de download: _download.log

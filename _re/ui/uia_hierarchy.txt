@@ -1,0 +1,13 @@
+﻿=== TOP-LEVEL WINDOWS ===
+window count: 8
+WIN name="" class="Shell_TrayWnd" pid=4136 rect=(x=0 y=1040 w=1920 h=40)
+WIN name="Clonagem do JCI Drawing para MCI Drawing · GambiarraInfinite V4.3" class="Chrome_WidgetWin_1" pid=11716 rect=(x=0 y=0 w=1920 h=1040)
+WIN name="JCI Drawing" class="Qt662QWindowOwnDCIcon" pid=5864 rect=(x=93 y=68 w=1600 h=900)
+WIN name="" class="NarratorHelperWindow" pid=628 rect=(x=-32000 y=-32000 w=16 h=16)
+WIN name="" class="WorkerW" pid=4136 rect=(x=0 y=0 w=1920 h=1080)
+WIN name="Program Manager" class="Progman" pid=4136 rect=(x=0 y=0 w=1920 h=1080)
+
+=== TARGET JCI WINDOW FULL TREE ===
+TARGET pid=5864 rect=x=93 y=68 w=1600 h=900
+[ControlType.Pane] name="JCI Drawing" aid="" class="Qt662QWindowOwnDCIcon" rect=(x=93 y=68 w=1600 h=900) enabled=True offscreen=False
+

@@ -1,0 +1,13 @@
+<svg width="45px" height="45px" viewBox="0 0 45 45" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>编组备份 65</title>
+    <g id="精诚图纸平台" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组备份-65">
+            <rect id="矩形-3" stroke="#BA8FFF" stroke-width="1.5" fill="#7C3AED" x="0.75" y="0.75" width="43.5" height="43.5" rx="9"></rect>
+            <g id="编组-15备份" transform="translate(10.5, 10.5)">
+                <path d="M8.84239023,8.18707598 L14.4949432,15.0957519 C14.8598764,15.5417812 14.7941349,16.1991962 14.3481055,16.5641294 C14.1616754,16.716663 13.9282146,16.8 13.6873356,16.8 L2.3822296,16.8 C1.80593247,16.8 1.33875134,16.3328189 1.33875134,15.7565217 C1.33875134,15.5156428 1.42208831,15.2821819 1.57462199,15.0957519 L7.22717499,8.18707598 C7.59210811,7.74104661 8.24952311,7.67530511 8.69555248,8.04023823 C8.74925905,8.08417997 8.79844848,8.1333694 8.84239023,8.18707598 Z" id="三角形" fill="#FFFFFF" transform="translate(8.0348, 12) rotate(90) translate(-8.0348, -12)"></path>
+                <line x1="-2.39808173e-14" y1="12" x2="24" y2="12" id="路径-5" stroke="#FFFFFF" stroke-width="1.04347826" stroke-linecap="round"></line>
+                <line x1="4.90434783" y1="12" x2="28.9043478" y2="12" id="路径-5备份" stroke="#FFFFFF" stroke-width="2.08695652" stroke-linecap="round" transform="translate(16.9043, 12) rotate(-90) translate(-16.9043, -12)"></line>
+            </g>
+        </g>
+    </g>
+</svg>

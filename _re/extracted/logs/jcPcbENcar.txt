@@ -1,0 +1,679 @@
+[2026-11-26    Ver2.0.261126]
+	Added 6 new model physical images:
+	1. BMW N46 engine computer
+	2. BMW Engine Control Unit J4E26
+	3. Mercedes-Benz Engine Computer J4D8
+	4. Mercedes-Benz 274 Engine Control Unit MED17.7.2
+	5. Mercedes-Benz 276 engine computer MED17.7.3.16
+	6. Cadillac XT5
+[2026-11-12    Ver2.0.261112]
+	13 new model variants added to the lineup:
+	Porsche Dr. Power Amplifier
+	2. Mercedes-Benz 166 Seat Massage (2012)
+	3. Mercedes-Benz 166 Seat Massage (2013)
+	4. Mercedes-Benz 166 Seat Massage (2014)
+	5. Mercedes-Benz 166 Seat Massage (2015)
+	6. Mercedes-Benz 166 Seat Massage (2016)
+	7. Mercedes-Benz 166 Seat Massage (2017)
+	8. Mercedes-Benz 166 Seat Massage (2018)
+	9. Mercedes-Benz 166 Seat Massage (2019)
+	10. Ford Body Module (2015)
+	11. Ford Body Module (2016)
+	12. Ford Body Module (2017)
+	13. Ford Body Module (2018)
+	Added physical images of 1 new model:
+	1. Ideal L9 Rear Body X01 360012
+[2026-11-06    Ver2.0.261106]
+	Add 6 new models of wiring:
+	1. Mercedes Benz 213 Seat Massage (2016)
+	2. Mercedes Benz 213 Seat Massage (2017)
+	3. Mercedes Benz 213 Seat Massage (2018)
+	4. Mercedes Benz 213 Seat Massage (2019)
+	5. Mercedes Benz 213 Seat Massage (2020)
+	6. Xiaomi SU7
+[2026-10-22    Ver2.0.261022]
+	Two new model variants added to the lineup:
+	1. Volvo Air Conditioning Panel D4A19
+	2. Chevrolet Cruze BCM
+[2026-10-15    Ver2.0.261015]
+	Two new vehicle models have been added with wiring diagrams:
+	1. Mercedes Benz I4B3G Seat Computer Module
+	2. Mercedes J3E30 engine computer 50Smdrt
+[2026-10-08    Ver2.0.261008]
+	Added wiring diagrams for 7 new car models:
+	1. Mercedes Benz I4B1G body control module
+	2. Mercedes Benz I4B32 Shock Absorber Computer
+	3. Mercedes Benz I4D22 electric tailgate control computer
+	4. Ideal L6 old model low-end rear body module
+	5. Ideal L7 old model low-end rear body module
+	6. Ideal L8 old model low-end rear body module
+	7. Ideal L9 old model low-end rear body module
+[2026-09-24    Ver2.0.260924]
+	Added wiring diagrams for 7 new car models:
+	1. Ideal L6 amplifier
+	2. Ideal L7 amplifier
+	3. Ideal L8 amplifier
+	4. Ideal L9 amplifier
+	5. Ideal L7 Rear Body (2024)
+	6. Ideal L8 Rear Body (2024)
+	7. Ideal L9 Rear Body (2024)
+[2026-09-17    Ver2.0.260917]
+	Two new vehicle models have been added with wiring diagrams:
+	1. Cadillac XT5
+	2. Ideal One Assisted Driving
+[2026-09-03    Ver2.0.260903]
+	New Route Map for 9 Additional Model Types:
+	1. Mercedes-Benz 164 Rear SAM Computer
+	2. Ideal L6 (2024) PTC Controller
+	3. Ideal L6 (2025) PTC Controller
+	4. Ideal L6 Water-Cooled Mainboard
+	5. Ideal L7 Air-Cooled Water-Cooled Mainboard
+	6. Ideal L8 Air-Cooled and Water-Cooled Main Unit Top Plate
+	7. Ideal L9 Wind-Cooled and Water-Cooled Host Top Cover
+	8. Ideal L7 Air-Cooled Base Model
+	9. Ideal L8 Air-Cooled Base Model Host
+[2026-08-27    Ver2.0.260827]
+	New wiring diagrams for 3 vehicle models:
+	1. BMW Engine Computer J4E26
+	2. Mercedes Benz 276 engine computer MED17.7.3.16
+	3. Mercedes Benz Engine Computer J4D8
+	New physical pictures of 4 models added:
+	1. Model 3 (2019) hairspring computer 10147477-11
+	2. Model 3 (2020) hairspring computer 10147477-11
+	3. Model 3 (2021) hairspring computer 10147477-11
+	4. Model 3 (2022) hairspring computer 10147477-11
+[2026-08-06    Ver2.0.250806]
+	New wiring diagrams for 3 vehicle models:
+	1. Mercedes Benz 274 engine computer MED17.7.2
+	2. Xiaopeng P5 autonomous driving
+	3. BMW N46 engine computer
+[2026-07-30    Ver2.0.260730]
+	Newly added wiring diagrams for 10 vehicle models:
+	1. Audi Gateway Computer 4K-1907468
+	2. Mercedes-Benz 360 Panorama Module I4D26
+	3. Mercedes-Benz body module I4B4
+	4. Ideal (2024)L6 water-cooled core plate
+	5. Ideal (2024)L7 water-cooled core plate
+	6. Ideal (2024)L8 water-cooled core plate
+	7. Ideal (2024)L9 water-cooled core plate
+	8. Wei Lai (2022)ES7-8155 Host
+	9. Weilai (2022)ET5 Host
+	10. Weilai (2022)ET7 Host
+[2026-07-23    Ver2.0.260723]
+	Two new vehicle models have been added with wiring diagrams:
+	1. Jeep Box Computer i2A1
+	2. Land Rover Lift Computer J2C25
+[2026-07-02    Ver2.0.260702]
+	Add a model route map:
+	1、 the ideal old host
+[2026-06-25    Ver2.0.260625]
+	Modify the resistance of two models:
+	1. Model3 (2022) Host_1960100-00-C
+	2. ModelY (2022) Host_1960100-00-C
+[2026-06-18    Ver2.0.260618]
+	Added 7 new models with resistance values:
+	1. ModelY (2024) Host 1960400-00-C
+	2. ModelY (2022) Host 1960100-00-C
+	3. ModelY (2021) Host 1755000-00-D
+	4. Model 3 Upgraded Host 1960450-00-D
+	5. Model 3 (2022) Host 1960100-00-C
+	6. Model 3 (2021) Host 1755000-00-D
+	7. Model 3 (2020) Host 1527963-00-E
+[2026-06-04    Ver2.0.260604]
+	Add 1 new model wiring diagram:
+	1. Ideal L9 rear body X01 360012
+[2026-05-28    Ver2.0.260528]
+	Add 1 new model wiring diagram:
+	1. BMW engine computer J4E21
+[2026-05-07    Ver2.0.260507]
+	New physical pictures of 5 new car models:
+	1. Audi engine computer MED
+	2. Mercedes Benz front body computer PCM48
+	3. Volvo Engine Computer J2C36
+	4. Volvo Engine Computer J2C38
+	5. Volkswagen Engine Computer MED
+[2026-04-30    Ver2.0.260430]
+	Newly added wiring diagrams for 5 vehicle models:
+	1. Audi anti-theft computer box I2A28
+	2. Volvo Engine Computer J2C38
+	3. Ideal L7 top of the line autonomous driving
+	4. Ideal L8 top of the line autonomous driving
+	5. Ideal L9 top of the line autonomous driving
+[2026-04-23    Ver2.0.260423]
+	Add 1 new model wiring diagram:
+	1. Ideal L8Max Host
+	Correcting errors in after-sales vehicle models:
+	1. Model 3 (2022) Host 1960100-00-C motherboard wiring, network error
+[2026-04-16    Ver2.0.260416]
+	New wiring diagrams for 5 additional models:
+	1. Ideal One Host Upper Layer
+	2. Ideal One Host Core Board
+	3. Audi Engine Control Unit (MED)
+	4. Volkswagen Engine Control Unit (MED)
+	5. Mercedes-Benz Front Body Computer PCM48
+	10 New Vehicle Models with Physical Images:
+	Model Y (2022) Right Body Controller 1506819
+	2. Model Y (2022) Left Body Controller 1506818
+	3. Model Y (2023) Left Body Control Module 1506818
+	4. Model 3 (2019) Front Body Controller 1078383-00-J
+	5. Model 3 (2020) Front Body Controller 1078383-00-J
+	6. Model 3 (2019) Motor Controller 1078289 (3D1)
+	7. Model 3 (2020) Motor Controller 1078289 (3D1)
+	8. Model 3 (2021) Motor Controller 1078289 (3D6)
+	9. Model Y (2021) Motor Controller 1078289 (3D6)
+	10. ModelX Charger FAB1034376-00-J
+[2026-04-09    Ver2.0.260409]
+	Add 1 new model wiring diagram:
+	1. Volvo Engine Computer J2C36
+	New physical pictures of 8 models added:
+	1 Model3(2019)AP 1133170-00-G
+	2 Model3(2020)AP 1479299-00-D/E
+	3. Model 3 (2021) LCD Monitor 1089543-00-1
+	4. Model 3 (2022) LCD Monitor 1089543-00-1
+	5. Model 3 (2023) LCD Display 1089543-00-1
+	6. ModelY (2021) LCD Monitor 1089543-00-1
+	7. ModelY (2022) LCD Monitor 1089543-00-1
+	8. ModelY (2023) LCD Monitor 1089543-00-1
+[2026-04-02    Ver2.0.260402]
+	Added wiring diagrams for 4 new vehicle models:
+	1. Audi engine computer MBD
+	2. Volkswagen Engine Computer MBD
+	3. Mercedes Benz front body computer PCM
+	4. Ideal One Host
+	New physical pictures of 6 models added:
+	1. Model 3 (2019) Left Body Controller FAB1074976-00-K
+	2. Model 3 (2020) Left Body Controller FAB1074976-00-K
+	3. Model 3 (2019) Right Body Controller FAB1091561-00-H
+	4. Model 3 (2020) Right Body Controller FAB1091561-00-H
+	5. Model 3 (2021) Left Body Controller 1506818
+	6. Model 3 (2021) Right Body Controller 1506819
+[2026-03-26    Ver2.0.260326]
+	Added wiring diagrams for 3 new models:
+	1. Model3 Refurbished Left Body Controller 1834632-10-D
+	2. Model3 Refreshed Right Side Body Controller 1834629-00-D
+	3. Big Turtle Computer Board
+	Newly Added 29 Model Physical Images:
+	Model3 (2021) LFP Battery Module Data Acquisition Board 1671611-01-B
+	2. Model3 (2022) Lithium Iron Phosphate Battery Module Data Acquisition Board 1671611-01-B
+	3. Model3 (2023) LFP Battery Module Acquisition Board 1671611-01-B
+	4. ModelY (2021) Lithium Iron Phosphate Battery Module Acquisition Board 1671611-01-B
+	5. ModelY (2022) Lithium Iron Phosphate Battery Module Data Acquisition Board 1671611-01-B
+	6. ModelY (2023) Iron Phosphate Battery Module Data Acquisition Board 1671611-01-B
+	7. Model3 (2021) LFP Battery Pack Data Acquisition Board 1554444-02-E
+	8. Model3 (2022) Iron Phosphate Battery Module Data Acquisition Board 1554444-02-E
+	9. Model3 (2023) LFP Battery Module Acquisition Board 1554444-02-E
+	10. Model3 New Edition LFP Battery Module Data Acquisition Board 1554444-02-E
+	11. ModelY (2021) LFP Battery Module Data Acquisition Board 1554444-02-E
+	12. ModelY (2022) Lithium Iron Phosphate Battery Pack Data Acquisition Board 1554444-02-E
+	13. ModelY (2023) Lithium Iron Phosphate Battery Module Data Acquisition Board 1554444-02-E
+	14. ModelY (2024) LFP Battery Pack Data Acquisition Board 1554444-02-E
+	15. ModelY (2025) Refreshed Iron Phosphate Battery Module Acquisition Board 1554444-02-E
+	16. ModelS (2014) LCD Large Screen 1015898-00-A
+	17. ModelS (2015) LCD Large Screen 1015898-00-A
+	18. ModelS (2016) LCD Display 1015898-00-A
+	19. ModelS (2017) LCD Display 1015898-00-A
+	20. ModelS (2018) LCD large screen 1015898-00-A
+	21. ModelX (2014) LCD Large Screen 1015898-00-A
+	22. ModelX (2015) LCD Large Screen 1015898-00-A
+	23. ModelX (2016) LCD Large Screen 1015898-00-A
+	24. ModelX (2017) LCD Large Screen 1015898-00-A
+	25. ModelX (2018) LCD Large Screen 1015898-00-A
+	26. Model3 (2019) Compressor Computer 1088198-00-L
+	27. Model3 (2020) Compressor Computer 1088198-00-L
+	28. Model3 (2019) Charging Port Control Module 1092755-33-D
+	29. Model3 (2020) Charging Port Control Module 1092755-33-D
+[2026-03-19    Ver2.0.260319]
+	Two new vehicle models have been added with wiring diagrams:
+	1. Wuling Clear Sky Charging Machine
+	2. Little Turtle Computer Board
+	New physical pictures of 17 models added:
+	1. Motor Controller Wuling VanoEV
+	2. Motor Controller Wuling Xiangjing Xingchi PHAV
+	3. Motor Controller Wuling Hongguang Mini
+	4. Motor Controller Wuling Journey EV
+	5. Motor Controller Wuling Starlight PHEV
+	6. Motor Controller Wuling Rongguang EV
+	7. Motor Controller Wuling Macaron Third Generation
+	8. Motor Controller Wuling Gold Card
+	9. Motor Controller Baojun KIWI
+	10. Motor Controller Jianghuai Iev6e
+	11. BYD Seagull Charger
+	12. BYD Qin Charging Motor
+	13. Geely Panda charger DCDC distribution three in one
+	14. Geely remote charger VAILD62442M1
+	15. Baojun RS5 charger
+	16. Wuling Clear Sky Charging Machine
+	17. Chang'an Nuo Corn Charger
+[2026-03-12    Ver2.0.260312]
+	Two new vehicle models have been added with wiring diagrams:
+	1. Motor Controller SAIC Roewe
+	2. Motor Controller Wuling Hongguang Mini
+	Correcting after-sales model errors:
+	1. Model 3 updated host 1960450 motherboard wiring, network error
+[2026-03-05    Ver2.0.260305]
+	Added wiring diagrams for 4 new vehicle models:
+	1. Model S motherboard 1006155
+	2. ModelX motherboard 1006155
+	3. Motor Controller Wuling Journey EV
+	4. Ideal old high-end model
+[2026-02-05    Ver2.0.260205]
+	Add 1 new model wiring diagram:
+	1. Ideal old low-end FSD
+	14 new vehicle models with physical images added:
+	1. ModelS 3G module 1028014-01-C
+	2. ModelX 3G module 1028014-01-C
+	3. Model S 4G module LE940B6-CN
+	4. ModelX 4G module LE940B6-CN
+	5. Model S (2014) LCD Large Screen 1004788-00-D
+	6. Model S (2015) LCD Large Screen 1004788-00-D
+	7. Model S (2016) LCD Large Screen 1004788-00-D
+	8. Model S (2017) LCD Large Screen 1004788-00-D
+	9. Model S (2018) LCD Large Screen 1004788-00-D
+	10. ModelX (2014) LCD Large Screen 1004788-00-D
+	11. ModelX (2015) LCD Large Screen 1004788-00-D
+	12. ModelX (2016) LCD Large Screen 1004788-00-D
+	13. ModelX (2017) LCD Large Screen 1004788-00-D
+	14. ModelX (2018) LCD Large Screen 1004788-00-D
+[2026-01-29    Ver2.0.260129]
+	Added wiring diagrams for 2 new model types:
+	1. Baojun RS5 Charger Mainboard Wiring
+	2. Ideal Vehicle Controller Mainboard Wiring
+	Added 26 new model physical images:
+	1. Model3 (2019) Brake Pump Control Unit 3332A10489
+	2. Model3 (2020) Brake Pump Control Unit 3332A10489
+	3. Model3 (2021) Brake Pump Computer 3332A10489
+	4. Model3 (2022) Brake Pump Computer 3332A10489
+	5. Model3 (2023) Brake Pump Computer 3332A10489
+	6. Model3 Refresh Brake Pump Computer 3332A10489
+	7. ModelY (2021) Brake Pump Control Unit 3332A10489
+	8. ModelY (2022) Brake Pump Computer 3332A10489
+	9. ModelY (2023) Brake Pump Computer 3332A10489
+	10. ModelY (2024) Brake Pump Control Module 3332A10489
+	11. ModelY (2025) Refreshed Brake Pump Computer 3332A10489
+	12. Model3 (2019) Wireless Charging Module 1755100-00-D
+	13. Model3 (2020) Wireless Charging Module 1755100-00-D
+	14. Model3 (2021) Wireless Charging Module 1755100-00-D
+	15. Model3 (2022) Wireless Charging Module 1755100-00-D
+	16. Model3 (2023) Wireless Charging Module 1755100-00-D
+	17. ModelY (2021) Wireless Charging Module 1755100-00-D
+	18. ModelY (2022) Wireless Charging Module 1755100-00-D
+	19. ModelY (2023) Wireless Charging Module 1755100-00-D
+	20. ModelY (2024) Wireless Charging Module 1755100-00-D
+	21. ModelS Power Supply Board 1006163-01-D-00
+	22. ModelX Power Board 1006163-01-D-00
+	23. Model3 Refresh Wireless 4G Module 1702588-00-G
+	24. ModelY (2021) Power Amplifier Module 1507152-00-A
+	25. ModelY (2022) Power Amplifier Module 1507152-00-A
+	26. ModelY (2023) Power Amplifier Module 1507152-00-A
+[2026-01-22    Ver2.0.260122]
+	Add 5 new models with resistance values:
+	1 Model3(2022)AP 1525339-00-C
+	2 Model3(2023)AP 1525339-00-C
+	3 ModelY(2021)AP 1525339-00-C
+	4 ModelY(2022)AP 1525339-00-C
+	5 ModelY(2023)AP 1525339-00-C
+[2026-01-15    Ver2.0.260115]
+	Two new vehicle models have been added with wiring diagrams:
+	1. Ideal (2024) XCU
+	2. Ideal (2025) XCU
+	New physical pictures of 18 models added:
+	1.Model3(2019)Brake Pump Computer 3332A10403
+	2.Model3(2020)Brake Pump Computer 3332A10403
+	3.Model3(2021)Brake Pump Computer 3332A10403
+	4.Model3(2022)Brake Pump Computer 3332A10403
+	5.Model3(2023)Brake Pump Computer 3332A10403
+	6.Model3HighlandBrake Pump Computer 3332A10403
+	7.ModelY(2021)Brake Pump Computer 3332A10403
+	8.ModelY(2022)Brake Pump Computer 3332A10403
+	9.ModelY(2023)Brake Pump Computer 3332A10403
+	10.ModelY(2024)Brake Pump Computer 3332A10403
+	11.ModelY(2025)HighlandBrake Pump Computer 3332A10403
+	12.Model3(2021)Compressor computer 1582668-00-H
+	13.Model3(2022)Compressor computer 1582668-00-H
+	14.Model3(2023)Compressor computer 1582668-00-H
+	15.ModelY(2021)Compressor computer 1582668-00-H
+	16.ModelY(2022)Compressor computer 1582668-00-H
+	17.ModelY(2023)Compressor computer 1582668-00-H
+	18.ModelY(2024)Compressor computer 1582668-00-H
+[2026-01-08    Ver2.0.260108]
+	Add 1 new model wiring diagram:
+	1. Ideal damping module 
+	Add 1 new model with resistance value:
+	1 Model3(2021)AP 1525339-00-C
+[2025-12-30    Ver2.0.251230]
+	New physical pictures of 25 models added:
+	1、Model3(2019)Key module 1100241-00-D
+	2、Model3(2020)Key module 1100241-00-D
+	3、Model3(2021)Key module 1100241-00-D
+	4、Model3(2022)Key module 1100241-00-D
+	5、Model3(2023)Key module 1100241-00-D
+	6、Model3HighlandKey module 1100241-00-D
+	7、ModelY(2021)Key module 1100241-00-D
+	8、ModelY(2022)Key module 1100241-00-D
+	9、ModelY(2023)Key module 1100241-00-D
+	10、ModelY(2024)Key module 1100241-00-D
+	11. Model Y (2025) Revised Key Module 1100241-00-D
+	12. Model 3 (2021) B-pillar NFC module 1783148-00-B
+	13. Model 3 (2022) B-pillar NFC module 1783148-00-B
+	14. Model 3 (2023) B-pillar NFC module 1783148-00-B
+	15. Model Y (2021) B-pillar NFC module 1783148-00-B
+	16. Model Y (2022) B-pillar NFC module 1783148-00-B
+	17. Model Y (2023) B-pillar NFC Module 1783148-00-B
+	18. Model 3 (2021) Charging Port Control Module 1516601-00-C
+	19. Model 3 (2022) Charging Port Control Module 1516601-00-C
+	20. Model 3 (2023) Charging Port Control Module 1516601-00-C
+	21. Model Y (2021) Charging Port Control Module 1516601-00-C
+	22. Model Y (2022) Charging Port Control Module 1516601-00-C
+	23. Model Y (2023) Charging Port Control Module 1516601-00-C
+	24. ModelS MUC Board 180-61852-1606-C00
+	25. ModelX MUC board 180-61852-1606-C00
+	Modify the physical images of two models:
+	1、Model3(2023)system 1960500-00-C
+	2、ModelY(2023)system 1960500-00-C
+[2025-12-18    Ver2.0.251218]
+	Added 15 new model routing diagrams:
+	1. Model 3 (2019) Lithium Iron Phosphate Battery Data Acquisition Board
+	2. Model 3 (2020) Lithium Iron Phosphate Battery Data Acquisition Board
+	3. Model 3 (2021) Tri-Component Lithium Battery Collection Board
+	4. Model 3 (2022) Three-Component Lithium Battery Data Acquisition Board
+	5. Model 3 (2023) Three-Component Lithium Battery Collection Board
+	6. Model 3 Refreshed Three-Component Lithium Battery Collection Board
+	7. Model Y (2019) Lithium Iron Phosphate Battery Data Acquisition Board
+	8. Model Y (2020) ternary lithium battery collection board
+	9. Model Y (2021) Lithium Iron Phosphate Battery Data Acquisition Board
+	10. Model Y (2022) Ternary Lithium Battery Data Acquisition Board
+	11. Model Y (2023) Ternary Lithium Battery Data Acquisition Board
+	12. Model Y (2024) Three-component Lithium Battery Data Acquisition Board
+	13. Model Y (2025) Refreshed Version Three-Component Lithium Battery Collection Board
+	14. Atom (HW3.2) MCU Board H71978-225
+	15. BYD Seagull Charger
+[2025-12-11    Ver2.0.251211]
+	Two new vehicle models have been added with wiring diagrams:
+	1. Geely remote charger VAILD62442M1
+	2. Model 3 (2020) Host 1527963-00-E
+[2025-12-04    Ver2.0.251204]
+	Newly added wiring diagrams for 6 vehicle models:
+	1. Motor Controller Wuling Starlight PHEV
+	2. Motor Controller Wuling Macaron Third Generation
+	3. Atom (HW3.2) motherboard 1480049-00-C
+	4. Atom (HW2.5-3.0) Assisted Driving AP Computer 1105959-00-A
+	5. Model 3 (2019) Charging Port Control Module 1092755-3-D
+	6. Model3 (2020) Charging Port Control Module 1092755-3-D
+[2025-11-27    Ver2.0.251127]
+	Added wiring diagrams for 7 new car models:
+	1. Model 3 (2021) steering computer GE80221R11
+	2. ModelY (2021) steering computer GE80221R11
+	3. Motor Controller Baojun KIKV
+	4. Motor Controller Wuling Rongguang EV
+	5. Motor Controller Wuling Xiangjing Xingchi PHAV
+	6. Motor Controller Wuling NanoEV
+	7. Chang'an Nuo Corn Charger
+[2025-11-20    Ver2.0.251120]
+	adds 1 new model wiring diagram:
+	1. Geely Panda charger DCDC distribution three in one 
+[2025-11-13    Ver2.0.251113]
+	Added 13 new model wiring diagrams:
+	1. Model 3 (2019) Compressor Computer 1088198-00-L
+	2. Model 3 (2020) Compressor Computer 1088198-00-L
+	3. Model S (2014) LCD Large Screen 1004788-00-D
+	4. Model S (2015) LCD Display 1004788-00-D
+	5. Model S (2016) LCD Display Screen 1004788-00-D
+	6. Model S (2017) LCD Large Screen 1004788-00-D
+	7. Model S (2018) LCD Large Screen 1004788-00-D
+	8. Model Y (2014) Large LCD Screen 1004788-00-D
+	9. Model Y (2015) LCD Display 1004788-00-D
+	10. Model Y (2016) LCD Large Screen 1004788-00-D
+	11. Model Y (2017) LCD Large Screen 1004788-00-D
+	12. Model Y (2018) LCD Large Screen 1004788-00-D
+	13. BYD Qin Charger Mainboard Wiring
+	Added 8 new vehicle model photos:
+	1. Model 3 (2019) Airbag Control Module 1095757-00-C
+	2. Model 3 (2019) LCD Monitor 6870S-2395F
+	3. Model 3 (2020) Airbag Computer 1095757-00-C
+	4. Model 3 (2020) LCD Monitor 6870S-3346A
+	5. Model 3 (2021) Front Body Control Module 1583991-10-C
+	6. Model 3 (2022) Main Unit 1960100-00-C
+	7. Model 3 Revised Edition Airbag Control Unit 1512876-00-E
+	8. Model Y (2022) Host 1960100-00-C
+[2025-11-06    Ver2.0.251106]
+	Newly added wiring diagrams for 22 vehicle models:
+	1. Model 3 (2019) PCS AC charger 1135558-55-A
+	2. Model 3 (2020) PCS AC charger 1135558-55-A
+	3. Model 3 (2021) PCS AC charger 1135558-55-A
+	4. Model 3 (2022) PCS AC charger 1135558-55-A
+	5. Model 3 (2023) PCS AC charger 1135558-55-A
+	6. ModelY (2019) PCS AC charger 1135558-55-A
+	7. ModelY (2020) PCS AC charger 1135558-55-A
+	8. ModelY (2021) PCS AC charger 1135558-55-A
+	9. ModelY (2022) PCS AC charger 1135558-55-A
+	10. ModelY (2023) PCS AC charger 1135558-55-A
+	11. Model S (2014) LCD Large Screen 1015898-00-A
+	12. Model S (2015) LCD Large Screen 1015898-00-A
+	13. Model S (2016) LCD Large Screen 1015898-00-A
+	14. Model S (2017) LCD Large Screen 1015898-00-A
+	15. Model S (2018) LCD Large Screen 1015898-00-A
+	16. ModelX (2014) LCD Large Screen 1015898-00-A
+	17. ModelX (2015) LCD Large Screen 1015898-00-A
+	18. ModelX (2016) LCD Large Screen 1015898-00-A
+	19. ModelX (2017) LCD Large Screen 1015898-00-A
+	20. ModeX (2018) LCD Large Screen 1015898-00-A
+	21. Model 3 updated version of airbag computer 1512876-00-E
+	22. Motor Controller Jianghuai Iev6e
+[2025-10-23    Ver2.0.251023]
+	Added 35 new vehicle models to the routing plan:
+	1. Model 3 (2019) Brake Pump Computer 3332A10489
+	2. Model 3 (2020) Brake Pump Computer 3332A10489
+	3. Model 3 (2021) Brake Pump Computer 3332A10489
+	4. Model 3 (2022) Brake Pump Control Unit 3332A10489
+	5. Model 3 (2023) Brake Pump Computer 3332A10489
+	6. Model 3 Refreshed Brake Pump Computer 3332A10489
+	7. Model Y (2021) Brake Pump Computer 3332A10489
+	8. Model Y (2022) Brake Pump Computer 3332A10489
+	9. Model Y (2023) Brake Pump Computer 3332A10489
+	10. Model Y (2024) Brake Pump Computer 3332A10489
+	11. Model Y (2025) Renewed Brake Pump Computer 3332A10489
+	12. Model 3 (2019) Brake Pump Computer 3332A10403
+	13. Model 3 (2020) Brake Pump Computer 3332A10403
+	14. Model 3 (2021) Brake Pump Computer 3332A10403
+	15. Model 3 (2022) Brake Pump Computer 3332A10403
+	16. Model 3 (2023) Brake Pump Computer 3332A10403
+	17. Model 3 Refresh Brake Pump Computer 3332A10403
+	18. Model Y (2021) Brake Pump Computer 3332A10403
+	19. Model Y (2022) Brake Pump Control Unit 3332A10403
+	20. Model Y (2023) Brake Pump Computer 3332A10403
+	21. Model Y (2024) Brake Pump Computer 3332A10403
+	22. Model Y (2025) Revised Brake Pump Computer 3332A10403
+	23. Model Y (2021) Power Amplifier Module 1507152-00-A
+	24. Model Y (2022) Power Amplifier Module 1507152-00-A
+	25. Model Y (2023) Power Amplifier Module 1507152-00-A
+	26. Model 3 (2021) LFP Battery Module Data Acquisition Board 1671611-01-B
+	27. Model 3 (2022) LFP Battery Module Data Acquisition Board 1671611-01-B
+	28. Model 3 (2023) Iron Phosphate Battery Module Acquisition Board 1671611-01-B
+	29. Model Y (2021) Lithium Iron Phosphate Battery Module Collection Board 1671611-01-B
+	30. Model Y (2022) Lithium Iron Phosphate Battery Module Collection Board 1671611-01-B
+	31. Model Y (2023) Lithium Iron Phosphate Battery Module Collection Board 1671611-01-B
+	32. Model 3 (2022) Front end Body Controller 1497863-00-D
+	33. Model 3 (2023) Front end Body Controller 1497863-00-D
+	34. Model Y (2022) Front end Body Controller 1497863-00-D
+	35. Model Y (2023) Front end Body Controller 1497863-00-D
+[2025-10-17    Ver2.0.251017]
+	Newly added wiring diagrams for 61 vehicle models:
+	1 ModelY(2021)AP 1525339-00-C
+	2 ModelY(2022)AP 1525339-00-C
+	3 ModelY(2023)AP 1525339-00-C
+	4. Model 3 (2023) Host 1960500-00-C
+	5. Model S MCU board 180-61852-1606-C00
+	6. ModelX MCU board 180-61852-1606-C00
+	7. Model S Universal Power Board 1006163-01-D-00
+	8. ModelX Universal Power Board 1006163-01-D-00
+	9. ModelY (2021) Motor Controller 1078289 (3D6)
+	10. ModelY (2022) Motor Controller 1078289 (3D7)
+	11. ModelY (2023) Motor Controller 1078289 (3D7)
+	12. ModelY (2024) Motor Controller 1078289 (3D7)
+	13. ModelY (2022) Left Body Controller 1506818
+	14. ModelY (2023) Left Body Controller 1506818
+	15. Model 3 (2022) 4G module 1601971
+	16. Model 3 (2023) 4G module 1601971
+	17. ModelY (2022) 4G module 1601971
+	18. ModelY (2023) 4G module 1601971
+	19. ModelY (2024) 4G module 1601971
+	20. Model 3 (2021) Left Body Controller 1506818
+	21. Model 3 (2022) Left Body Controller 1506818
+	22. Model 3 (2023) Left Body Controller 1506818
+	23. Model 3 (2021) Compressor Computer 1582668-00-H
+	24. Model 3 (2022) Compressor Computer 1582668-00-H
+	25. Model 3 (2023) Compressor Computer 1582668-00-H
+	26. ModelY (2021) Compressor Computer 1582668-00-H
+	27. ModelY (2022) Compressor Computer 1582668-00-H
+	28. ModelY (2023) Compressor Computer 1582668-00-H
+	29. ModelY (2024) Compressor Computer 1582668-00-H
+	30 ModelY(2024)AP 1800475-00-C
+	31. Model 3 (2021) Right Body Controller 1506819
+	32. Model 3 (2022) Right Body Controller 1506819
+	33. Model 3 (2023) Right Body Controller 1506819
+	34. Model 3 (2021) Charging Port Control Module 1516601-00-C
+	35. Model 3 (2022) Charging Port Control Module 1516601-00-C
+	36. Model 3 (2023) Charging Port Control Module 1516601-00-C
+	37. ModelY (2021) charging port control module 1516601-00-C
+	38. ModelY (2022) charging port control module 1516601-00-C
+	39. ModelY (2023) charging port control module 1516601-00-C
+	40. Model 3 (2019) wireless charging module 1755100-00-D
+	41. Model 3 (2020) Wireless Charging Module 1755100-00-D
+	42. Model 3 (2021) wireless charging module 1755100-00-D
+	43. Model 3 (2022) wireless charging module 1755100-00-D
+	44. Model 3 (2023) wireless charging module 1755100-00-D
+	45. Model 3 Upgraded Wireless Charging Module 1755100-00-D
+	46. ModelY (2021) wireless charging module 1755100-00-D
+	47. ModelY (2022) wireless charging module 1755100-00-D
+	48. ModelY (2023) wireless charging module 1755100-00-D
+	49. ModelY (2024) wireless charging module 1755100-00-D
+	50. Model Y (2025) Upgraded Wireless Charging Module 1755100-00-D
+	51. Model 3 (2019) Key Module 1100241-00-D
+	52. Model 3 (2020) Key Module 1100241-00-D
+	53. Model 3 (2021) Key Module 1100241-00-D
+	54. Model 3 (2022) Key Module 1100241-00-D
+	55. Model 3 (2023) Key Module 1100241-00-D
+	56. Model 3 Upgraded Key Module 1100241-00-D
+	57. Model Y (2021) key module 1100241-00-D
+	58. Model Y (2022) key module 1100241-00-D
+	59. Model Y (2023) key module 1100241-00-D
+	60. Model Y (2024) key module 1100241-00-D
+	61. Model Y (2025) Upgraded Key Module 1100241-00-D
+[2025-10-09    Ver2.0.251009]
+	New wiring diagrams for 11 vehicle models:
+	1. Mode13 (2021) B-pillar NFC module 1783148-00-B
+	2. Model 3 (2022) B-pillar NFC module 1783148-00-B
+	3. Model 3 (2023) B-pillar NFC module 1783148-00-B
+	4. ModelY (2021) B-pillar NFC module 1783148-00-B
+	5. ModelY (2022) B-pillar NFC module 1783148-00-B
+	6. ModelY (2023) B-pillar NFC module 1783148-00-B
+	7. Model 3 (2019) Right Body Controller FAB1091561-00-H
+	8. Mode 13 (2020) Right Body Controller FAB1091561-00-H
+	9. Mode 13 (2021) 4G module 1621232
+	10. ModelY (2021) 4G module 1621232
+	11. ModelX charger FAB103476-00-J
+[2025-09-30    Ver2.0.250930]
+	Newly added wiring diagrams for 18 vehicle models:
+	1. Model 3 (2019) Motor Controller 1078289 (3D1)
+	2. Model 3 (2020) Motor Controller 1078289 (3D1)
+	3. Model 3 (2021) Motor Controller 1078289 (3D6)
+	4. Model 3 (2022) Motor Controller 1078289 (3D7)
+	5. Model 3 (2023) Motor Controller 1078289 (3D7)
+	6. ModelY (2021) Motor Controller 1078289 (3D6)
+	7. ModelY (2022) Motor Controller 1078289 (3D7)
+	8. ModelY (2023) Motor Controller 1078289 (3D7)
+	9. ModelY (2024) Motor Controller 1078289 (3D7)
+	10. Model 3 (2021) Right Body Controller 1506819
+	11. Model 3 (2022) Right Body Controller 1506819
+	12. Model 3 (2023) Right Body Controller 1506819
+	13. Model Y (2022) Right Body Controller 1506819
+	14. Model Y (2023) Right Body Controller 1506819
+	15. Model 3 (2019) Front end Body Controller 1078383-00-J
+	16. Model 3 (2020) Front end Body Controller 1078383-00-J
+	17. ModelY (2024) Host 1960400-00-C
+	18 Model3(2020)AP 1479299-00-DE
+[2025-09-26    Ver2.0.250926]
+	Added wiring diagrams for 6 new car models:
+	1. Model 3 (2019) LCD Display 6870S-2395F
+	2. Model 3 (2019) Left Body Controller FAB1074976-00-K
+	3. Model 3 (2020) Left Body Controller FAB1074976-00-K
+	4. Model3(2021)AP 1525339-00-C
+	5. Model3(2022)AP 1525339-00-C
+	6. Model3(2023)AP 1525339-00-C
+[2025-09-19    Ver2.0.250919]
+	Added wiring diagrams for 6 new car models:
+	1. Model 3 (2019) Host 1527963-00-E
+	2. Model 3 (2020) Host 1527963-00-E
+	3. Model 3 Upgraded AP 1977185-00-A
+	4. Model 3 Upgraded Host 1960450-00-D
+	5. Model 3 (2022) Host 1960100-00-C
+	6. ModelY (2022) Host 1960100-00-C
+[2025-09-11    Ver2.0.250911]
+	Two new vehicle models have been added with wiring diagrams:
+	1. Model 3 (2019) hairspring computer 10147477-11
+	2. ModelY (2023) Host 1960500-00-C
+	New physical pictures of 5 new car models:
+	1. Model 3 (2019) 4G Module 1120719-01-D
+	2. Model 3 (2019) airbag computer 1095757-00-C
+	3. Model 3 (2020) LCD Display 6870S-3346A
+	4. Model 3 (2021) LCD Monitor 1089543-00-1
+	5. Model 3 (2023) airbag computer 1512876-00-E
+[2025-09-04    Ver2.0.250904]
+	Added wiring diagrams for 4 new vehicle models:
+	1. Model 3 (2020) LCD Display 6870S-3346A
+	2. Model 3 (2021) LCD Monitor 1089543-00-1
+	3. Model 3 (2021) Motor Controller 1078289 (3D6)
+	4. ModeIY (2021) Motor Controller 1078289 (3D6)
+[2025-08-28    Ver2.0.250828]
+	New wiring diagrams for 3 vehicle models:
+	1. Model 3 (2019) 4G Module 1120719-01-D
+	2. Model 3 (2019) airbag computer 1095757-00-C
+	3. Model 3 (2023) airbag computer 1512876-00-E
+[2025-08-21    Ver2.0.250821]
+	Add 1 new model wiring diagram:
+	1. GAC Aion Y charger VBCDC01
+[2025-08-14    Ver2.0.250814]
+	Add 1 new model wiring diagram:
+	1. Vaild6055M1 WM Motor Charger
+[2025-07-24    Ver2.0.250724]
+	Two new models are added:
+	1. Weimeisi Vaild62196M1 2022
+	2. Zhiji L7 charger EP3CCU1130B
+[2025-07-10    Ver2.0.250710]
+	New wiring diagrams for 3 vehicle models:
+	1. Dongfeng Yufeng EM26 charger
+	2. Vaild6043M1 2018 WM Motor Charger
+	3. Compressor Haili
+[2025-07-03    Ver2.0.250703]
+	Added wiring diagrams for 4 new vehicle models:
+	1. Motor Controller Dongfeng Fengshen E70
+	2. Dongfeng Fengshen E70 iGBT Drive
+	3. Vaild6043M1 2019 WM Motor Charger
+	4. Vaild62259M1 WM Motor Charger
+[2025-06-26    Ver2.0.250626]
+	Add 1 new model wiring diagram:
+	1. Osweier Motor Controller
+[2025-06-19    Ver2.0.250619]
+	New wiring diagrams for 3 vehicle models:
+	1. BYD compressor
+	2. Dongfeng Fengshen E70 charger Z11083J-G0105
+	3. Weima EX5 charger PC32 003014 27
+	Add 6 new car model cases:
+	1. Geely Emgrand EV450
+	2. Geely Geometry A
+	3. Nezha U
+	4. Nezha UPro
+	5. Nezha V
+	6. WM Motor EX5
+[2025-06-12    Ver2.0.250612]
+	Two new vehicle models have been added with wiring diagrams:
+	1. Autojia Compressor
+	2. Dongfeng Fengshen E70 charger Z110083J-F15MEV-001
+[2025-05-29    Ver2.0.250529]
+	Two new vehicle models have been added with wiring diagrams:
+	1. Geely Geometry Charger VAILD60592 (755027) 2-in-1
+	2. Geely Geometry Charger VAILD62183 (755027)
+	Add 3 new car model cases:
+	1. Geely Emgrand EV450
+	2. Nezha UPro
+	3. Nezha V

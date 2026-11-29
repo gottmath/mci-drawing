@@ -1,0 +1,12 @@
+=== region 0xa30000-0xa3b000: 460 entries ===
+first: [('0xa30ea2', '퇌ዽ㕝眉뀦䟑'), ('0xa30f05', '浬⁶敲獩潮㴢'), ('0xa3206d', '웜騡붢\uf4c9Ⲳ趜\ue305铇脭㠛⩕⛝ᬻ圬⮕\ueabf뢸矿\ued59\u1a9f퍦쪕ꉮō椺薢\uf2a2鄖⬺؋驁렾轇♅旂蹤四・柠嵦ඥ\ue56c岳\uf8d6죛\ue689㐰癸Т\ue8a8吙ᱜ뇽겾\uf2bf멘ᾲ'), ('0xa32350', '浬⁶'), ('0xa3269d', 'ꛪ犐᧘\u1738ᶔ극㍸뱢\ue8dd\uf32b밆⛎㲗ﲦ佂Λ뀿肵ᐑⷎ優'), ('0xa32722', '䜍ਚ'), ('0xa32968', '员䟭坭豜唙绞'), ('0xa32d44', 'ಏ权Ⰳ\ue13c쓘䙶乢ꝇꕊ驡ቤ')]
+last : [('0xa3ad18', 'tree_open_icon_light.png'), ('0xa3ad4e', 'tree_close_icon_hover_light.png'), ('0xa3ad92', 'tree_open_icon.png'), ('0xa3adbc', 'search_icon.png'), ('0xa3ade0', 'left_top_border_icon.png'), ('0xa3ae16', 'right_bottom_border_icon.png'), ('0xa3ae54', 'arror_border_icon.png'), ('0xa3ae84', 'dottedline_border_icon_light.png')]
+extensions: [('png', 324), ('svg', 100), ('(none)', 33), ('ico', 1), ('jpg', 1), ('gif', 1)]
+=== region 0x9f0000-0xa30000: 445 entries ===
+first: [('0x9f000b', '䖠磌梊ᔕ'), ('0x9f002e', '䲠\uf888䩊ᐖ'), ('0x9f0054', '摒᷃⾊ﯴ'), ('0x9f007a', '䫆躡䒿싹'), ('0x9f00c3', '钌ᭋ覢绳㿾齇馠罿'), ('0x9f00ea', '⅐㉾'), ('0x9f0133', '䒠瓂㢊\uf5eb'), ('0x9f017b', 'နʥ')]
+last : [('0xa2e7ca', 'ﱥ섋\uf874쏷'), ('0xa2ea2a', '⤤徂帓✿᎑ा띹鮈ﰶ鴶\u0ffe\uf88f'), ('0xa2f182', '瑘䵌'), ('0xa2f40e', '员藭顟䱓圜'), ('0xa2f4ef', 'ً澍呐뒤䁌⛣ﮊ\uf2ad\uf578ᒅ绗悬乯㑋癗'), ('0xa2f833', '㈲퉎'), ('0xa2f96a', '浬⁶敲獩潮㴢'), ('0xa2ffd8', '浬⁶敲獩潮㴢ㄮ〢\u2065湣潤楮朽')]
+extensions: [('(none)', 443), ('螐ᗐω\uf859รﳻ㏰\uf699䏠闐\u2fd6ⱛ殯宷鰕昽﯀霟︈벲\ue804\uf0a8炝䞅蘵쯖︉밍⠇ﰒ\ueb33\uf0b9踝虱', 1), ('\uea4b㡍팏筗ꭂ䑶᭣今\uf3fc㭕', 1)]
+=== region 0xa3b000-0xa60000: 78 entries ===
+first: [('0xa3b7ca', 'Ɩ\uec6b'), ('0xa3b7e0', 'Ɩ\uec6b'), ('0xa3b838', 'Ɩ\uec6b菄'), ('0xa3b84e', 'Ɩ\uec6b'), ('0xa3b87a', 'Ɯ탙셗'), ('0xa3b8e8', 'ƚ\uec99'), ('0xa3b92a', 'Ɩ\uec6b'), ('0xa3b940', 'Ɩ\uec6b荕')]
+last : [('0xa58b1e', '럌\uef3c❑᧻Ʝ'), ('0xa5b103', '楻랓廸━뽅ྰ'), ('0xa5b30f', '愷畫⪜ἦ葚谪隰ᮕ낅믹蕻炓걢뺍꠱ꏱ榣'), ('0xa5b55d', '쒽ռᑗ'), ('0xa5b5ff', '㠎焘\ue202쑑衻ॲ\uedf1᪇旽\uf833ꈁ\uf135戨陛ὀ蛷ﹺᴛ턙뢈\ued00䷞ܦ\ue20b聖婠盖⇈췲ۨ뀜\uef8bӨ\ueb0e곛䊀\ufe1aﲾߠ\ue40b\ue086됂롳ઘ奆胻㮀參㣀䌏悲혢阃좙䏱蔗䅦慎ᑟ\ue373ཽ聹ﰞ'), ('0xa5c39c', '⛲ﯰ槲\ue62a퓷鄋\ue5cd寨º죥췃퀟\uf5beⅯ㮱Ề↳뱭\ue164恕迥\ued4f\uf861屻䋞㤌\uf554锭\uf22e啱ﱺ溔眻譾䩌겼罋钇\ue11d\ue483暤ś箚糈蟥膭\uf3be粔\uf62e荒ퟤ\ue396ⵇ㵽顢憬粂樐쀷Ὲ쌫憜㸷䏾姈ᥠ溌ꑨ樭Ｂ'), ('0xa5cc2e', '갟끝叕헏\uef00\ue698螺ꙷເ뺽ᑿ驋逩羖\ue2fb䪊繦疭诃'), ('0xa5e2f1', '凒⪟釂⡑씝䃜')]
+extensions: [('(none)', 77), ('bin', 1)]
